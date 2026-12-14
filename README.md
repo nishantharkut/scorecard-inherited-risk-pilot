@@ -66,3 +66,7 @@ Express 4.21.2 has a score of 8.9. Of its 71 dependencies, 58 have a score, 24 o
 - The package-to-repository link comes from deps.dev and can be wrong for some packages.
 - An OSV count says a version has advisories. It does not say how severe they are or whether the code is reachable.
 - Scorecard measures a repository's practices. It does not measure the quality of its code.
+
+## License
+
+MIT, see LICENSE.
