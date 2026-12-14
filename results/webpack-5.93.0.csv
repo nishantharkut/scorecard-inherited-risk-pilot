@@ -1,7 +1,7 @@
 package,version,relation,repo,scorecard_status,score,osv_advisories
 webpack,5.93.0,SELF,github.com/webpack/webpack,scored,6.9,3
-@types/eslint-scope,3.7.7,DIRECT,github.com/definitelytyped/definitelytyped,no_result,,0
-@types/estree,1.0.11,DIRECT,github.com/definitelytyped/definitelytyped,no_result,,0
+@types/eslint-scope,3.7.7,DIRECT,github.com/definitelytyped/definitelytyped,scored_via_canonical_name,6.6,0
+@types/estree,1.0.11,DIRECT,github.com/definitelytyped/definitelytyped,scored_via_canonical_name,6.6,0
 @webassemblyjs/ast,1.14.1,DIRECT,github.com/xtuc/webassemblyjs,scored,1.7,0
 @webassemblyjs/wasm-edit,1.14.1,DIRECT,github.com/xtuc/webassemblyjs,scored,1.7,0
 @webassemblyjs/wasm-parser,1.14.1,DIRECT,github.com/xtuc/webassemblyjs,scored,1.7,0
@@ -12,7 +12,7 @@ chrome-trace-event,1.0.4,DIRECT,github.com/samccone/chrome-trace-event,scored,2.
 enhanced-resolve,5.27.2,DIRECT,github.com/webpack/enhanced-resolve,scored,5.6,0
 es-module-lexer,1.7.0,DIRECT,github.com/guybedford/es-module-lexer,scored,4.8,0
 eslint-scope,5.1.1,DIRECT,github.com/eslint/eslint-scope,scored,4.9,0
-events,3.3.0,DIRECT,github.com/gozala/events,no_result,,0
+events,3.3.0,DIRECT,github.com/gozala/events,scored_via_canonical_name,3.5,0
 glob-to-regexp,0.4.1,DIRECT,github.com/fitzgen/glob-to-regexp,scored,2.1,0
 graceful-fs,4.2.12,DIRECT,github.com/isaacs/node-graceful-fs,scored,4,0
 json-parse-even-better-errors,2.3.1,DIRECT,github.com/npm/json-parse-even-better-errors,scored,5.5,0
@@ -24,7 +24,7 @@ tapable,2.3.6,DIRECT,github.com/webpack/tapable,scored,6.1,0
 terser-webpack-plugin,5.6.1,DIRECT,github.com/webpack/minimizer-webpack-plugin,no_result,,0
 watchpack,2.6.4,DIRECT,github.com/webpack/watchpack,scored,5.8,0
 webpack-sources,3.8.0,DIRECT,github.com/webpack/webpack-sources,scored,5.5,0
-@types/eslint,9.6.1,INDIRECT,github.com/definitelytyped/definitelytyped,no_result,,0
+@types/eslint,9.6.1,INDIRECT,github.com/definitelytyped/definitelytyped,scored_via_canonical_name,6.6,0
 @webassemblyjs/helper-numbers,1.13.2,INDIRECT,github.com/xtuc/webassemblyjs,scored,1.7,0
 @webassemblyjs/helper-wasm-bytecode,1.13.2,INDIRECT,github.com/xtuc/webassemblyjs,scored,1.7,0
 @webassemblyjs/helper-buffer,1.14.1,INDIRECT,github.com/xtuc/webassemblyjs,scored,1.7,0
@@ -44,7 +44,7 @@ update-browserslist-db,1.4.0,INDIRECT,github.com/browserslist/update-db,scored,5
 esrecurse,4.3.0,INDIRECT,github.com/estools/esrecurse,scored,2.4,0
 estraverse,4.3.0,INDIRECT,github.com/estools/estraverse,scored,2.8,0
 mime-db,1.52.0,INDIRECT,github.com/jshttp/mime-db,scored,6.6,0
-@types/json-schema,7.0.15,INDIRECT,github.com/definitelytyped/definitelytyped,no_result,,0
+@types/json-schema,7.0.15,INDIRECT,github.com/definitelytyped/definitelytyped,scored_via_canonical_name,6.6,0
 ajv,6.15.0,INDIRECT,github.com/ajv-validator/ajv,scored,4.8,0
 ajv-keywords,3.5.2,INDIRECT,github.com/epoberezkin/ajv-keywords,scored,3.2,0
 @jridgewell/trace-mapping,0.3.31,INDIRECT,github.com/jridgewell/sourcemaps,no_result,,0
@@ -52,7 +52,7 @@ jest-worker,27.5.1,INDIRECT,github.com/facebook/jest,scored,5.8,0
 schema-utils,4.8.7,INDIRECT,github.com/webpack/schema-utils,scored,5.3,0
 terser,5.51.4,INDIRECT,github.com/terser/terser,scored,5.4,0
 @webassemblyjs/floating-point-hex-parser,1.13.2,INDIRECT,github.com/xtuc/webassemblyjs,scored,1.7,0
-@xtuc/long,4.2.2,INDIRECT,github.com/dcodeio/long.js,no_result,,0
+@xtuc/long,4.2.2,INDIRECT,github.com/dcodeio/long.js,scored_via_canonical_name,4,0
 @xtuc/ieee754,1.2.0,INDIRECT,github.com/feross/ieee754,scored,2.4,0
 escalade,3.2.0,INDIRECT,github.com/lukeed/escalade,scored,2.9,0
 picocolors,1.1.1,INDIRECT,github.com/alexeyraspopov/picocolors,scored,3.2,0
@@ -63,7 +63,7 @@ json-schema-traverse,0.4.1,INDIRECT,github.com/epoberezkin/json-schema-traverse,
 uri-js,4.4.1,INDIRECT,github.com/garycourt/uri-js,scored,2.4,0
 @jridgewell/resolve-uri,3.1.3,INDIRECT,github.com/jridgewell/resolve-uri,scored,2.8,0
 @jridgewell/sourcemap-codec,1.6.0,INDIRECT,github.com/jridgewell/sourcemaps,no_result,,0
-@types/node,26.6.12,INDIRECT,github.com/definitelytyped/definitelytyped,no_result,,0
+@types/node,26.6.12,INDIRECT,github.com/definitelytyped/definitelytyped,scored_via_canonical_name,6.6,0
 merge-stream,2.0.0,INDIRECT,github.com/grncdr/merge-stream,scored,2.5,0
 supports-color,8.1.1,INDIRECT,github.com/chalk/supports-color,scored,3.7,0
 ajv,8.20.0,INDIRECT,github.com/ajv-validator/ajv,scored,4.8,0

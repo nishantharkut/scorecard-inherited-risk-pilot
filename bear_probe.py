@@ -7,6 +7,9 @@ Usage:
 For every package in the resolved dependency tree (deps.dev) it records:
   - the GitHub repository deps.dev links to the package, if any
   - the Scorecard API answer: a score, "no_result" (HTTP 404) or "error" (anything else, after retries)
+    A 404 is retried with a trailing slash, and then with the repository's exact name from the GitHub API,
+    because deps.dev lowercases repository names and the Scorecard API is case sensitive.
+    Set GITHUB_TOKEN (or GH_TOKEN) to avoid GitHub's low anonymous rate limit.
   - the number of OSV advisories for that exact version
 
 It prints a summary for dependencies only (the package itself is reported separately)
@@ -14,6 +17,7 @@ and writes <output_dir>/<package>-<version>.csv. Standard library only.
 """
 import csv
 import json
+import os
 import sys
 import time
 import urllib.error
@@ -41,6 +45,26 @@ def call(url, body=None, retries=3):
             status = 0
         time.sleep(1 + attempt)
     return status, None
+
+
+def github_full_name(owner_repo):
+    """Return (full_name, status). status is "ok", "not_a_repo" (HTTP 404) or "error"."""
+    headers = {"User-Agent": "scorecard-inherited-risk-pilot", "Accept": "application/vnd.github+json"}
+    token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
+    if token:
+        headers["Authorization"] = f"Bearer {token}"
+    for attempt in range(3):
+        req = urllib.request.Request(f"https://api.github.com/repos/{owner_repo}", headers=headers)
+        try:
+            with urllib.request.urlopen(req, timeout=30) as resp:
+                return json.load(resp)["full_name"], "ok"
+        except urllib.error.HTTPError as err:
+            if err.code == 404:
+                return None, "not_a_repo"
+        except Exception:
+            pass
+        time.sleep(1 + attempt)
+    return None, "error"
 
 
 def main():
@@ -91,10 +115,29 @@ def main():
                 # The same URL with a trailing slash can return 200 (ossf/scorecard-webapp#1087).
                 code, sc = call(f"https://api.securityscorecards.dev/projects/{repo}/")
                 slash = code == 200
-            if code == 200 and sc and sc.get("score") is not None:
+            if code == 404:
+                # deps.dev lowercases repository names. The Scorecard API is case sensitive and does not
+                # follow GitHub renames, so ask GitHub for the exact current name and try that.
+                path = repo.split("github.com/", 1)[1]
+                full, gh_status = github_full_name(path)
+                if gh_status == "ok" and full != path:
+                    code, sc = call(f"https://api.securityscorecards.dev/projects/github.com/{full}")
+                    if code == 404:
+                        code, sc = call(f"https://api.securityscorecards.dev/projects/github.com/{full}/")
+                    if code == 200 and sc and sc.get("score") is not None:
+                        score, sc_status = sc["score"], "scored_via_canonical_name"
+                    elif code == 404:
+                        sc_status = "no_result"
+                    else:
+                        sc_status = "error"
+                elif gh_status == "ok":
+                    sc_status = "no_result"
+                elif gh_status == "not_a_repo":
+                    sc_status = "no_repo"
+                else:
+                    sc_status = "error"
+            elif code == 200 and sc and sc.get("score") is not None:
                 score, sc_status = sc["score"], ("scored_via_slash" if slash else "scored")
-            elif code == 404:
-                sc_status = "no_result"
             else:
                 sc_status = "error"
         code, osv = call("https://api.osv.dev/v1/query", {"package": {"name": pkg, "ecosystem": OSV_ECOSYSTEM[eco]}, "version": ver.lstrip("v") if eco == "go" else ver})
@@ -121,7 +164,7 @@ def main():
         count = lambda s: sum(1 for r in group if r["scorecard_status"] == s)
         low = sum(1 for r in scored if float(r["score"]) < 5)
         adv = sum(1 for r in group if r["osv_advisories"] not in ("", 0))
-        print(f"{label}: {len(group)} | scored {len(scored)} (via trailing slash {count('scored_via_slash')}) | no_result {count('no_result')} | no_repo {count('no_repo')} | "
+        print(f"{label}: {len(group)} | scored {len(scored)} (trailing slash {count('scored_via_slash')}, exact GitHub name {count('scored_via_canonical_name')}) | no_result {count('no_result')} | no_repo {count('no_repo')} | "
               f"error {count('error')} | score<5 {low} | with OSV advisories {adv}")
     errors = sum(1 for r in rows if r["scorecard_status"] == "error" or r["osv_advisories"] == "")
     if errors:

@@ -43,7 +43,7 @@ fastq,1.20.3,INDIRECT,github.com/mcollina/fastq,scored,4.3,0
 file-entry-cache,8.0.0,DIRECT,github.com/jaredwray/file-entry-cache,scored,4.2,0
 find-up,5.0.0,DIRECT,github.com/sindresorhus/find-up,scored,3.6,0
 flat-cache,4.0.1,INDIRECT,github.com/jaredwray/flat-cache,scored,4.1,0
-flatted,3.6.1,INDIRECT,github.com/webreflection/flatted,no_result,,0
+flatted,3.6.1,INDIRECT,github.com/webreflection/flatted,scored_via_canonical_name,4.9,0
 glob-parent,6.0.2,DIRECT,github.com/gulpjs/glob-parent,scored,5.6,0
 globals,14.0.0,INDIRECT,github.com/sindresorhus/globals,scored,4.2,0
 has-flag,4.0.0,INDIRECT,github.com/sindresorhus/has-flag,scored,3.5,0

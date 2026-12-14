@@ -5,8 +5,8 @@ github.com/spf13/cobra@v1.8.1: 5 nodes in the resolved tree
   4/5 github.com/spf13/pflag@v1.0.5 scored 6.3
   5/5 gopkg.in/yaml.v3@v3.0.1 no_repo 
 
-wrote results-v2/github.com_spf13_cobra-v1.8.1.csv
+wrote results-new/github.com_spf13_cobra-v1.8.1.csv
 package itself: score=5.4 status=scored osv_advisories=0
-all dependencies: 4 | scored 3 (via trailing slash 0) | no_result 0 | no_repo 1 | error 0 | score<5 2 | with OSV advisories 0
-direct: 4 | scored 3 (via trailing slash 0) | no_result 0 | no_repo 1 | error 0 | score<5 2 | with OSV advisories 0
-indirect: 0 | scored 0 (via trailing slash 0) | no_result 0 | no_repo 0 | error 0 | score<5 0 | with OSV advisories 0
+all dependencies: 4 | scored 3 (trailing slash 0, exact GitHub name 0) | no_result 0 | no_repo 1 | error 0 | score<5 2 | with OSV advisories 0
+direct: 4 | scored 3 (trailing slash 0, exact GitHub name 0) | no_result 0 | no_repo 1 | error 0 | score<5 2 | with OSV advisories 0
+indirect: 0 | scored 0 (trailing slash 0, exact GitHub name 0) | no_result 0 | no_repo 0 | error 0 | score<5 0 | with OSV advisories 0

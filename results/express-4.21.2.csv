@@ -27,7 +27,7 @@ etag,1.8.1,DIRECT,github.com/jshttp/etag,scored,6,0
 finalhandler,1.3.1,DIRECT,github.com/pillarjs/finalhandler,scored,7.1,0
 forwarded,0.2.0,INDIRECT,github.com/jshttp/forwarded,scored,5.1,0
 fresh,0.5.2,DIRECT,github.com/jshttp/fresh,scored_via_slash,6.8,0
-function-bind,1.1.2,INDIRECT,github.com/raynos/function-bind,no_result,,0
+function-bind,1.1.2,INDIRECT,github.com/raynos/function-bind,scored_via_canonical_name,4.5,0
 generator-function,2.0.1,INDIRECT,github.com/timothygu/generator-function,scored,3.1,0
 get-intrinsic,1.3.1,INDIRECT,github.com/ljharb/get-intrinsic,scored,3.8,0
 get-proto,1.0.1,INDIRECT,github.com/ljharb/get-proto,no_result,,0
@@ -57,7 +57,7 @@ qs,6.13.0,DIRECT,github.com/ljharb/qs,scored,5.8,5
 range-parser,1.2.1,DIRECT,github.com/jshttp/range-parser,scored,6.7,0
 raw-body,2.5.2,INDIRECT,github.com/stream-utils/raw-body,scored,6,0
 safe-buffer,5.2.1,DIRECT,github.com/feross/safe-buffer,scored,2.5,0
-safer-buffer,2.1.2,INDIRECT,github.com/chalker/safer-buffer,no_result,,0
+safer-buffer,2.1.2,INDIRECT,github.com/chalker/safer-buffer,scored_via_canonical_name,2.1,0
 send,0.19.0,DIRECT,github.com/pillarjs/send,scored,6.7,0
 serve-static,1.16.2,DIRECT,github.com/expressjs/serve-static,scored,7,0
 setprototypeof,1.2.0,DIRECT,github.com/wesleytodd/setprototypeof,scored,3.2,0

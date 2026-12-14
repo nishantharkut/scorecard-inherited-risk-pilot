@@ -64,7 +64,7 @@ jupyterlab@4.2.4: 80 nodes in the resolved tree
   63/80 requests@2.34.2 scored 7.7
   64/80 rfc3339-validator@0.1.4 scored 2.6
   65/80 rfc3986-validator@0.1.1 scored 2
-  66/80 rpds-py@2026.9.1 no_result 
+  66/80 rpds-py@2026.9.1 no_repo 
   67/80 send2trash@2.2.0 scored 5.2
   68/80 setuptools@84.2.1 scored 4.7
   69/80 six@1.17.0 scored 3.7
@@ -80,8 +80,8 @@ jupyterlab@4.2.4: 80 nodes in the resolved tree
   79/80 wcwidth@0.9.6 scored 5.2
   80/80 websocket-client@1.9.2 scored 4.5
 
-wrote results-v2/jupyterlab-4.2.4.csv
+wrote results-new/jupyterlab-4.2.4.csv
 package itself: score=7 status=scored osv_advisories=22
-all dependencies: 79 | scored 69 (via trailing slash 1) | no_result 8 | no_repo 2 | error 0 | score<5 20 | with OSV advisories 0
-direct: 13 | scored 11 (via trailing slash 0) | no_result 1 | no_repo 1 | error 0 | score<5 4 | with OSV advisories 0
-indirect: 66 | scored 58 (via trailing slash 1) | no_result 7 | no_repo 1 | error 0 | score<5 16 | with OSV advisories 0
+all dependencies: 79 | scored 69 (trailing slash 1, exact GitHub name 0) | no_result 7 | no_repo 3 | error 0 | score<5 20 | with OSV advisories 0
+direct: 13 | scored 11 (trailing slash 0, exact GitHub name 0) | no_result 1 | no_repo 1 | error 0 | score<5 4 | with OSV advisories 0
+indirect: 66 | scored 58 (trailing slash 1, exact GitHub name 0) | no_result 6 | no_repo 2 | error 0 | score<5 16 | with OSV advisories 0

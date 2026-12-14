@@ -64,7 +64,7 @@ referencing,0.37.0,INDIRECT,github.com/python-jsonschema/referencing,scored,7.4,
 requests,2.34.2,INDIRECT,github.com/psf/requests,scored,7.7,0
 rfc3339-validator,0.1.4,INDIRECT,github.com/naimetti/rfc3339-validator,scored,2.6,0
 rfc3986-validator,0.1.1,INDIRECT,github.com/naimetti/rfc3986-validator,scored,2,0
-rpds-py,2026.9.1,INDIRECT,github.com/sponsors/julian,no_result,,0
+rpds-py,2026.9.1,INDIRECT,github.com/sponsors/julian,no_repo,,0
 send2trash,2.2.0,INDIRECT,github.com/arsenetar/send2trash,scored,5.2,0
 setuptools,84.2.1,DIRECT,github.com/pypa/setuptools,scored,4.7,0
 six,1.17.0,INDIRECT,github.com/benjaminp/six,scored,3.7,0

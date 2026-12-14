@@ -27,7 +27,7 @@ express@4.21.2: 72 nodes in the resolved tree
   26/72 finalhandler@1.3.1 scored 7.1
   27/72 forwarded@0.2.0 scored 5.1
   28/72 fresh@0.5.2 scored_via_slash 6.8
-  29/72 function-bind@1.1.2 no_result 
+  29/72 function-bind@1.1.2 scored_via_canonical_name 4.5
   30/72 generator-function@2.0.1 scored 3.1
   31/72 get-intrinsic@1.3.1 scored 3.8
   32/72 get-proto@1.0.1 no_result 
@@ -57,7 +57,7 @@ express@4.21.2: 72 nodes in the resolved tree
   56/72 range-parser@1.2.1 scored 6.7
   57/72 raw-body@2.5.2 scored 6
   58/72 safe-buffer@5.2.1 scored 2.5
-  59/72 safer-buffer@2.1.2 no_result 
+  59/72 safer-buffer@2.1.2 scored_via_canonical_name 2.1
   60/72 send@0.19.0 scored 6.7
   61/72 serve-static@1.16.2 scored 7
   62/72 setprototypeof@1.2.0 scored 3.2
@@ -72,8 +72,8 @@ express@4.21.2: 72 nodes in the resolved tree
   71/72 utils-merge@1.0.1 scored 2.1
   72/72 vary@1.1.2 scored 6
 
-wrote results-v2/express-4.21.2.csv
+wrote results-new/express-4.21.2.csv
 package itself: score=8.9 status=scored osv_advisories=0
-all dependencies: 71 | scored 56 (via trailing slash 1) | no_result 15 | no_repo 0 | error 0 | score<5 22 | with OSV advisories 3
-direct: 31 | scored 31 (via trailing slash 1) | no_result 0 | no_repo 0 | error 0 | score<5 9 | with OSV advisories 3
-indirect: 40 | scored 25 (via trailing slash 0) | no_result 15 | no_repo 0 | error 0 | score<5 13 | with OSV advisories 0
+all dependencies: 71 | scored 58 (trailing slash 1, exact GitHub name 2) | no_result 13 | no_repo 0 | error 0 | score<5 24 | with OSV advisories 3
+direct: 31 | scored 31 (trailing slash 1, exact GitHub name 0) | no_result 0 | no_repo 0 | error 0 | score<5 9 | with OSV advisories 3
+indirect: 40 | scored 27 (trailing slash 0, exact GitHub name 2) | no_result 13 | no_repo 0 | error 0 | score<5 15 | with OSV advisories 0

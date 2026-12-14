@@ -32,11 +32,11 @@ stacker,0.1.25,INDIRECT,github.com/rust-lang/stacker,scored,5.6,0
 syn,2.0.56,INDIRECT,github.com/dtolnay/syn,scored,5.8,0
 syn,3.0.10,INDIRECT,github.com/dtolnay/syn,scored,5.8,0
 target-triple,0.1.4,INDIRECT,github.com/dtolnay/target-triple,no_result,,0
-termcolor,1.4.1,INDIRECT,github.com/burntsushi/termcolor,no_result,,0
+termcolor,1.4.1,INDIRECT,github.com/burntsushi/termcolor,scored_via_canonical_name,3.1,0
 toml,0.8.23,INDIRECT,github.com/toml-rs/toml,scored,7.7,0
 toml_datetime,0.6.11,INDIRECT,github.com/toml-rs/toml,scored,7.7,0
 trybuild,1.0.101,DIRECT,github.com/dtolnay/trybuild,scored,5.9,0
 unicode-ident,1.0.27,INDIRECT,github.com/dtolnay/unicode-ident,scored,5,0
-winapi-util,0.1.11,INDIRECT,github.com/burntsushi/winapi-util,no_result,,0
+winapi-util,0.1.11,INDIRECT,github.com/burntsushi/winapi-util,scored_via_canonical_name,4,0
 windows-link,0.2.1,INDIRECT,github.com/microsoft/windows-rs,scored,5,0
 windows-sys,0.61.2,INDIRECT,github.com/microsoft/windows-rs,scored,5,0

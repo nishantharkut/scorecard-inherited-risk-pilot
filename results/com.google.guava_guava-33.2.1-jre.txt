@@ -7,8 +7,8 @@ com.google.guava:guava@33.2.1-jre: 7 nodes in the resolved tree
   6/7 com.google.j2objc:j2objc-annotations@3.0.0 scored 4.7
   7/7 org.checkerframework:checker-qual@3.42.0 scored 5
 
-wrote results-v2/com.google.guava_guava-33.2.1-jre.csv
+wrote results-new/com.google.guava_guava-33.2.1-jre.csv
 package itself: score=8.8 status=scored osv_advisories=1
-all dependencies: 6 | scored 5 (via trailing slash 0) | no_result 0 | no_repo 1 | error 0 | score<5 1 | with OSV advisories 0
-direct: 6 | scored 5 (via trailing slash 0) | no_result 0 | no_repo 1 | error 0 | score<5 1 | with OSV advisories 0
-indirect: 0 | scored 0 (via trailing slash 0) | no_result 0 | no_repo 0 | error 0 | score<5 0 | with OSV advisories 0
+all dependencies: 6 | scored 5 (trailing slash 0, exact GitHub name 0) | no_result 0 | no_repo 1 | error 0 | score<5 1 | with OSV advisories 0
+direct: 6 | scored 5 (trailing slash 0, exact GitHub name 0) | no_result 0 | no_repo 1 | error 0 | score<5 1 | with OSV advisories 0
+indirect: 0 | scored 0 (trailing slash 0, exact GitHub name 0) | no_result 0 | no_repo 0 | error 0 | score<5 0 | with OSV advisories 0
