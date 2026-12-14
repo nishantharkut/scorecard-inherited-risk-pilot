@@ -1,0 +1,4 @@
+package,version,relation,repo,scorecard_status,score,osv_advisories
+django,5.0.7,SELF,github.com/django/django,scored,6.8,36
+asgiref,3.13.0,DIRECT,github.com/django/asgiref,scored,4.4,0
+sqlparse,0.6.1,DIRECT,github.com/andialbrecht/sqlparse,scored,5.3,0

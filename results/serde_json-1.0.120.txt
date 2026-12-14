@@ -1,0 +1,48 @@
+serde_json@1.0.120: 41 nodes in the resolved tree
+  1/41 serde_json@1.0.120 scored 6.5
+  2/41 ar_archive_writer@0.5.5 scored 7
+  3/41 automod@1.0.17 scored 4
+  4/41 cc@1.14.0 scored 6.7
+  5/41 cfg-if@1.0.5 scored 3.9
+  6/41 dissimilar@1.0.11 scored 4.7
+  7/41 equivalent@1.0.3 scored 3.5
+  8/41 find-msvc-tools@0.1.18 scored 6.7
+  9/41 glob@0.3.4 scored 4.7
+  10/41 hashbrown@0.17.2 scored 7.2
+  11/41 indexmap@2.15.0 no_result 
+  12/41 indoc@2.0.8 scored 4.4
+  13/41 itoa@1.0.19 scored 5
+  14/41 libc@0.2.191 scored 7.7
+  15/41 memchr@2.8.4 no_result 
+  16/41 object@0.39.1 scored 4.2
+  17/41 proc-macro2@1.0.107 scored 5.1
+  18/41 psm@0.1.32 scored 5.6
+  19/41 quote@1.0.47 scored 4.3
+  20/41 ref-cast@1.0.27 scored 4.3
+  21/41 ref-cast-impl@1.0.27 scored 4.3
+  22/41 rustversion@1.0.23 scored 4
+  23/41 ryu@1.0.23 scored 4.7
+  24/41 serde@1.0.210 scored 5.2
+  25/41 serde_bytes@0.11.17 scored 4.2
+  26/41 serde_derive@1.0.210 scored 5.2
+  27/41 serde_spanned@0.6.9 scored 7.7
+  28/41 serde_stacker@0.1.12 scored 4
+  29/41 shlex@2.0.1 scored 3.5
+  30/41 stacker@0.1.25 scored 5.6
+  31/41 syn@2.0.56 scored 5.8
+  32/41 syn@3.0.10 scored 5.8
+  33/41 target-triple@0.1.4 no_result 
+  34/41 termcolor@1.4.1 no_result 
+  35/41 toml@0.8.23 scored 7.7
+  36/41 toml_datetime@0.6.11 scored 7.7
+  37/41 trybuild@1.0.101 scored 5.9
+  38/41 unicode-ident@1.0.27 scored 5
+  39/41 winapi-util@0.1.11 no_result 
+  40/41 windows-link@0.2.1 scored 5
+  41/41 windows-sys@0.61.2 scored 5
+
+wrote results-v2/serde_json-1.0.120.csv
+package itself: score=6.5 status=scored osv_advisories=2
+all dependencies: 40 | scored 35 (via trailing slash 0) | no_result 5 | no_repo 0 | error 0 | score<5 15 | with OSV advisories 0
+direct: 12 | scored 11 (via trailing slash 0) | no_result 1 | no_repo 0 | error 0 | score<5 7 | with OSV advisories 0
+indirect: 28 | scored 24 (via trailing slash 0) | no_result 4 | no_repo 0 | error 0 | score<5 8 | with OSV advisories 0
