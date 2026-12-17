@@ -21,19 +21,26 @@ Both comparisons use well-scored roots with at least five scored dependency repo
 
 ```mermaid
 flowchart TD
-    ranked["ecosyste.ms rankings<br/>Downloads and dependent repositories"] --> roots["Sampled package versions"]
-    roots --> trees["deps.dev dependency trees<br/>Cargo lockfile fallback"]
-    trees --> packages["Exact dependency versions"]
-    packages --> sources["Source repository mapping"]
-    sources --> scores["Scorecard results by repository"]
-    packages --> osv["OSV counts by exact version"]
-    trees --> snapshots["Saved CSV snapshots"]
-    scores --> snapshots
-    osv --> snapshots
-    snapshots --> reports["Offline reports for Q1, Q2 and Q3"]
-    roots --> spot["Selected npm and PyPI roots"]
-    spot --> sbom["Lockfiles and Syft SBOMs"]
-    sbom --> guac["GUAC comparison"]
+    subgraph collect["1. Resolve the sample"]
+        direction LR
+        ranked["Download and dependent rankings"] --> trees["deps.dev trees<br/>Cargo lockfiles for failed Cargo trees"]
+    end
+
+    subgraph join["2. Join by two different keys"]
+        direction LR
+        scores["Source repository → Scorecard"] ~~~ osv["Exact package version → OSV"]
+    end
+
+    snapshots["Save trees, repository scores and advisory counts as CSV"]
+
+    subgraph compare["3. Compare the results"]
+        direction LR
+        reports["Offline reports for the three study questions"] ~~~ guac["Syft and GUAC cross-check on selected roots"]
+    end
+
+    collect --> join
+    join --> snapshots
+    snapshots --> compare
 ```
 
 The joins use different units. OSV checks package versions, Scorecard scores repositories, and Q2 counts each linked dependency repository once per root. The GUAC comparison is a cross-check on selected roots.
