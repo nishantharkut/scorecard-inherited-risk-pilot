@@ -1,0 +1,6 @@
+package,version,relation,repo,scorecard_status,score,scorecard_date,scorecard_version,osv_advisories
+github.com/spf13/cobra,v1.8.1,SELF,github.com/spf13/cobra,scored,5.4,2026-11-30,v5.7.0,0
+github.com/cpuguy83/go-md2man/v2,v2.0.4,DIRECT,github.com/cpuguy83/go-md2man,scored,4.1,2026-12-14,v5.7.0,0
+github.com/inconshreveable/mousetrap,v1.1.0,DIRECT,github.com/inconshreveable/mousetrap,scored,2.1,2026-11-30,v5.7.0,0
+github.com/spf13/pflag,v1.0.5,DIRECT,github.com/spf13/pflag,scored,6.3,2026-11-30,v5.7.0,0
+gopkg.in/yaml.v3,v3.0.1,DIRECT,,no_repo,,,,0

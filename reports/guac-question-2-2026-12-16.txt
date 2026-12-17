@@ -1,0 +1,31 @@
+ecosystem	name	version	packages	packages_with_source_in_guac	repos_scored_in_guac	guac_share	same_repos_guac_share	same_repos_api_share	repos_scored_direct	direct_share	root_guac	root_api
+npm	@typescript-eslint/eslint-plugin	8.75.0	98	87	44	0.77	0.77	0.75	51	0.80	6.70	7.00
+npm	axios	1.22.0	25	20	13	0.69	0.69	0.62	18	0.78	7.70	7.40
+npm	body-parser	2.4.0	39	36	25	0.52	0.52	0.48	27	0.56	7.40	7.90
+npm	compression	1.8.2	10	8	9	0.22	0.22	0.22	10	0.40	6.50	7.50
+npm	cssnano-preset-default	9.8.0	42	42	12	0.50	0.50	0.50	10	0.40	7.10	7.40
+npm	express	5.3.0	64	59	48	0.38	0.38	0.35	52	0.40	8.50	8.90
+npm	google-auth-library	11.4.0	22	15	12	0.83	0.83	0.75	18	0.89	7.80	7.90
+npm	serve-static	2.2.1	19	17	18	0.28	0.28	0.28	19	0.37	6.50	7.00
+npm	yargs	18.2.1	13	13	12	1.00	1.00	0.75	11	0.82	6.80	7.20
+pypi	aiobotocore	3.10.0	17	17	15	0.27	0.27	0.20	12	0.25	8.20	8.80
+pypi	azure-identity	1.27.1	13	13	11	0.09	0.09	0.09	9	0.11	6.90	7.00
+pypi	celery	5.7.0	14	13	11	0.36	0.36	0.36	12	0.33	6.90	7.10
+pypi	google-cloud-bigquery	3.47.2	25	23	14	0.07	0.07	0.00	9	0.00	8.30	8.30
+pypi	google-api-python-client	2.204.1	21	20	14	0.00	0.00	0.00	11	0.00	6.80	8.50
+pypi	huggingface-hub	2.7.0	14	14	10	0.20	0.20	0.10	6	0.17	6.90	7.10
+pypi	ipython	9.19.1	15	13	12	0.58	0.58	0.33	14	0.43	7.70	7.60
+pypi	jupyterlab	4.6.7	87	80	67	0.45	0.45	0.28	64	0.33	6.90	7.00
+pypi	keras	3.16.0	12	11	10	0.10	0.10	0.10	8	0.12	7.50	7.40
+pypi	matplotlib	3.11.2	10	9	9	0.22	0.22	0.11	7	0.14	9.10	9.10
+pypi	social-auth-app-django	8.3.0	17	16	15	0.13	0.13	0.13	13	0.15	6.90	7.90
+pypi	streamlit	1.68.0	33	32	25	0.12	0.12	0.08	22	0.09	7.50	7.40
+pypi	tables	3.11.1	26	25	23	0.52	0.52	0.39	20	0.45	6.60	7.10
+pypi	tensorboard	2.22.0	12	11	10	0.10	0.10	0.10	8	0.12	7.30	7.40
+pypi	twine	7.0.0	26	24	21	0.38	0.38	0.38	17	0.47	7.80	7.30
+npm 9 projects. median weak share: GUAC 52%  same repos GUAC 52% API 50%  direct 56% | root score 7 or more in GUAC: 5 | half+ weak GUAC 6 direct 5 | packages without source in GUAC 35 of 332
+pypi 15 projects. median weak share: GUAC 20%  same repos GUAC 20% API 11%  direct 15% | root score 7 or more in GUAC: 8 | half+ weak GUAC 2 direct 0 | packages without source in GUAC 21 of 342
+unique package versions 450 | repos 333 scored in GUAC 276 both 276 cross 5: 24 differ: 191
+GUAC scan dates ['2026-08-24'] .. ['2026-08-24'] median 2026-08-24 | API median 2026-11-30
+package versions with an advisory in GUAC/OSV: 0 []
+no source in GUAC 41 of which deps.dev snapshot has an exact release repo 32 ['@isaacs/nonrecursive-glob-match', 'amqp', 'balanced-match', 'base64-js', 'beautifulsoup4', 'buffer-equal-constant-time', 'combined-stream', 'data-uri-to-buffer', 'debug', 'delayed-stream', 'docutils', 'fast-json-stable-stringify', 'fonttools', 'form-data', 'grpcio-status', 'has-symbols', 'inherits', 'ipaddr.js', 'json-stable-stringify-without-jsonify', 'jwa', 'jws', 'levn', 'namex', 'natural-compare', 'nbconvert', 'ndindex', 'notebook-shim', 'once', 'optionator', 'pandocfilters', 'prelude-ls', 'protobuf', 'pure-eval', 'python3-openid', 'rfc3986', 'safe-buffer', 'stack-data', 'type-check', 'uri-template', 'which']

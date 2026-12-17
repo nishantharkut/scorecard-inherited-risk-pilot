@@ -1,0 +1,169 @@
+READING THIS REPORT
+  A root is the repository behind a sampled package. Packages in one repository count as one root.
+  A dependency repository is the repository behind a direct or indirect dependency of a root.
+  Low means a Scorecard score below 5.0. Roots are grouped by the score of their own repository: "root score 7 or more" and "root score below 7".
+
+SAMPLING: resolved trees among the top 100 in each available ranking (downloads and dependent repositories)
+  cargo: 92 resolved trees (downloads only 18, dependents only 29, both 45)
+    downloads only: median 3.0 dependencies per tree, 12 of 18 trees have 5 or fewer
+    dependents only: median 2 dependencies per tree, 17 of 29 trees have 5 or fewer
+    both: median 4 dependencies per tree, 23 of 45 trees have 5 or fewer
+
+MISSING DATA: Scorecard lookup outcomes for the distinct repositories
+  scored: 1996
+  scored after retrying with a trailing slash: 135
+  scored after retrying with the exact GitHub name: 280
+  no Scorecard result: 1002
+  repository not found on GitHub: 13
+  tree entries with no GitHub repo: 1695 of 108004
+
+COMMON GAPS BY CHECK: scored repositories below 5 on each check
+  Each cell shows low / applicable (percent). A check score of -1 means not applicable and is left out.
+  CII-Best-Practices      cargo 2409/2411 (100%)
+  SAST                    cargo 2323/2381 ( 98%)
+  Branch-Protection       cargo 1732/1781 ( 97%)
+  Fuzzing                 cargo 2198/2409 ( 91%)
+  Pinned-Dependencies     cargo 1481/1645 ( 90%)
+  Security-Policy         cargo 2144/2411 ( 89%)
+  Signed-Releases         cargo  63/ 71 ( 89%)
+  Token-Permissions       cargo 1383/1625 ( 85%)
+  Maintained              cargo 1905/2411 ( 79%)
+  Code-Review             cargo 1781/2410 ( 74%)
+  Dependency-Update-Tool  cargo  10/ 19 ( 53%)
+  Contributors            cargo   1/  8 ( 12%)
+  License                 cargo 179/2411 (  7%)
+  Vulnerabilities         cargo   1/ 20 (  5%)
+  Binary-Artifacts        cargo  23/2411 (  1%)
+  Dangerous-Workflow      cargo   9/1625 (  1%)
+  CI-Tests                cargo   0/  8 (  0%)
+  Packaging               cargo   0/132 (  0%)
+
+LOW DEPENDENCIES BY ROOT SCORE: dependency repositories below 5.0, grouped by the score of the root's own repository
+  Each root is one repository. Only roots with a Scorecard score are counted.
+  roots with 1 or more scored dependency repositories:
+    cargo root score 7 or more: 41 roots. 39 have at least one low dependency repository, 22 have half or more of their dependency repositories low
+    cargo root score below 7: 1627 roots. 1536 have at least one low dependency repository, 856 have half or more of their dependency repositories low
+  roots with 10 or more scored dependency repositories:
+    cargo root score 7 or more: 23 roots. 23 have at least one low dependency repository, 15 have half or more of their dependency repositories low
+    cargo root score below 7: 927 roots. 927 have at least one low dependency repository, 528 have half or more of their dependency repositories low
+
+INHERITED RISK BY DOWNLOAD AND DEPENDENT-REPOSITORY RANKING: counts as above for roots with 10 or more scored dependency repositories
+  Each top list is counted separately. A root can appear in both lists.
+  downloads list, cargo root score 7 or more: 20 roots. 20 have at least one low dependency repository, 12 have half or more of their dependency repositories low
+  downloads list, cargo root score below 7: 606 roots. 606 have at least one low dependency repository, 308 have half or more of their dependency repositories low
+  dependents list, cargo root score 7 or more: 21 roots. 21 have at least one low dependency repository, 15 have half or more of their dependency repositories low
+  dependents list, cargo root score below 7: 829 roots. 829 have at least one low dependency repository, 482 have half or more of their dependency repositories low
+
+MEDIAN SHARE OF LOW DEPENDENCY REPOSITORIES PER ROOT: for each root, the share of its scored dependency repositories below 5, then the median over roots
+  Intervals are a bootstrap 95% interval for the median share and a Wilson 95% interval for roots with a low dependency repository.
+  Both assume independent roots. Roots can share dependencies, so read them as rough.
+  roots with 5 or more scored dependency repositories:
+    all roots, cargo root score 7 or more: 32 roots, median share 50% (interval 42-54%), 32 roots have a low dependency repository (100%, interval 89-100%)
+    all roots, cargo root score below 7: 1231 roots, median share 50% (interval 49-50%), 1228 roots have a low dependency repository (100%, interval 99-100%)
+    downloads list, cargo root score 7 or more: 28 roots, median share 48% (interval 42-51%), 28 roots have a low dependency repository (100%, interval 88-100%)
+    downloads list, cargo root score below 7: 814 roots, median share 48% (interval 47-49%), 812 roots have a low dependency repository (100%, interval 99-100%)
+    dependents list, cargo root score 7 or more: 27 roots, median share 50% (interval 47-55%), 27 roots have a low dependency repository (100%, interval 88-100%)
+    dependents list, cargo root score below 7: 1100 roots, median share 50% (interval 49-50%), 1097 roots have a low dependency repository (100%, interval 99-100%)
+  roots with 10 or more scored dependency repositories:
+    all roots, cargo root score 7 or more: 23 roots, median share 50% (interval 45-54%), 23 roots have a low dependency repository (100%, interval 86-100%)
+    all roots, cargo root score below 7: 927 roots, median share 50% (interval 50-51%), 927 roots have a low dependency repository (100%, interval 100-100%)
+    downloads list, cargo root score 7 or more: 20 roots, median share 50% (interval 43-54%), 20 roots have a low dependency repository (100%, interval 84-100%)
+    downloads list, cargo root score below 7: 606 roots, median share 50% (interval 48-50%), 606 roots have a low dependency repository (100%, interval 99-100%)
+    dependents list, cargo root score 7 or more: 21 roots, median share 52% (interval 50-55%), 21 roots have a low dependency repository (100%, interval 85-100%)
+    dependents list, cargo root score below 7: 829 roots, median share 50% (interval 50-52%), 829 roots have a low dependency repository (100%, interval 100-100%)
+
+SENSITIVITY: median share of low dependency repositories per root, for roots with root score 7 or more and 10 or more scored dependency repositories
+  The cutoff for low changes. Dependency repositories without a score are excluded, assumed at or above the cutoff, or assumed below it. n is the number of roots.
+  below 4, unscored excluded:                     cargo 29% (n=23)
+  below 4, unscored assumed at or above cutoff:   cargo 23% (n=23)
+  below 4, unscored assumed below cutoff:         cargo 43% (n=23)
+  below 5, unscored excluded:                     cargo 50% (n=23)
+  below 5, unscored assumed at or above cutoff:   cargo 43% (n=23)
+  below 5, unscored assumed below cutoff:         cargo 61% (n=23)
+  below 6, unscored excluded:                     cargo 79% (n=23)
+  below 6, unscored assumed at or above cutoff:   cargo 63% (n=23)
+  below 6, unscored assumed below cutoff:         cargo 83% (n=23)
+
+SHARED REPOSITORIES REMOVED: median share of low dependency repositories for roots with root score 7 or more, before and after leaving the 10 most shared low repositories out of every root's dependencies. Roots share dependencies, so the bootstrap intervals above are rough. This shows how much of the result a few hubs carry.
+  cargo: 23 roots, median 50% before, 22 roots, median 43% after
+    removed: github.com/dtolnay/quote, github.com/rust-lang/cfg-if, github.com/cuviper/autocfg, github.com/dtolnay/ryu, github.com/rust-num/num-traits, github.com/retep998/winapi-rs, github.com/matklad/once_cell, github.com/dtolnay/rustversion, github.com/tokio-rs/slab, github.com/burntsushi/winapi-util
+
+OTHER CHOICES: median share of low dependency repositories (below 5.0) per root, for each cutoff of the root's own score and each minimum number of scored dependency repositories. Unscored repositories are excluded. n is the number of roots.
+  cargo, own score 6 or more: min 5: 50% (n=86)   min 10: 52% (n=68)   min 20: 55% (n=47)
+  cargo, own score 7 or more: min 5: 50% (n=32)   min 10: 50% (n=23)   min 20: 54% (n=15)
+  cargo, own score 8 or more: min 5: 43% (n=8)   min 10: 43% (n=6)   min 20: 50% (n=4)
+
+MOST SHARED LOW DEPENDENCY REPOSITORIES: low repositories that appear under the most distinct root repositories (a package with no linked repository is not counted)
+  1320 distinct low repositories, 24259 links between a root and a low repository
+  most shared first (roots, score, repository):
+  1570 roots  4.3  github.com/dtolnay/quote
+  1104 roots  3.9  github.com/rust-lang/cfg-if
+  697 roots  3.3  github.com/cuviper/autocfg
+  676 roots  4.7  github.com/dtolnay/ryu
+  572 roots  3.8  github.com/rust-num/num-traits
+  557 roots  2.5  github.com/retep998/winapi-rs
+  539 roots  4.0  github.com/matklad/once_cell
+  497 roots  4.0  github.com/dtolnay/rustversion
+  494 roots  4.8  github.com/tokio-rs/slab
+  483 roots  4.0  github.com/burntsushi/winapi-util
+  the 10 most shared account for 7189 of 24259 links
+  repositories under 2 or more roots: 805 of 1320
+
+CHECKS SCORING 0 IN THE 10 MOST SHARED LOW REPOSITORIES
+  1570 roots  4.3  github.com/dtolnay/quote  zero-score checks: Branch-Protection, CII-Best-Practices, Code-Review, Fuzzing, Pinned-Dependencies, SAST
+  1104 roots  3.9  github.com/rust-lang/cfg-if  zero-score checks: Branch-Protection, CII-Best-Practices, Fuzzing, Maintained, SAST, Token-Permissions
+  697 roots  3.3  github.com/cuviper/autocfg  zero-score checks: CII-Best-Practices, Code-Review, Fuzzing, Pinned-Dependencies, SAST, Security-Policy, Token-Permissions
+  676 roots  4.7  github.com/dtolnay/ryu  zero-score checks: Branch-Protection, CII-Best-Practices, Code-Review, Maintained, Pinned-Dependencies, SAST
+  572 roots  3.8  github.com/rust-num/num-traits  zero-score checks: CII-Best-Practices, Fuzzing, Maintained, Pinned-Dependencies, SAST, Security-Policy, Token-Permissions
+  557 roots  2.5  github.com/retep998/winapi-rs  zero-score checks: Binary-Artifacts, CII-Best-Practices, Fuzzing, Maintained, Pinned-Dependencies, SAST, Security-Policy, Token-Permissions
+  539 roots  4.0  github.com/matklad/once_cell  zero-score checks: Branch-Protection, CII-Best-Practices, Fuzzing, Maintained, SAST, Security-Policy, Token-Permissions
+  497 roots  4.0  github.com/dtolnay/rustversion  zero-score checks: Branch-Protection, CII-Best-Practices, Code-Review, Fuzzing, Maintained, Pinned-Dependencies, SAST
+  494 roots  4.8  github.com/tokio-rs/slab  zero-score checks: CII-Best-Practices, Fuzzing, Pinned-Dependencies, SAST, Token-Permissions
+  483 roots  4.0  github.com/burntsushi/winapi-util  zero-score checks: Branch-Protection, CII-Best-Practices, Fuzzing, Maintained, Pinned-Dependencies, SAST, Security-Policy
+  Maintained check score 5 or more: 0 of 10 repositories
+  number of repositories scoring 0 on each check, out of these 10: CII-Best-Practices 10, SAST 10, Fuzzing 9, Pinned-Dependencies 8, Maintained 7, Branch-Protection 6, Token-Permissions 6, Security-Policy 5, Code-Review 4, Binary-Artifacts 1
+
+OSV ADVISORIES: advisories on the exact dependency package versions, not whether the code is reachable
+  dependency repository below 5.0: 2602 package versions, 167 with at least one advisory
+  dependency repository 5.0 or more: 1391 package versions, 120 with at least one advisory
+  no repository or no score: 1408 package versions, 81 with at least one advisory
+  roots with OSV results for 10 or more distinct dependency versions:
+    cargo root score 7 or more: 28 roots, 18 with an advisory on at least one dependency version (64%, interval 46-79%)
+    cargo root score below 7: 1098 roots, 733 with an advisory on at least one dependency version (67%, interval 64-69%)
+
+ADVISORIES AND REPOSITORY SCORE: share of dependency package versions with an OSV advisory, by whether their repository scores below 5.0, with the odds ratio (low against 5.0 or more) and a 95% interval from resampling whole repositories. Not adjusted for package age or popularity.
+  cargo: 167 of 2602 (6.4%) below 5.0, 120 of 1391 (8.6%) at 5.0 or more, odds ratio 0.73 [0.45 to 1.22]
+
+DIRECT AND INDIRECT DEPENDENCIES: distinct dependency repositories below 5.0, the root's own repository left out
+  cargo direct dependency repositories: 1368 scored, 1140 below 5.0 (83%)
+  cargo indirect dependency repositories: 1089 scored, 893 below 5.0 (82%)
+
+DEPTH: for scored roots with 5 or more low dependency repositories, the share of them reached only through indirect dependencies (median over roots)
+  cargo: 926 roots, median 83%
+
+OWN SCORE AND DEPENDENCIES: roots with 10 or more scored dependency repositories, Spearman correlation of the root's own score with its share of dependency repositories below 5.0, and the median share for each band of own score
+  cargo: 950 roots, Spearman -0.08
+    1 to 2: 54% (32), 2 to 3: 51% (243), 3 to 4: 50% (332), 4 to 5: 50% (176), 5 to 6: 49% (99), 6 to 7: 52% (45), 7 to 8: 52% (17), 8 to 9: 43% (6)
+
+ONE-CHECK SCORE SIMULATION: weak dependency repositories (below 5.0) whose published aggregate would reach 5.0 if one check that ran scored 10, with every other check and the set of checks unchanged. This is score arithmetic, not a measured fix: a 10 can take several changes and one change can move several checks.
+  cargo: 1341 weak repositories, aggregate reproduced from the checks for 1341, 284 reach 5.0 with one check (281 using the unrounded aggregate)
+    Branch-Protection did not run (-1 or absent) for 294 of them, so its row covers only repositories where it ran
+    Token-Permissions         212 of   807 where it ran below 10 (16% of reproduced)
+    Maintained                177 of  1268 where it ran below 10 (13% of reproduced)
+    SAST                      157 of  1335 where it ran below 10 (12% of reproduced)
+    Pinned-Dependencies       141 of   856 where it ran below 10 (11% of reproduced)
+    Code-Review               139 of  1299 where it ran below 10 (10% of reproduced)
+    Branch-Protection         133 of  1047 where it ran below 10 (10% of reproduced)
+    Fuzzing                   131 of  1263 where it ran below 10 (10% of reproduced)
+    Security-Policy           127 of  1294 where it ran below 10 (9% of reproduced)
+
+SCORE COMPARABILITY: Scorecard aggregate scores rest on different sets of checks
+  2411 scored repositories, 36 different sets of scored checks
+  three-check score = mean of Maintained, Code-Review, Security-Policy, for the 2410 repositories that have all three
+  Spearman correlation between the aggregate score and the three-check score: 0.82
+  176 of 2410 repositories change their below-5.0 classification when the aggregate score is replaced by the three-check score (7%)
+
+SCAN AGE AND VERSION
+  Scorecard versions: 11  oldest scan: 2022-08-15
+  scans before 2026-06-14 (the same cutoff for every snapshot): 17 of 2411
+  scans with no date: 0 of 2411

@@ -1,0 +1,6 @@
+Median share of dependency repositories below 5, roots with root score 7 or more and 10 or more scored dependency repositories, before and after correcting stale scores
+2026-12-17-npm-pypi-top5000: 88 scores replaced by a newer result, 65 repositories gone from GitHub
+  npm: 65% of 47 roots before, 64% of 45 after
+  pypi: 17% of 76 roots before, 17% of 73 after
+2026-12-17-cargo-top5000-lock: 11 scores replaced by a newer result, 3 repositories gone from GitHub
+  cargo: 53% of 44 roots before, 52% of 45 after

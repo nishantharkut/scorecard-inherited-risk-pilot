@@ -1,0 +1,1946 @@
+ecosystem,name,default,published,graph
+npm,semver,7.8.6,2026-11-02,ok
+npm,minimatch,11.0.13,2026-12-12,ok
+npm,debug,4.4.3,2025-09-13,ok
+npm,ansi-styles,7.0.0,2026-07-26,ok
+npm,brace-expansion,5.1.5,2026-12-16,none (404)
+npm,lru-cache,11.6.0,2026-12-10,ok
+npm,commander,15.1.0,2026-11-07,ok
+npm,ms,2.1.3,2020-12-08,ok
+npm,string-width,9.0.0,2026-11-11,ok
+npm,picomatch,4.0.7,2026-08-24,ok
+npm,strip-ansi,7.2.0,2026-02-26,ok
+npm,ansi-regex,6.6.0,2026-11-08,ok
+npm,tslib,2.9.1,2026-10-30,ok
+npm,supports-color,11.0.0,2026-07-26,ok
+npm,@types/node,26.6.12,2026-12-10,ok
+npm,chalk,6.0.1,2026-09-27,ok
+npm,emoji-regex,11.0.0,2026-09-15,ok
+npm,wrap-ansi,11.0.0,2026-12-16,none (404)
+npm,balanced-match,5.0.1,2026-12-14,none (404)
+npm,glob,15.0.5,2026-12-14,none (404)
+npm,ajv,8.20.0,2026-04-24,ok
+npm,type-fest,6.0.3,2026-11-19,ok
+npm,eslint-visitor-keys,5.0.1,2026-02-20,ok
+npm,undici-types,8.14.1,2026-12-04,ok
+npm,readable-stream,4.8.0,2026-10-08,ok
+npm,entities,9.0.0,2026-10-29,ok
+npm,source-map,0.8.0,2026-07-20,ok
+npm,which,7.0.0,2026-05-08,ok
+npm,escape-string-regexp,5.0.0,2021-04-17,ok
+npm,json-schema-traverse,1.0.0,2020-12-13,ok
+npm,react-is,19.3.1,2026-10-14,ok
+npm,safe-buffer,5.2.1,2020-05-10,ok
+npm,p-limit,7.3.3,2026-09-18,ok
+npm,zod,4.6.7,2026-10-12,ok
+npm,color-convert,3.1.3,2025-11-14,ok
+npm,color-name,2.1.1,2026-07-22,ok
+npm,typescript,7.0.2,2026-07-08,ok
+npm,iconv-lite,0.7.3,2026-07-03,ok
+npm,ignore,7.0.18,2026-12-15,none (404)
+npm,glob-parent,7.0.0,2026-11-17,ok
+npm,find-up,8.0.0,2025-09-16,ok
+npm,esbuild,0.28.2,2026-08-08,ok
+npm,mime-db,1.54.0,2025-03-18,ok
+npm,yallist,5.0.0,2024-04-09,ok
+npm,postcss,8.5.35,2026-12-11,ok
+npm,path-key,4.0.0,2021-04-09,ok
+npm,locate-path,8.0.0,2025-09-15,ok
+npm,ws,8.23.3,2026-12-16,none (404)
+npm,signal-exit,4.1.0,2023-07-29,ok
+npm,isexe,4.0.0,2026-02-09,ok
+npm,agent-base,9.0.0,2026-04-01,ok
+npm,p-locate,7.0.0,2026-02-03,ok
+npm,has-flag,5.0.1,2021-07-19,ok
+npm,mime-types,3.0.2,2025-11-20,ok
+npm,js-yaml,5.6.0,2026-12-09,ok
+npm,@babel/types,8.1.8,2026-12-15,none (404)
+npm,nanoid,6.0.2,2026-10-05,ok
+npm,yargs,18.2.1,2026-12-08,ok
+npm,magic-string,1.5.0,2026-12-15,none (404)
+npm,@babel/parser,8.1.8,2026-12-15,none (404)
+npm,https-proxy-agent,9.1.0,2026-06-08,ok
+npm,yargs-parser,22.0.1,2026-12-15,none (404)
+npm,@esbuild/linux-x64,0.28.2,2026-08-08,ok
+npm,js-tokens,10.0.3,2026-12-14,none (404)
+npm,argparse,3.0.4,2026-10-24,ok
+npm,string_decoder,1.4.0,2026-11-26,ok
+npm,uuid,14.0.3,2026-10-10,ok
+npm,content-type,3.1.1,2026-09-17,ok
+npm,isarray,2.0.5,2019-07-08,ok
+npm,@jridgewell/trace-mapping,0.3.31,2025-09-10,ok
+npm,cliui,9.0.1,2025-03-17,ok
+npm,@babel/helper-validator-identifier,8.1.8,2026-12-15,none (404)
+npm,cross-spawn,8.0.0,2026-11-29,ok
+npm,@babel/code-frame,8.1.8,2026-12-15,none (404)
+npm,whatwg-url,17.3.2,2026-12-13,none (404)
+npm,pnpm,12.29.0,2026-12-10,ok
+npm,picocolors,1.1.1,2024-10-16,ok
+npm,undici,8.14.1,2026-12-04,ok
+npm,@jridgewell/sourcemap-codec,1.6.0,2026-08-28,ok
+npm,cookie,2.0.2,2026-11-05,ok
+npm,shebang-command,2.0.0,2019-09-06,ok
+npm,shebang-regex,4.0.0,2021-08-13,ok
+npm,acorn,8.19.2,2026-12-11,ok
+npm,is-fullwidth-code-point,5.1.0,2025-08-31,ok
+npm,webidl-conversions,8.0.1,2026-01-02,ok
+npm,@babel/helper-string-parser,8.1.8,2026-12-15,none (404)
+npm,hasown,2.0.4,2026-05-28,ok
+npm,path-to-regexp,9.0.1,2026-12-04,ok
+npm,yaml,2.9.1,2026-09-11,ok
+npm,tr46,7.0.0,2026-10-04,ok
+npm,detect-libc,2.1.2,2025-10-05,ok
+npm,@babel/generator,8.1.8,2026-12-15,none (404)
+npm,json5,2.2.3,2022-12-31,ok
+npm,minipass,7.1.3,2026-02-19,ok
+npm,negotiator,1.1.0,2026-08-20,ok
+npm,pretty-format,30.5.1,2026-09-01,ok
+npm,globals,17.15.0,2026-12-01,ok
+npm,@types/estree,1.0.11,2026-11-25,ok
+npm,source-map-js,1.3.0,2026-11-29,ok
+npm,es-module-lexer,3.0.6,2026-12-14,none (404)
+npm,resolve-from,5.0.0,2019-04-15,ok
+npm,path-exists,5.0.0,2021-08-12,ok
+npm,graceful-fs,4.2.12,2026-11-12,ok
+npm,@babel/traverse,8.1.8,2026-12-15,none (404)
+npm,resolve,1.22.14,2026-11-03,ok
+npm,fs-extra,11.4.1,2026-09-22,ok
+npm,fast-deep-equal,3.1.3,2020-06-08,ok
+npm,@jridgewell/resolve-uri,3.1.3,2026-11-13,ok
+npm,function-bind,1.1.2,2023-10-12,ok
+npm,convert-source-map,2.0.0,2022-10-17,ok
+npm,inherits,2.0.4,2019-06-19,ok
+npm,tinyglobby,0.2.17,2026-05-30,ok
+npm,punycode,2.3.1,2023-10-30,ok
+npm,@babel/runtime,8.1.8,2026-12-15,none (404)
+npm,fdir,6.5.0,2025-08-14,ok
+npm,get-intrinsic,1.3.0,2025-02-22,ok
+npm,node-fetch,3.3.2,2023-07-25,ok
+npm,@oxc-project/types,0.163.0,2026-12-14,none (404)
+npm,estree-walker,3.0.3,2023-01-20,ok
+npm,estraverse,5.3.0,2021-10-25,ok
+npm,caniuse-lite,1.0.30001834,2026-12-15,none (404)
+npm,@jridgewell/gen-mapping,0.3.13,2025-08-12,ok
+npm,has-symbols,1.1.0,2024-12-02,ok
+npm,gopd,1.2.0,2024-12-04,ok
+npm,escalade,3.2.0,2024-08-29,ok
+npm,es-define-property,1.0.1,2024-12-06,ok
+npm,is-stream,4.0.1,2024-02-19,ok
+npm,es-errors,1.3.0,2024-02-05,ok
+npm,vite,8.4.4,2026-12-15,none (404)
+npm,chokidar,6.0.1,2026-12-10,ok
+npm,dunder-proto,1.0.1,2024-12-17,ok
+npm,@babel/template,8.1.5,2026-12-02,ok
+npm,readdirp,5.1.1,2026-08-06,ok
+npm,scheduler,0.28.0,2026-09-09,ok
+npm,get-stream,9.0.1,2024-03-16,ok
+npm,math-intrinsics,1.1.0,2024-12-19,ok
+npm,get-proto,1.0.1,2025-01-02,ok
+npm,statuses,3.0.0,2026-11-30,ok
+npm,electron-to-chromium,1.5.508,2026-12-16,none (404)
+npm,browserslist,4.29.6,2026-11-16,ok
+npm,strip-json-comments,5.1.0,2026-11-14,ok
+npm,path-scurry,4.1.2,2026-12-13,none (404)
+npm,qs,6.17.2,2026-12-10,ok
+npm,call-bind-apply-helpers,1.0.2,2025-02-12,ok
+npm,yocto-queue,1.2.2,2025-11-11,ok
+npm,dotenv,18.0.10,2026-11-09,ok
+npm,node-releases,2.0.69,2026-12-10,ok
+npm,y18n,5.0.8,2021-04-07,ok
+npm,react,19.3.1,2026-10-14,ok
+npm,eslint-scope,9.1.3,2026-12-11,ok
+npm,onetime,8.0.0,2026-02-02,ok
+npm,update-browserslist-db,1.4.0,2026-11-16,ok
+npm,jiti,2.7.0,2026-05-05,ok
+npm,@babel/core,8.1.8,2026-12-15,none (404)
+npm,object-inspect,1.14.0,2026-11-18,ok
+npm,@babel/helper-compilation-targets,8.1.5,2026-12-02,ok
+npm,is-glob,4.0.3,2021-09-29,ok
+npm,side-channel,1.1.1,2026-06-08,ok
+npm,@babel/helpers,8.1.8,2026-12-15,none (404)
+npm,react-dom,19.3.1,2026-10-14,ok
+npm,safer-buffer,2.1.2,2018-04-08,ok
+npm,lightningcss,1.33.0,2026-07-20,ok
+npm,csstype,3.2.4,2026-11-17,ok
+npm,parse5,8.1.1,2026-11-07,ok
+npm,@babel/helper-module-transforms,8.1.8,2026-12-15,none (404)
+npm,@babel/helper-globals,8.1.7,2026-12-11,ok
+npm,@babel/helper-module-imports,8.1.5,2026-12-02,ok
+npm,@babel/compat-data,8.1.7,2026-12-11,ok
+npm,baseline-browser-mapping,2.11.44,2026-12-11,ok
+npm,http-errors,2.0.1,2025-11-20,ok
+npm,jsesc,3.1.0,2024-12-11,ok
+npm,@babel/helper-validator-option,8.1.5,2026-12-02,ok
+npm,buffer,6.0.3,2020-11-23,ok
+npm,camelcase,10.0.0,2026-10-12,ok
+npm,@rolldown/pluginutils,1.1.2,2026-12-09,ok
+npm,form-data,4.0.7,2026-12-08,ok
+npm,jose,6.3.1,2026-12-08,ok
+npm,once,1.4.0,2016-09-06,ok
+npm,@typescript-eslint/types,8.76.0,2026-12-14,none (404)
+npm,encodeurl,3.0.1,2026-11-12,ok
+npm,call-bound,1.0.4,2025-03-03,ok
+npm,side-channel-list,1.0.1,2026-04-08,ok
+npm,tinyexec,1.5.1,2026-12-06,ok
+npm,aria-query,5.3.2,2024-09-20,ok
+npm,object-assign,4.1.1,2017-01-16,ok
+npm,has-tostringtag,1.0.2,2024-02-01,ok
+npm,minimist,1.2.8,2023-02-09,ok
+npm,accepts,1.3.9,2026-12-07,ok
+npm,side-channel-map,1.0.1,2024-12-11,ok
+npm,side-channel-weakmap,1.0.2,2024-12-11,ok
+npm,execa,10.2.1,2026-10-23,ok
+npm,open,11.0.4,2026-09-14,ok
+npm,require-from-string,2.0.2,2018-04-09,ok
+npm,base64-js,1.5.1,2020-11-11,ok
+npm,@radix-ui/react-slot,1.5.3,2026-12-07,ok
+npm,is-number,7.0.0,2018-07-04,ok
+npm,type-is,3.0.0,2026-09-21,ok
+npm,@vitest/spy,5.1.2,2026-11-25,ok
+npm,finalhandler,2.1.1,2025-12-01,ok
+npm,fast-uri,4.2.4,2026-11-24,ok
+npm,@typescript-eslint/typescript-estree,8.76.0,2026-12-14,none (404)
+npm,@typescript-eslint/visitor-keys,8.76.0,2026-12-14,none (404)
+npm,keyv,6.2.0,2026-12-07,ok
+npm,on-finished,2.4.2,2026-10-22,ok
+npm,util-deprecate,1.0.2,2015-10-07,ok
+npm,is-core-module,2.19.0,2026-12-16,none (404)
+npm,universalify,2.0.1,2023-11-01,ok
+npm,@types/react,19.3.4,2026-12-14,none (404)
+npm,media-typer,2.0.0,2026-05-27,ok
+npm,espree,11.2.0,2026-03-06,ok
+npm,ini,7.0.0,2026-05-08,ok
+npm,send,1.2.1,2025-12-15,ok
+npm,es-set-tostringtag,2.1.0,2025-01-02,ok
+npm,lightningcss-linux-x64-gnu,1.33.0,2026-07-20,ok
+npm,get-caller-file,2.0.5,2019-03-09,ok
+npm,@jridgewell/remapping,2.3.5,2025-08-12,ok
+npm,fresh,3.0.0,2026-12-02,ok
+npm,@opentelemetry/core,3.1.2,2026-12-02,ok
+npm,chai,6.3.0,2026-09-30,ok
+npm,@babel/helper-plugin-utils,8.1.5,2026-12-02,ok
+npm,depd,2.0.0,2018-10-26,ok
+npm,fill-range,7.1.1,2024-05-21,ok
+npm,content-disposition,3.1.0,2026-11-18,ok
+npm,serve-static,2.2.1,2025-12-15,ok
+npm,@typescript-eslint/scope-manager,8.76.0,2026-12-14,none (404)
+npm,whatwg-mimetype,5.0.0,2026-01-20,ok
+npm,esutils,2.0.3,2019-07-31,ok
+npm,strip-bom,5.0.0,2021-04-16,ok
+npm,micromatch,4.0.8,2024-08-23,ok
+npm,braces,3.0.3,2024-05-21,ok
+npm,ipaddr.js,2.5.0,2026-08-04,ok
+npm,raw-body,4.0.0,2026-07-12,ok
+npm,to-regex-range,5.0.1,2019-04-07,ok
+npm,flatted,3.6.1,2026-12-04,ok
+npm,npm-run-path,6.0.0,2024-08-26,ok
+npm,fast-json-stable-stringify,2.1.0,2019-12-14,ok
+npm,eslint,10.17.0,2026-12-11,ok
+npm,rimraf,6.1.5,2026-12-12,ok
+npm,cookie-signature,1.2.2,2024-10-29,ok
+npm,@radix-ui/react-primitive,2.2.3,2026-12-07,ok
+npm,is-wsl,3.1.1,2026-02-15,ok
+npm,imurmurhash,0.1.4,2013-08-24,ok
+npm,@smithy/types,4.21.0,2026-12-04,ok
+npm,mime,4.1.2,2026-10-27,ok
+npm,express,5.3.0,2026-10-09,ok
+npm,human-signals,8.0.1,2025-03-29,ok
+npm,gensync,1.0.0-beta.2,2020-10-27,ok
+npm,body-parser,2.4.0,2026-10-22,ok
+npm,file-entry-cache,11.1.5,2026-06-27,ok
+npm,pathe,2.0.3,2025-02-11,ok
+npm,std-env,4.3.0,2026-09-29,ok
+npm,@typescript-eslint/utils,8.76.0,2026-12-14,none (404)
+npm,setprototypeof,1.2.0,2019-07-18,ok
+npm,@eslint-community/eslint-utils,4.10.1,2026-07-22,ok
+npm,lodash,4.18.1,2026-04-01,ok
+npm,uri-js,4.4.1,2021-01-10,ok
+npm,playwright-core,1.66.0,2026-12-10,ok
+npm,fast-glob,3.3.3,2025-01-05,ok
+npm,ajv-formats,3.0.1,2024-03-30,ok
+npm,ci-info,4.5.0,2026-11-09,ok
+npm,http-proxy-agent,9.1.0,2026-06-08,ok
+npm,diff,9.0.0,2026-04-13,none (404)
+npm,enhanced-resolve,5.27.3,2026-12-15,none (404)
+npm,@types/react-dom,19.3.0,2026-09-09,ok
+npm,range-parser,2.0.0,2026-11-18,ok
+npm,@standard-schema/spec,1.1.0,2025-12-15,ok
+npm,pako,3.0.3,2026-10-26,ok
+npm,flat-cache,6.1.23,2026-06-27,ok
+npm,is-docker,4.0.0,2025-09-15,ok
+npm,tough-cookie,6.1.1,2026-12-11,ok
+npm,bytes,3.1.2,2022-01-28,ok
+npm,eventemitter3,5.0.4,2026-01-19,ok
+npm,dom-accessibility-api,0.7.1,2025-11-27,ok
+npm,prelude-ls,1.2.1,2020-04-02,ok
+npm,esrecurse,4.3.0,2020-08-31,ok
+npm,concat-map,0.0.2,2022-10-12,ok
+npm,acorn-jsx,5.3.2,2021-07-09,ok
+npm,fast-levenshtein,3.0.0,2020-07-22,ok
+npm,callsites,4.2.0,2024-06-29,ok
+npm,natural-compare,1.4.0,2016-07-22,ok
+npm,tapable,2.3.6,2026-12-05,ok
+npm,@types/json-schema,7.0.15,2023-11-07,ok
+npm,esquery,1.7.0,2025-12-31,ok
+npm,levn,0.4.1,2020-04-04,ok
+npm,vitest,5.1.2,2026-11-25,ok
+npm,require-directory,2.1.1,2015-05-28,ok
+npm,jsonfile,6.2.1,2026-04-20,ok
+npm,is-plain-obj,4.1.0,2022-06-15,ok
+npm,source-map-support,0.5.21,2021-11-19,ok
+npm,normalize-path,3.0.0,2018-04-19,ok
+npm,path-parse,1.0.7,2021-05-25,ok
+npm,@jest/types,30.5.1,2026-09-01,ok
+npm,type-check,0.4.0,2020-04-03,ok
+npm,@vitest/mocker,5.1.2,2026-11-25,ok
+npm,parse-json,8.3.0,2025-04-09,ok
+npm,@vitest/pretty-format,5.1.2,2026-11-25,ok
+npm,@radix-ui/react-compose-refs,1.1.7,2026-12-07,ok
+npm,optionator,0.9.4,2024-04-26,ok
+npm,supports-preserve-symlinks-flag,1.0.0,2022-01-03,ok
+npm,strip-final-newline,4.0.0,2023-12-13,ok
+npm,merge-descriptors,2.0.0,2023-11-16,ok
+npm,@eslint-community/regexpp,4.12.4,2026-11-27,ok
+npm,toidentifier,1.0.1,2021-11-14,ok
+npm,prettier,3.10.3,2026-12-14,none (404)
+npm,fastq,1.20.5,2026-12-14,none (404)
+npm,import-fresh,4.0.1,2026-09-25,ok
+npm,json-stable-stringify-without-jsonify,1.0.1,2016-12-15,ok
+npm,@typescript-eslint/parser,8.76.0,2026-12-14,none (404)
+npm,es-object-atoms,1.1.2,2026-05-22,ok
+npm,tinyrainbow,3.2.1,2026-12-05,ok
+npm,@aws-sdk/types,3.975.2,2026-12-04,ok
+npm,word-wrap,1.2.5,2023-07-22,ok
+npm,deep-is,0.1.4,2021-09-04,ok
+npm,postcss-selector-parser,7.2.1,2026-11-12,ok
+npm,tailwindcss,4.3.5,2026-11-06,ok
+npm,@opentelemetry/resources,3.1.2,2026-12-02,ok
+npm,ee-first,1.1.1,2015-05-25,ok
+npm,escape-html,1.0.3,2015-09-01,ok
+npm,mdn-data,2.39.0,2026-12-15,none (404)
+npm,@jest/schemas,30.5.0,2026-08-28,ok
+npm,parseurl,1.3.3,2019-04-16,ok
+npm,playwright,1.66.0,2026-12-10,ok
+npm,@eslint/js,10.0.1,2026-02-06,ok
+npm,@typescript-eslint/tsconfig-utils,8.76.0,2026-12-14,none (404)
+npm,parent-module,3.2.0,2025-09-15,ok
+npm,@typescript-eslint/type-utils,8.76.0,2026-12-14,none (404)
+npm,@vitest/utils,5.1.2,2026-11-25,ok
+npm,combined-stream,1.0.8,2019-05-12,ok
+npm,vary,2.0.0,2026-11-24,ok
+npm,etag,2.0.0,2026-11-21,ok
+npm,css-tree,3.2.1,2026-03-05,ok
+npm,reusify,1.1.0,2025-02-25,ok
+npm,cli-cursor,5.0.0,2024-07-26,ok
+npm,delayed-stream,1.0.0,2015-04-30,ok
+npm,ansi-escapes,7.3.0,2026-02-04,ok
+npm,@typescript-eslint/project-service,8.76.0,2026-12-14,none (404)
+npm,restore-cursor,5.1.0,2024-07-26,ok
+npm,make-dir,5.1.0,2025-09-10,ok
+npm,@opentelemetry/api-logs,0.223.0,2026-10-06,ok
+npm,@humanwhocodes/module-importer,1.0.1,2022-08-18,ok
+npm,is-unicode-supported,2.1.0,2024-09-09,ok
+npm,ieee754,1.2.1,2020-10-27,ok
+npm,is-extglob,2.1.1,2016-12-11,ok
+npm,rolldown,1.5.1,2026-12-16,none (404)
+npm,tinybench,6.2.5,2026-11-23,ok
+npm,asynckit,0.5.0,2025-12-18,ok
+npm,obug,3.0.0,2026-09-09,ok
+npm,is-arrayish,0.3.4,2025-09-13,ok
+npm,@typescript-eslint/eslint-plugin,8.76.0,2026-12-14,none (404)
+npm,assertion-error,2.0.1,2023-10-18,ok
+npm,slash,5.1.0,2023-05-09,ok
+npm,lines-and-columns,2.0.4,2023-11-07,ok
+npm,unpipe,1.0.0,2015-06-14,ok
+npm,why-is-node-running,3.2.3,2026-10-09,ok
+npm,kleur,4.1.5,2022-06-26,ok
+npm,@nodelib/fs.scandir,4.0.1,2024-12-01,ok
+npm,run-parallel,1.2.0,2021-02-10,ok
+npm,clsx,2.1.1,2024-04-23,ok
+npm,@nodelib/fs.stat,4.0.0,2024-12-01,ok
+npm,queue-microtask,1.2.3,2021-03-22,ok
+npm,saxes,6.0.0,2021-11-07,ok
+npm,mkdirp,3.0.1,2023-04-24,ok
+npm,@sinclair/typebox,0.34.52,2026-07-11,ok
+npm,domutils,4.1.2,2026-12-04,ok
+npm,expect-type,1.4.0,2026-06-25,ok
+npm,cosmiconfig,10.0.1,2026-08-30,ok
+npm,sharp,0.35.6,2026-11-28,ok
+npm,@nodelib/fs.walk,3.0.1,2024-12-01,ok
+npm,get-tsconfig,4.14.7,2026-12-06,ok
+npm,retry,0.13.1,2021-06-21,ok
+npm,merge2,1.4.1,2020-06-03,ok
+npm,doctrine,3.0.0,2018-11-10,ok
+npm,@eslint/core,1.2.1,2026-04-08,ok
+npm,rollup,4.71.1,2026-12-15,none (404)
+npm,wrappy,1.0.2,2016-05-17,ok
+npm,@types/unist,3.0.3,2024-08-15,ok
+npm,proxy-addr,2.0.8,2026-09-15,ok
+npm,domhandler,6.0.1,2026-03-17,ok
+npm,has-property-descriptors,1.0.2,2024-02-13,ok
+npm,jest-worker,30.5.1,2026-09-01,ok
+npm,fflate,0.8.4,2026-12-07,ok
+npm,@types/chai,5.2.3,2025-10-20,ok
+npm,dom-serializer,3.2.0,2026-12-03,ok
+npm,jsdom,31.3.0,2026-12-13,none (404)
+npm,define-data-property,1.1.4,2024-02-13,ok
+npm,@aws-sdk/core,3.982.0,2026-12-14,none (404)
+npm,forwarded,0.2.0,2021-05-31,ok
+npm,cjs-module-lexer,2.3.0,2026-10-05,ok
+npm,call-bind,1.0.9,2026-04-09,ok
+npm,buffer-from,1.1.2,2021-07-29,ok
+npm,@eslint/plugin-kit,0.7.3,2026-09-03,ok
+npm,@eslint/config-array,0.23.7,2026-11-27,ok
+npm,dequal,2.0.3,2022-07-11,ok
+npm,jest-util,30.5.1,2026-09-01,ok
+npm,@humanwhocodes/retry,0.4.3,2025-05-07,ok
+npm,@radix-ui/react-context,1.3.2,2026-12-07,ok
+npm,@opentelemetry/api,1.10.0,2026-10-20,ok
+npm,proxy-from-env,2.1.0,2026-03-14,ok
+npm,loose-envify,1.4.0,2018-07-10,ok
+npm,@humanfs/node,0.17.0,2026-09-10,ok
+npm,slice-ansi,10.0.1,2026-11-08,ok
+npm,json-buffer,3.0.1,2018-09-10,ok
+npm,log-symbols,7.0.1,2025-05-21,ok
+npm,@smithy/node-http-handler,4.14.2,2026-11-04,ok
+npm,@eslint/object-schema,3.0.5,2026-04-08,ok
+npm,@smithy/core,3.43.1,2026-12-15,none (404)
+npm,which-typed-array,1.1.24,2026-09-18,ok
+npm,json-parse-even-better-errors,6.0.0,2026-05-08,ok
+npm,define-lazy-prop,3.0.0,2021-04-14,ok
+npm,extend,3.0.2,2018-07-19,ok
+npm,tsconfig-paths,4.2.0,2023-03-29,ok
+npm,use-sync-external-store,1.7.0,2026-09-09,ok
+npm,esprima,4.0.1,2018-07-13,ok
+npm,@noble/hashes,2.5.0,2026-12-06,ok
+npm,@aws-sdk/token-providers,3.1191.0,2026-12-15,none (404)
+npm,@rolldown/binding-linux-x64-gnu,1.5.1,2026-12-16,none (404)
+npm,tldts-core,7.6.9,2026-12-15,none (404)
+npm,gaxios,8.4.0,2026-12-08,ok
+npm,indent-string,6.0.0,2026-11-15,ok
+npm,@opentelemetry/semantic-conventions,1.45.0,2026-11-06,ok
+npm,html-encoding-sniffer,7.0.0,2026-09-21,ok
+npm,@humanfs/core,0.20.0,2026-09-10,ok
+npm,end-of-stream,1.4.5,2025-06-16,ok
+npm,tar-stream,3.3.0,2026-11-23,ok
+npm,domelementtype,3.0.0,2026-03-17,ok
+npm,ts-api-utils,2.5.0,2026-03-19,ok
+npm,core-util-is,1.0.3,2021-08-31,ok
+npm,set-function-length,1.2.2,2024-03-09,ok
+npm,chownr,3.0.0,2024-04-06,ok
+npm,@eslint/config-helpers,0.7.0,2026-07-21,ok
+npm,@radix-ui/primitive,1.2.3,2026-12-07,ok
+npm,data-urls,8.0.0,2026-10-04,ok
+npm,@aws-sdk/credential-provider-node,3.973.0,2026-12-14,none (404)
+npm,@eslint/eslintrc,3.3.7,2026-09-01,ok
+npm,object-keys,1.1.1,2019-04-07,ok
+npm,split2,4.2.0,2023-03-26,ok
+npm,@radix-ui/react-use-layout-effect,1.1.6,2026-12-07,ok
+npm,lodash.merge,4.6.2,2019-07-10,ok
+npm,tldts,7.6.9,2026-12-15,none (404)
+npm,define-properties,1.2.1,2023-09-13,ok
+npm,xmlchars,2.2.0,2019-09-06,ok
+npm,@vitest/expect,5.1.2,2026-11-25,ok
+npm,@aws-sdk/credential-provider-ini,3.974.0,2026-12-14,none (404)
+npm,async,3.2.6,2024-08-19,ok
+npm,@aws-sdk/credential-provider-env,3.972.88,2026-12-09,ok
+npm,schema-utils,4.8.7,2026-12-09,ok
+npm,@aws-sdk/credential-provider-process,3.972.89,2026-12-14,none (404)
+npm,@aws-sdk/credential-provider-sso,3.974.0,2026-12-14,none (404)
+npm,@swc/helpers,0.5.24,2026-11-04,ok
+npm,is-callable,1.2.7,2022-09-23,ok
+npm,d3-array,3.2.5,2026-11-03,ok
+npm,rxjs,7.8.2,2025-02-22,ok
+npm,@floating-ui/dom,1.8.0,2026-07-11,ok
+npm,@opentelemetry/instrumentation,0.302.0,2026-12-02,ok
+npm,@aws-sdk/credential-provider-web-identity,3.973.0,2026-12-14,none (404)
+npm,@img/sharp-linux-x64,0.35.6,2026-11-28,ok
+npm,w3c-xmlserializer,6.0.0,2026-09-21,ok
+npm,decimal.js,10.6.0,2025-07-06,ok
+npm,is-regex,1.2.1,2024-12-12,ok
+npm,xml-name-validator,5.0.0,2023-11-12,ok
+npm,anymatch,3.1.3,2022-11-21,ok
+npm,is-typed-array,1.1.15,2024-12-18,ok
+npm,axios,1.22.0,2026-12-02,ok
+npm,p-try,3.0.0,2021-10-04,ok
+npm,@radix-ui/react-use-controllable-state,1.3.3,2026-12-07,ok
+npm,@aws-sdk/nested-clients,3.998.8,2026-12-14,none (404)
+npm,@img/sharp-libvips-linux-x64,1.3.5,2026-11-28,ok
+npm,xtend,4.0.2,2019-07-08,ok
+npm,@floating-ui/utils,0.2.12,2026-07-11,ok
+npm,follow-redirects,1.16.3,2026-11-08,ok
+npm,@floating-ui/core,1.8.0,2026-07-11,ok
+npm,tsx,4.23.16,2026-12-12,ok
+npm,available-typed-arrays,1.0.7,2024-02-19,ok
+npm,data-uri-to-buffer,8.0.0,2026-04-01,ok
+npm,gcp-metadata,9.3.0,2026-12-08,ok
+npm,@smithy/signature-v4,5.7.6,2026-12-04,ok
+npm,write-file-atomic,8.0.0,2026-05-08,ok
+npm,env-paths,4.0.0,2026-01-24,ok
+npm,strip-indent,4.1.1,2025-10-12,ok
+npm,@img/colour,1.1.0,2026-03-01,ok
+npm,possible-typed-array-names,1.1.0,2025-02-07,ok
+npm,is-promise,4.0.0,2020-04-27,ok
+npm,lucide-react,1.93.0,2026-12-16,none (404)
+npm,mute-stream,4.0.0,2026-05-08,ok
+npm,for-each,0.3.5,2025-02-11,ok
+npm,@aws-sdk/xml-builder,3.972.45,2026-12-09,ok
+npm,@vitejs/plugin-react,6.3.1,2026-12-02,ok
+npm,hosted-git-info,10.1.1,2026-05-18,ok
+npm,ip-address,10.7.7,2026-11-28,ok
+npm,get-east-asian-width,1.7.0,2026-09-17,ok
+npm,resolve-pkg-maps,1.0.0,2022-12-14,ok
+npm,@emnapi/runtime,1.11.3,2026-07-25,ok
+npm,long,5.3.2,2025-04-17,ok
+npm,deepmerge,4.3.1,2023-03-16,ok
+npm,mimic-fn,5.0.0,2023-11-05,ok
+npm,jackspeak,4.2.3,2026-02-07,ok
+npm,object.assign,4.1.7,2024-12-18,ok
+npm,foreground-child,4.0.3,2026-02-06,ok
+npm,google-auth-library,11.4.1,2026-12-14,none (404)
+npm,merge-stream,2.0.0,2019-05-23,ok
+npm,fs.realpath,1.0.0,2016-06-15,ok
+npm,fsevents,2.3.3,2023-08-21,ok
+npm,utils-merge,1.0.1,2017-09-20,ok
+npm,@babel/plugin-syntax-object-rest-spread,7.8.3,2020-01-13,ok
+npm,to-fast-properties,4.0.0,2021-08-08,ok
+npm,@babel/plugin-syntax-optional-catch-binding,7.8.3,2020-01-13,ok
+npm,destroy,1.2.0,2022-03-20,ok
+npm,@babel/plugin-syntax-json-strings,7.8.3,2020-01-13,ok
+npm,regenerator-runtime,0.14.1,2023-12-15,ok
+npm,sax,1.7.0,2026-12-16,none (404)
+npm,@babel/plugin-transform-modules-commonjs,8.1.5,2026-12-02,ok
+npm,@babel/plugin-transform-parameters,8.1.8,2026-12-15,none (404)
+npm,@babel/plugin-transform-destructuring,8.1.5,2026-12-02,ok
+npm,@babel/plugin-transform-for-of,8.1.5,2026-12-02,ok
+npm,@babel/plugin-transform-arrow-functions,8.1.5,2026-12-02,ok
+npm,@babel/plugin-transform-block-scoping,8.1.8,2026-12-15,none (404)
+npm,@babel/plugin-transform-classes,8.1.8,2026-12-15,none (404)
+npm,@babel/plugin-transform-template-literals,8.1.5,2026-12-02,ok
+npm,@babel/plugin-transform-spread,8.1.6,2026-12-08,ok
+npm,@babel/plugin-transform-computed-properties,8.1.5,2026-12-02,ok
+npm,@babel/plugin-transform-shorthand-properties,8.1.5,2026-12-02,ok
+npm,@babel/plugin-transform-literals,8.1.5,2026-12-02,ok
+npm,@babel/plugin-transform-function-name,8.1.5,2026-12-02,ok
+npm,@babel/plugin-syntax-async-generators,7.8.4,2020-01-13,ok
+npm,@babel/plugin-transform-exponentiation-operator,8.1.8,2026-12-15,none (404)
+npm,@babel/plugin-transform-regenerator,8.1.8,2026-12-15,none (404)
+npm,@babel/plugin-transform-block-scoped-functions,8.1.5,2026-12-02,ok
+npm,@babel/plugin-transform-object-super,8.1.5,2026-12-02,ok
+npm,@babel/plugin-transform-unicode-regex,8.1.5,2026-12-02,ok
+npm,@babel/plugin-transform-sticky-regex,8.1.5,2026-12-02,ok
+npm,isobject,4.1.1,2026-08-21,ok
+npm,@babel/plugin-transform-async-to-generator,8.1.5,2026-12-02,ok
+npm,@babel/plugin-syntax-dynamic-import,7.8.3,2020-01-13,ok
+npm,source-map-resolve,0.6.0,2020-03-21,ok
+npm,methods,2.0.0,2026-11-25,ok
+npm,@babel/plugin-transform-dotall-regex,8.1.5,2026-12-02,ok
+npm,@babel/plugin-transform-modules-amd,8.1.5,2026-12-02,ok
+npm,@babel/plugin-transform-typeof-symbol,8.1.5,2026-12-02,ok
+npm,@babel/plugin-transform-duplicate-keys,8.1.5,2026-12-02,ok
+npm,@babel/plugin-transform-modules-umd,8.1.5,2026-12-02,ok
+npm,@babel/plugin-transform-modules-systemjs,8.1.6,2026-12-08,ok
+npm,@babel/plugin-transform-new-target,8.1.5,2026-12-02,ok
+npm,array-flatten,3.0.0,2019-11-21,ok
+npm,@babel/plugin-proposal-object-rest-spread,7.20.7,2022-12-22,ok
+npm,repeat-string,1.6.1,2016-10-23,ok
+npm,@babel/plugin-proposal-optional-catch-binding,7.18.6,2022-06-27,ok
+npm,@babel/plugin-transform-named-capturing-groups-regex,8.1.5,2026-12-02,ok
+npm,regjsparser,1.0.2,2026-12-12,ok
+npm,@babel/plugin-transform-property-literals,8.1.5,2026-12-02,ok
+npm,@babel/plugin-transform-member-expression-literals,8.1.5,2026-12-02,ok
+npm,regexpu-core,6.6.0,2026-12-15,none (404)
+npm,set-blocking,2.0.0,2016-05-17,ok
+npm,for-in,1.0.2,2017-02-28,ok
+npm,@babel/plugin-proposal-unicode-property-regex,7.18.6,2022-06-27,ok
+npm,repeat-element,1.1.4,2021-04-07,ok
+npm,extglob,3.0.0,2018-04-30,ok
+npm,@babel/plugin-proposal-json-strings,7.18.6,2022-06-27,ok
+npm,aproba,2.1.0,2025-07-12,ok
+npm,decamelize,7.0.0,2026-10-13,ok
+npm,@babel/plugin-transform-reserved-words,8.1.5,2026-12-02,ok
+npm,source-map-url,0.4.1,2021-02-01,ok
+npm,resolve-url,0.2.1,2014-02-25,ok
+npm,urix,0.1.0,2014-03-01,ok
+npm,@babel/helper-split-export-declaration,7.24.7,2024-06-05,ok
+npm,ret,0.8.1,2026-12-15,none (404)
+npm,set-value,4.1.0,2021-09-12,ok
+npm,to-object-path,0.3.0,2016-01-31,ok
+npm,split-string,6.1.0,2019-04-22,ok
+npm,has-values,2.0.1,2018-01-31,ok
+npm,union-value,2.0.1,2019-06-20,ok
+npm,static-extend,0.1.2,2016-06-09,ok
+npm,has-value,2.0.2,2018-03-03,ok
+npm,unset-value,2.0.1,2022-02-11,ok
+npm,to-regex,3.0.2,2018-02-24,ok
+npm,use,3.1.1,2018-07-12,ok
+npm,snapdragon,0.12.1,2021-04-09,ok
+npm,fragment-cache,0.2.1,2017-03-14,ok
+npm,snapdragon-node,3.0.0,2018-11-24,ok
+npm,snapdragon-util,5.0.1,2018-01-11,ok
+npm,safe-regex,2.1.1,2019-10-21,ok
+npm,array-union,3.0.1,2021-03-01,ok
+npm,globby,17.0.0,2026-12-10,ok
+npm,@babel/helper-function-name,7.24.7,2024-06-05,ok
+npm,upath,3.0.8,2026-07-05,ok
+npm,@babel/plugin-syntax-optional-chaining,7.8.3,2020-01-13,ok
+npm,@babel/plugin-syntax-nullish-coalescing-operator,7.8.3,2020-01-13,ok
+npm,on-headers,1.1.0,2025-07-17,ok
+npm,@babel/plugin-syntax-top-level-await,7.14.5,2021-06-09,ok
+npm,regenerate,1.5.0,2026-10-04,ok
+npm,regjsgen,0.9.0,2026-11-29,ok
+npm,@babel/plugin-transform-runtime,8.1.6,2026-12-08,ok
+npm,abbrev,5.0.0,2026-05-08,ok
+npm,postcss-value-parser,4.2.0,2021-11-29,ok
+npm,@babel/helper-simple-access,7.29.7,2026-05-25,ok
+npm,is-path-inside,4.0.0,2021-05-03,ok
+npm,require-main-filename,2.0.0,2019-01-28,ok
+npm,which-module,2.0.1,2023-04-21,ok
+npm,resolve-cwd,3.0.0,2019-04-30,ok
+npm,core-js,3.51.0,2026-10-19,ok
+npm,@babel/plugin-syntax-jsx,8.1.5,2026-12-02,ok
+npm,import-local,3.2.0,2024-07-22,ok
+npm,regenerate-unicode-properties,10.3.0,2026-09-28,ok
+npm,unicode-match-property-value-ecmascript,2.2.1,2025-09-09,ok
+npm,unicode-match-property-ecmascript,2.0.0,2021-09-14,ok
+npm,unicode-canonical-property-names-ecmascript,3.0.0,2026-10-08,ok
+npm,unicode-property-aliases-ecmascript,3.0.0,2026-10-08,ok
+npm,@babel/plugin-syntax-numeric-separator,7.10.4,2020-06-30,ok
+npm,compressible,3.0.0,2026-12-07,ok
+npm,compression,1.8.2,2026-09-11,ok
+npm,regenerator-transform,0.15.2,2023-08-04,ok
+npm,@babel/preset-env,8.1.5,2026-12-02,ok
+npm,@babel/helper-replace-supers,8.1.5,2026-12-02,ok
+npm,code-point-at,2.0.0,2021-10-13,ok
+npm,cssesc,3.0.0,2019-02-04,ok
+npm,@babel/helper-hoist-variables,7.24.7,2024-06-05,ok
+npm,normalize-url,10.0.0,2026-10-14,ok
+npm,@babel/helper-optimise-call-expression,8.1.5,2026-12-02,ok
+npm,is-obj,3.0.0,2021-04-16,ok
+npm,@babel/helper-member-expression-to-functions,8.1.8,2026-12-15,none (404)
+npm,nopt,10.0.1,2026-06-04,ok
+npm,autoprefixer,10.7.1,2026-11-27,ok
+npm,fs-minipass,3.0.3,2023-08-14,ok
+npm,dir-glob,3.0.1,2019-06-29,ok
+npm,@babel/helper-annotate-as-pure,8.1.5,2026-12-02,ok
+npm,normalize-range,0.1.2,2015-09-13,ok
+npm,@babel/plugin-proposal-optional-chaining,7.21.0,2023-02-20,ok
+npm,@babel/plugin-proposal-nullish-coalescing-operator,7.18.6,2022-06-27,ok
+npm,tar,8.1.9,2026-12-15,none (404)
+npm,ansi-colors,4.1.3,2022-05-16,ok
+npm,batch,0.6.1,2017-05-16,ok
+npm,@babel/helper-remap-async-to-generator,8.1.5,2026-12-02,ok
+npm,@babel/helper-wrap-function,8.1.5,2026-12-02,ok
+npm,core-js-compat,3.51.0,2026-10-19,ok
+npm,are-we-there-yet,4.0.2,2024-01-05,ok
+npm,connect-history-api-fallback,2.0.0,2022-06-27,ok
+npm,@babel/helper-builder-binary-assignment-operator-visitor,7.25.9,2024-10-22,ok
+npm,faye-websocket,0.12.0,2026-11-16,ok
+npm,@babel/helper-explode-assignable-expression,7.18.6,2022-06-27,ok
+npm,serve-index,1.9.2,2026-01-22,ok
+npm,@babel/plugin-syntax-class-properties,7.12.13,2021-02-03,ok
+npm,html-entities,2.6.0,2025-03-30,ok
+npm,boolbase,2.0.0,2026-03-17,ok
+npm,websocket-driver,0.8.3,2026-12-01,ok
+npm,websocket-extensions,0.3.0,2026-11-25,ok
+npm,css-what,8.1.0,2026-12-02,ok
+npm,css-select,7.0.0,2026-03-22,ok
+npm,p-map,7.1.2,2026-12-05,ok
+npm,@babel/plugin-proposal-async-generator-functions,7.20.7,2022-12-22,ok
+npm,nth-check,3.0.1,2026-03-17,ok
+npm,node-forge,1.4.5,2026-12-14,none (404)
+npm,webpack-dev-middleware,8.8.0,2026-12-10,ok
+npm,object.getownpropertydescriptors,2.1.9,2025-12-10,ok
+npm,@babel/helper-get-function-arity,7.16.7,2021-12-31,ok
+npm,babel-plugin-dynamic-import-node,2.3.3,2020-04-21,ok
+npm,http-proxy-middleware,4.2.2,2026-11-15,ok
+npm,babel-loader,10.1.1,2026-03-09,ok
+npm,detect-node,2.1.0,2021-05-16,ok
+npm,webpack-dev-server,6.4.0,2026-12-15,none (404)
+npm,ip,2.0.1,2024-02-19,ok
+npm,@babel/plugin-transform-react-jsx,8.1.5,2026-12-02,ok
+npm,wide-align,1.1.5,2021-10-15,ok
+npm,@babel/preset-modules,0.2.0,2026-06-17,ok
+npm,loglevel,1.9.2,2024-09-06,ok
+npm,handle-thing,2.0.1,2020-03-25,ok
+npm,hpack.js,2.1.6,2016-09-18,ok
+npm,http-deceiver,1.2.7,2016-05-17,ok
+npm,deep-extend,0.6.0,2018-05-22,ok
+npm,dns-packet,5.6.1,2023-08-25,ok
+npm,obuf,1.1.2,2018-03-10,ok
+npm,@babel/plugin-proposal-numeric-separator,7.18.6,2022-06-27,ok
+npm,dns-equal,1.0.0,2016-01-10,ok
+npm,sockjs,0.3.24,2021-12-03,ok
+npm,multicast-dns,7.2.5,2022-05-16,ok
+npm,del,9.0.1,2026-10-08,ok
+npm,select-hose,2.0.0,2015-07-14,ok
+npm,minizlib,3.1.0,2025-09-21,ok
+npm,spdy,4.0.2,2020-04-04,ok
+npm,spdy-transport,3.0.0,2018-11-08,ok
+npm,wbuf,1.7.3,2018-03-10,ok
+npm,array-uniq,3.0.0,2021-05-03,ok
+npm,selfsigned,5.5.0,2026-01-12,ok
+npm,thunky,1.1.0,2019-10-14,ok
+npm,file-loader,6.2.0,2020-10-27,ok
+npm,delegates,1.0.0,2015-12-14,ok
+npm,rc,1.2.8,2018-05-26,ok
+npm,css-loader,7.1.5,2026-08-28,ok
+npm,postcss-loader,8.2.2,2026-11-21,ok
+npm,npmlog,7.0.1,2022-10-19,ok
+npm,has-unicode,2.0.1,2016-06-23,ok
+npm,gauge,5.0.2,2024-05-04,ok
+npm,lodash.memoize,4.1.2,2016-08-13,ok
+npm,console-control-strings,1.1.0,2016-06-15,ok
+npm,clean-css,5.3.3,2023-11-30,ok
+npm,killable,1.0.1,2018-09-07,ok
+npm,deep-equal,2.2.3,2023-11-09,ok
+npm,he,2.0.0,2026-10-04,ok
+npm,http-parser-js,0.5.10,2025-04-08,ok
+npm,util.promisify,1.1.3,2024-12-18,ok
+npm,postcss-modules-local-by-default,4.2.0,2024-12-11,ok
+npm,postcss-modules-scope,3.2.1,2024-11-11,ok
+npm,postcss-modules-extract-imports,3.1.0,2024-04-03,ok
+npm,postcss-modules-values,4.0.0,2020-10-13,ok
+npm,postcss-load-config,6.0.1,2024-06-02,ok
+npm,is-path-cwd,4.0.1,2025-05-10,ok
+npm,@babel/plugin-syntax-typescript,8.1.5,2026-12-02,ok
+npm,@babel/plugin-transform-react-display-name,8.1.5,2026-12-02,ok
+npm,dot-prop,10.2.0,2026-07-21,ok
+npm,icss-utils,5.1.0,2020-11-19,ok
+npm,invariant,2.2.4,2018-03-13,ok
+npm,csso,5.0.5,2022-08-10,ok
+npm,default-gateway,7.2.2,2023-06-10,ok
+npm,lodash.uniq,4.5.0,2016-08-13,ok
+npm,@babel/plugin-proposal-dynamic-import,7.18.6,2022-06-27,ok
+npm,@babel/plugin-proposal-class-properties,7.18.6,2022-06-27,ok
+npm,htmlparser2,12.0.0,2026-03-20,ok
+npm,prepend-http,4.0.0,2021-08-09,ok
+npm,svgo,4.1.0,2026-08-24,ok
+npm,sass-loader,17.1.1,2026-11-20,ok
+npm,regexp.prototype.flags,1.5.4,2025-01-03,ok
+npm,@jest/fake-timers,30.5.2,2026-09-18,ok
+npm,@jest/console,30.5.2,2026-09-18,ok
+npm,@jest/test-result,30.5.2,2026-09-18,ok
+npm,@babel/plugin-syntax-logical-assignment-operators,7.10.4,2020-06-30,ok
+npm,@jest/source-map,30.5.2,2026-09-18,ok
+npm,istanbul-lib-coverage,3.2.2,2023-11-08,ok
+npm,opn,6.0.0,2019-03-26,ok
+npm,istanbul-lib-instrument,6.0.3,2024-06-30,ok
+npm,acorn-walk,8.3.5,2026-02-19,ok
+npm,leven,4.1.0,2025-09-11,ok
+npm,caniuse-api,4.0.0,2026-06-02,ok
+npm,is-directory,0.3.1,2016-05-21,ok
+npm,cssnano,10.1.1,2026-12-10,ok
+npm,asap,2.0.6,2017-07-10,ok
+npm,@babel/helper-create-class-features-plugin,8.1.8,2026-12-15,none (404)
+npm,@jest/transform,30.5.2,2026-09-18,ok
+npm,istanbul-lib-report,3.0.1,2023-07-25,ok
+npm,istanbul-reports,3.2.0,2025-08-18,ok
+npm,is-ci,4.1.0,2024-12-08,ok
+npm,@types/q,1.5.8,2023-11-07,ok
+npm,postcss-calc,11.3.0,2026-11-14,ok
+npm,postcss-discard-duplicates,9.0.7,2026-10-10,ok
+npm,postcss-discard-comments,9.0.8,2026-10-10,ok
+npm,istanbul-lib-source-maps,5.0.6,2024-07-02,ok
+npm,postcss-colormin,9.0.8,2026-10-10,ok
+npm,postcss-merge-rules,9.1.5,2026-10-12,ok
+npm,postcss-convert-values,9.1.0,2026-10-12,ok
+npm,postcss-discard-empty,9.0.8,2026-10-10,ok
+npm,postcss-merge-longhand,9.4.0,2026-10-10,ok
+npm,postcss-discard-overridden,9.0.6,2026-10-08,ok
+npm,postcss-minify-selectors,9.0.8,2026-10-10,ok
+npm,postcss-minify-font-values,9.0.9,2026-10-10,ok
+npm,postcss-minify-params,9.1.0,2026-10-12,ok
+npm,postcss-minify-gradients,9.0.8,2026-10-10,ok
+npm,postcss-normalize-charset,9.0.6,2026-10-08,ok
+npm,postcss-normalize-url,10.0.0,2026-10-12,ok
+npm,postcss-ordered-values,9.0.9,2026-10-10,ok
+npm,postcss-unique-selectors,9.0.6,2026-10-08,ok
+npm,postcss-svgo,9.1.0,2026-10-12,ok
+npm,postcss-reduce-transforms,9.0.6,2026-10-10,ok
+npm,postcss-reduce-initial,9.0.7,2026-10-08,ok
+npm,querystringify,2.2.0,2020-08-17,ok
+npm,eslint-utils,3.0.0,2021-05-14,ok
+npm,@jest/environment,30.5.2,2026-09-18,ok
+npm,portfinder,1.0.38,2025-09-12,ok
+npm,@jest/reporters,30.5.2,2026-09-18,ok
+npm,@jest/core,30.5.2,2026-09-18,ok
+npm,@babel/plugin-transform-typescript,8.1.8,2026-12-15,none (404)
+npm,@jest/test-sequencer,30.5.2,2026-09-18,ok
+npm,url-parse,1.5.10,2022-02-22,ok
+npm,exit,0.1.2,2013-11-26,ok
+npm,mini-css-extract-plugin,2.10.2,2026-03-26,ok
+npm,@babel/plugin-proposal-decorators,8.1.7,2026-12-11,ok
+npm,style-loader,4.0.0,2024-04-08,ok
+npm,coa,2.0.2,2018-12-11,ok
+npm,@babel/plugin-syntax-decorators,8.1.5,2026-12-02,ok
+npm,is-path-in-cwd,4.0.0,2021-05-03,ok
+npm,osenv,0.1.5,2018-02-16,ok
+npm,stable,0.1.8,2018-04-25,ok
+npm,v8-compile-cache,2.4.0,2023-08-14,ok
+npm,num2fraction,1.3.0,2026-10-28,ok
+npm,lower-case,3.0.0,2023-09-30,ok
+npm,promise,8.3.0,2022-10-25,ok
+npm,camel-case,5.0.0,2023-09-30,ok
+npm,no-case,4.0.0,2023-09-30,ok
+npm,@babel/plugin-transform-unicode-escapes,8.1.8,2026-12-15,none (404)
+npm,ip-regex,5.0.0,2022-01-01,ok
+npm,buffer-indexof,1.1.1,2017-08-22,ok
+npm,bonjour,3.5.1,2026-02-14,ok
+npm,dns-txt,2.0.2,2016-04-24,ok
+npm,@babel/helper-create-regexp-features-plugin,8.1.5,2026-12-02,ok
+npm,@babel/plugin-proposal-private-methods,7.18.6,2022-06-27,ok
+npm,multicast-dns-service-types,1.1.0,2015-04-12,ok
+npm,@babel/preset-react,8.1.5,2026-12-02,ok
+npm,param-case,4.0.0,2023-09-30,ok
+npm,path-type,6.0.0,2024-07-26,ok
+npm,@babel/plugin-transform-flow-strip-types,8.1.5,2026-12-02,ok
+npm,css-declaration-sorter,7.4.0,2026-04-07,ok
+npm,cssnano-preset-default,9.8.0,2026-10-12,ok
+npm,@babel/plugin-syntax-flow,8.1.5,2026-12-02,ok
+npm,ansi-html,0.0.9,2022-03-01,ok
+npm,postcss-normalize-display-values,9.0.7,2026-10-10,ok
+npm,postcss-normalize-positions,9.0.8,2026-10-10,ok
+npm,postcss-normalize-repeat-style,9.0.7,2026-10-10,ok
+npm,postcss-normalize-string,9.0.7,2026-10-10,ok
+npm,postcss-normalize-whitespace,9.0.8,2026-10-10,ok
+npm,postcss-normalize-timing-functions,9.0.7,2026-10-10,ok
+npm,postcss-normalize-unicode,9.1.1,2026-10-10,ok
+npm,arrify,3.0.0,2021-04-28,ok
+npm,invert-kv,4.2.0,2022-02-26,ok
+npm,lcid,5.1.0,2026-09-22,ok
+npm,os-locale,8.0.0,2026-02-04,ok
+npm,stylehacks,9.0.8,2026-10-08,ok
+npm,caller-callsite,6.0.0,2025-09-21,ok
+npm,tsutils,3.21.0,2021-03-07,ok
+npm,is-absolute-url,5.0.0,2025-09-13,ok
+npm,relateurl,0.2.7,2016-07-14,ok
+npm,color-string,2.1.4,2025-11-15,ok
+npm,color,5.0.3,2025-11-14,ok
+npm,json3,3.3.3,2019-05-27,ok
+npm,eventsource,5.1.7,2026-12-01,ok
+npm,escodegen,2.1.0,2023-06-29,ok
+npm,shell-quote,1.12.0,2026-10-02,ok
+npm,css-select-base-adapter,0.1.1,2018-10-24,ok
+npm,@babel/helper-skip-transparent-expression-wrappers,8.1.8,2026-12-15,none (404)
+npm,internal-ip,9.0.0,2026-02-02,ok
+npm,uniq,1.0.1,2014-05-25,ok
+npm,unquote,1.1.1,2017-12-18,ok
+npm,@babel/preset-typescript,8.1.8,2026-12-15,none (404)
+npm,sockjs-client,1.6.1,2022-05-28,ok
+npm,indexes-of,1.0.1,2013-11-17,ok
+npm,prop-types,15.8.1,2022-01-05,ok
+npm,rgba-regex,1.0.0,2015-02-02,ok
+npm,rgb-regex,1.0.1,2015-02-02,ok
+npm,original,1.0.2,2018-08-06,ok
+npm,@babel/plugin-syntax-export-namespace-from,7.8.3,2020-01-13,ok
+npm,ignore-walk,9.0.1,2026-11-17,ok
+npm,@babel/plugin-proposal-export-namespace-from,7.18.9,2022-07-18,ok
+npm,text-table,0.2.0,2013-10-05,ok
+npm,@babel/helper-define-map,7.18.6,2022-06-27,ok
+npm,astral-regex,2.0.0,2019-04-05,ok
+npm,npm-bundled,6.0.0,2026-05-15,ok
+npm,npm-packlist,11.3.2,2026-11-23,ok
+npm,abab,2.0.6,2022-04-17,ok
+npm,@babel/plugin-proposal-logical-assignment-operators,7.20.7,2022-12-22,ok
+npm,p-retry,9.0.0,2026-11-02,ok
+npm,dom-converter,0.2.0,2018-09-11,ok
+npm,test-exclude,8.0.0,2026-02-22,ok
+npm,webpack-log,3.0.2,2021-03-11,ok
+npm,pretty-error,4.0.0,2021-10-23,ok
+npm,renderkid,3.0.0,2021-10-23,ok
+npm,acorn-globals,7.0.1,2022-09-02,ok
+npm,import-from,4.0.0,2021-06-01,ok
+npm,redent,4.0.0,2021-05-03,ok
+npm,utila,0.5.0-dev.1,2014-12-21,ok
+npm,duplexer,0.1.2,2020-08-12,ok
+npm,glob-to-regexp,0.4.1,2019-04-01,ok
+npm,html-webpack-plugin,5.6.8,2026-07-25,ok
+npm,clone-deep,4.0.1,2018-11-22,ok
+npm,is-arguments,1.2.0,2024-12-13,ok
+npm,object-is,1.1.6,2024-02-28,ok
+npm,mem,10.0.0,2023-11-14,ok
+npm,uglify-js,3.19.3,2024-08-29,ok
+npm,query-string,10.0.1,2026-12-09,ok
+npm,babel-plugin-istanbul,8.0.0,2026-04-09,ok
+npm,wordwrap,1.0.0,2015-05-07,ok
+npm,strict-uri-encode,2.0.0,2016-10-11,ok
+npm,shallow-clone,3.0.1,2019-04-16,ok
+npm,import-cwd,3.0.0,2019-04-27,ok
+npm,alphanum-sort,1.1.0,2026-08-22,ok
+npm,needle,3.5.0,2026-03-12,ok
+npm,has,1.0.4,2023-10-03,ok
+npm,simple-swizzle,0.2.4,2025-09-13,ok
+npm,jest-haste-map,30.5.1,2026-09-01,ok
+npm,cssom,0.5.0,2021-06-20,ok
+npm,css-color-names,1.0.1,2019-02-19,ok
+pypi,boto3,1.45.1,2026-12-15,none (404)
+pypi,packaging,26.4.0,2026-11-23,ok
+pypi,typing-extensions,4.16.0,2026-07-02,ok
+pypi,certifi,2026.11.20,2026-11-20,ok
+pypi,idna,3.22.0,2026-12-10,ok
+pypi,urllib3,2.8.1,2026-12-15,none (404)
+pypi,charset-normalizer,3.5.3,2026-11-23,ok
+pypi,requests,2.34.2,2026-05-14,ok
+pypi,pyyaml,6.0.5,2026-12-15,none (404)
+pypi,cryptography,51.0.1,2026-12-04,ok
+pypi,pluggy,1.7.0,2026-10-15,ok
+pypi,cffi,2.1.1,2026-08-03,ok
+pypi,pydantic,2.14.4,2026-11-19,ok
+pypi,pygments,2.21.0,2026-08-17,ok
+pypi,pydantic_core,2.50.5,2026-11-19,ok
+pypi,pycparser,3.12.0,2026-10-22,ok
+pypi,python-dateutil,4.0.0,2026-11-01,ok
+pypi,numpy,2.5.5,2026-11-15,ok
+pypi,click,8.5.1,2026-11-06,ok
+pypi,anyio,4.16.0,2026-11-01,ok
+pypi,typing-inspection,0.4.5,2026-11-04,ok
+pypi,annotated-types,0.8.0,2026-07-23,ok
+pypi,setuptools,84.2.1,2026-10-20,ok
+pypi,h11,0.16.0,2025-04-24,ok
+pypi,pytest,9.2.0,2026-10-27,ok
+pypi,iniconfig,2.3.1,2026-10-06,ok
+pypi,attrs,26.1.0,2026-03-19,ok
+pypi,six,1.17.0,2024-12-04,ok
+pypi,botocore,1.45.1,2026-12-15,none (404)
+pypi,httpx,1.0.0.dev6,2026-08-31,ok
+pypi,httpcore,1.0.9,2025-04-24,ok
+pypi,markupsafe,3.0.4,2026-10-02,ok
+pypi,python-dotenv,1.2.4,2026-10-01,ok
+pypi,protobuf,7.37.0,2026-12-09,ok
+pypi,opentelemetry-api,1.46.1,2026-12-04,ok
+pypi,s3transfer,0.19.4,2026-12-14,none (404)
+pypi,starlette,1.10.0,2026-10-24,ok
+pypi,pyjwt,2.15.1,2026-09-28,ok
+pypi,rpds-py,2026.9.1,2026-10-04,ok
+pypi,uvicorn,0.58.0,2026-12-16,none (404)
+pypi,jsonschema,4.26.0,2026-01-07,ok
+pypi,pandas,3.1.2,2026-11-30,ok
+pypi,tzdata,2026.6.0,2026-10-28,ok
+pypi,platformdirs,4.15.1,2026-12-15,none (404)
+pypi,pillow,13.0.0,2026-10-16,ok
+pypi,jinja2,3.1.6,2025-03-05,ok
+pypi,jsonschema-specifications,2025.9.1,2025-09-08,ok
+pypi,referencing,0.37.0,2025-10-13,ok
+pypi,markdown-it-py,4.4.0,2026-12-16,none (404)
+pypi,pathspec,1.1.1,2026-04-27,ok
+pypi,jmespath,1.1.0,2026-01-22,ok
+pypi,filelock,4.6.1,2026-12-15,none (404)
+pypi,tomlkit,0.15.3,2026-11-24,ok
+pypi,rich,15.0.0,2026-04-12,ok
+pypi,mdurl,0.1.2,2022-08-14,ok
+pypi,annotated-doc,0.0.7,2026-11-18,ok
+pypi,fsspec,2026.9.0,2026-09-18,ok
+pypi,pip,26.3.1,2026-12-10,ok
+pypi,multidict,7.3.0,2026-12-15,none (404)
+pypi,websockets,17.4.0,2026-10-30,ok
+pypi,yarl,1.25.1,2026-09-15,ok
+pypi,aiohttp,3.14.5,2026-10-11,ok
+pypi,fastapi,0.168.1,2026-12-14,none (404)
+pypi,propcache,0.5.4,2026-09-16,ok
+pypi,python-multipart,0.0.34,2026-11-16,ok
+pypi,pydantic-settings,2.16.4,2026-12-03,ok
+pypi,sniffio,1.3.1,2024-02-25,ok
+pypi,frozenlist,1.8.0,2025-10-06,ok
+pypi,aiosignal,1.4.0,2025-07-03,ok
+pypi,aiohappyeyeballs,2.7.1,2026-07-01,ok
+pypi,httpx2,2.18.1,2026-12-07,ok
+pypi,httpcore2,2.18.1,2026-12-07,ok
+pypi,tqdm,4.70.2,2026-12-15,none (404)
+pypi,googleapis-common-protos,1.76.0,2026-10-22,ok
+pypi,aiobotocore,3.10.0,2026-10-23,ok
+pypi,truststore,0.10.5,2026-10-12,ok
+pypi,wrapt,2.6.0.dev1,2026-10-30,ok
+pypi,pyasn1,0.6.5,2026-10-27,ok
+pypi,ruff,0.17.7,2026-12-10,ok
+pypi,sqlalchemy,2.1.10,2026-12-04,ok
+pypi,pytz,2026.6.0,2026-10-29,ok
+pypi,google-auth,3.0.0.dev0,2025-12-19,ok
+pypi,trove-classifiers,2026.9.21.13,2026-09-21,ok
+pypi,jiter,0.19.0,2026-11-06,ok
+pypi,scipy,1.18.1,2026-08-21,ok
+pypi,lxml,6.2.1,2026-11-29,ok
+pypi,regex,2026.12.10,2026-12-10,ok
+pypi,tenacity,9.2.1,2026-10-07,ok
+pypi,greenlet,3.5.6,2026-09-14,ok
+pypi,pyparsing,3.3.4,2026-12-16,none (404)
+pypi,hatchling,1.33.0,2026-10-28,ok
+pypi,watchfiles,1.3.0,2026-09-21,ok
+pypi,psutil,7.2.2,2026-01-28,ok
+pypi,pyasn1-modules,0.4.2,2025-03-28,ok
+pypi,zipp,4.1.2,2026-10-21,ok
+pypi,openai,3.71.0,2026-12-16,none (404)
+pypi,pyarrow,26.0.1,2026-11-03,ok
+pypi,importlib-metadata,10.2.0,2026-11-09,ok
+pypi,soupsieve,4.1.5,2026-12-12,ok
+pypi,grpcio-status,1.86.1,2026-12-14,none (404)
+pypi,grpcio,1.86.1,2026-12-14,none (404)
+pypi,sse-starlette,4.0.1,2026-12-15,none (404)
+pypi,openpyxl,3.1.5,2024-06-28,ok
+pypi,et-xmlfile,2.0.0,2024-10-25,ok
+pypi,mcp,2.3.0,2026-10-02,ok
+pypi,wheel,0.48.0,2026-08-11,ok
+pypi,opentelemetry-semantic-conventions,0.67.0b1,2026-12-04,ok
+pypi,coverage,7.18.0,2026-11-29,ok
+pypi,opentelemetry-sdk,1.46.1,2026-12-04,ok
+pypi,google-api-core,2.46.2,2026-12-15,none (404)
+pypi,docstring-parser,0.18.0,2026-04-14,none (404)
+pypi,distro,1.9.0,2023-12-24,ok
+pypi,dnspython,2.9.2,2026-11-03,ok
+pypi,shellingham,1.5.4,2023-10-24,ok
+pypi,beautifulsoup4,4.15.0,2026-06-07,ok
+pypi,defusedxml,0.7.1,2021-03-08,ok
+pypi,typer,0.29.3,2026-11-26,ok
+pypi,cachetools,8.0.5,2026-12-01,ok
+pypi,huggingface-hub,2.7.0,2026-12-10,ok
+pypi,mypy-extensions,1.2.0,2026-11-03,ok
+pypi,wcwidth,0.9.6,2026-12-03,ok
+pypi,editables,0.6.0,2026-04-14,none (404)
+pypi,networkx,3.7.0,2026-09-21,ok
+pypi,fonttools,4.69.1,2026-11-25,ok
+pypi,colorama,0.4.6,2022-10-25,ok
+pypi,opentelemetry-proto,1.46.1,2026-12-04,ok
+pypi,uvloop,0.24.0,2026-12-08,ok
+pypi,pytest-asyncio,1.5.0,2026-11-12,ok
+pypi,proto-plus,1.29.0,2026-09-29,ok
+pypi,httptools,0.9.0,2026-10-09,ok
+pypi,more-itertools,11.2.1,2026-10-14,ok
+pypi,pytest-cov,7.1.0,2026-03-21,ok
+pypi,opentelemetry-exporter-otlp-proto-common,1.46.1,2026-12-04,ok
+pypi,exceptiongroup,1.3.2,2026-11-19,ok
+pypi,redis,8.2.1,2026-12-14,none (404)
+pypi,requests-oauthlib,2.0.0,2024-03-22,ok
+pypi,hf-xet,1.8.2,2026-12-08,ok
+pypi,oauthlib,4.0.1,2026-10-31,ok
+pypi,tomli,2.5.0,2026-10-07,ok
+pypi,threadpoolctl,3.8.0,2026-11-05,ok
+pypi,virtualenv,21.18.1,2026-12-15,none (404)
+pypi,sortedcontainers,2.4.0,2021-05-16,ok
+pypi,pypdf,7.4.0,2026-12-14,none (404)
+pypi,alembic,1.20.1,2026-10-22,ok
+pypi,email-validator,2.4.0,2026-11-14,ok
+pypi,mako,1.4.3,2026-09-22,ok
+pypi,cloudpickle,3.1.3,2026-11-18,ok
+pypi,tiktoken,0.14.0,2026-08-17,ok
+pypi,psycopg,3.3.10,2026-12-08,ok
+pypi,tokenizers,1.0.0,,none (404)
+pypi,opentelemetry-exporter-otlp-proto-http,1.46.1,2026-12-04,ok
+pypi,pytest-xdist,3.9.0,2026-12-11,ok
+pypi,execnet,2.1.2,2025-11-12,ok
+pypi,distlib,0.4.5,2026-12-10,ok
+pypi,psycopg-binary,3.3.10,2026-12-08,ok
+pypi,tabulate,0.10.0,2026-03-04,ok
+pypi,s3fs,2026.9.0,2026-09-18,ok
+pypi,scikit-learn,1.10.0,2026-12-09,ok
+pypi,msgpack,1.2.4,2026-10-26,ok
+pypi,httpx-sse,0.4.3,2025-10-10,ok
+pypi,orjson,3.13.0,2026-10-07,ok
+pypi,werkzeug,3.1.9,2026-09-27,ok
+pypi,prompt_toolkit,3.0.53,2026-07-26,ok
+pypi,psycopg2-binary,2.9.13,2026-09-09,ok
+pypi,requests-toolbelt,1.0.0,2023-05-01,ok
+pypi,anthropic,2.22.0,2026-12-16,none (404)
+pypi,joblib,1.6.0,2026-08-31,ok
+pypi,matplotlib,3.11.2,2026-09-11,ok
+pypi,python-discovery,1.9.14,2026-12-15,none (404)
+pypi,hyperframe,6.1.0,2025-01-22,ok
+pypi,h2,4.4.1,2026-08-03,ok
+pypi,hpack,4.2.0,2026-06-23,ok
+pypi,uv,0.13.16,2026-12-16,none (404)
+pypi,isodate,0.7.2,2024-10-08,ok
+pypi,kiwisolver,1.5.1,2026-08-28,ok
+pypi,itsdangerous,2.2.0,2024-04-16,ok
+pypi,mypy,2.5.0,2026-12-16,none (404)
+pypi,zstandard,0.26.0,2026-12-04,ok
+pypi,contourpy,1.4.0,2026-09-11,ok
+pypi,opentelemetry-instrumentation,0.67.0b1,2026-12-04,ok
+pypi,nodeenv,1.12.0,2026-10-31,ok
+pypi,tzlocal,5.4.5,2026-10-22,ok
+pypi,azure-core,1.41.0,2026-05-07,ok
+pypi,cycler,0.12.1,2023-10-07,ok
+pypi,pymupdf,2.2.0,2026-11-25,ok
+pypi,xlsxwriter,3.3.6,2026-12-13,none (404)
+pypi,narwhals,2.31.0,2026-12-08,ok
+pypi,google-cloud-core,2.9.2,2026-12-15,none (404)
+pypi,jaraco.functools,4.6.0,2026-07-14,ok
+pypi,rsa,4.9.1,2025-04-16,ok
+pypi,ruamel.yaml,0.19.1,2026-01-02,ok
+pypi,keyring,25.7.0,2025-11-16,ok
+pypi,sympy,1.14.0,2025-04-27,ok
+pypi,pyopenssl,26.5.1,2026-12-02,ok
+pypi,msal,1.40.0,2026-12-09,ok
+pypi,jaraco.classes,3.4.0,2024-03-31,ok
+pypi,mpmath,1.4.1,2026-03-15,ok
+pypi,librt,0.17.0,2026-11-19,ok
+pypi,jeepney,0.9.0,2025-02-27,ok
+pypi,bcrypt,5.1.0,2026-12-01,ok
+pypi,prometheus-client,0.27.0,2026-12-15,none (404)
+pypi,websocket-client,1.9.2,2026-08-31,ok
+pypi,chardet,7.7.0,2026-10-18,ok
+pypi,jaraco.context,6.1.2,2026-03-20,ok
+pypi,authlib,1.9.12,2026-12-16,none (404)
+pypi,joserfc,1.8.0,2026-11-03,ok
+pypi,google-crc32c,1.9.1,2026-12-04,ok
+pypi,secretstorage,3.5.0,2025-11-23,ok
+pypi,google-genai,3.11.0,2026-12-16,none (404)
+pypi,flatbuffers,26.12.11,2026-12-12,ok
+pypi,onnxruntime,1.32.0,2026-11-13,ok
+pypi,pynacl,1.6.2,2026-01-01,ok
+pypi,google-cloud-storage,3.18.1,2026-12-10,ok
+pypi,jsonpointer,3.12.0,2026-11-11,ok
+pypi,langchain,1.7.0,2026-12-15,none (404)
+pypi,google-cloud-bigquery,3.47.2,2026-12-10,ok
+pypi,xxhash,4.1.0,2026-11-09,ok
+pypi,google-resumable-media,2.11.1,2026-12-15,none (404)
+pypi,langchain-core,1.9.5,2026-12-14,none (404)
+pypi,asyncpg,0.32.0,2026-10-06,ok
+pypi,flask,3.1.3,2026-02-19,ok
+pypi,asgiref,3.14.0,2026-12-15,none (404)
+pypi,docker,7.2.0,2026-07-09,ok
+pypi,blinker,1.9.0,2024-11-08,ok
+pypi,traitlets,5.16.1,2026-08-03,ok
+pypi,decorator,5.3.2,2026-11-21,ok
+pypi,identify,2.6.20,2026-09-26,ok
+pypi,python-docx,1.2.0,2025-06-16,ok
+pypi,pre-commit,4.7.0,2026-10-12,ok
+pypi,dill,0.4.1,2026-01-19,ok
+pypi,opentelemetry-exporter-otlp-common,0.67.0b1,2026-12-04,ok
+pypi,opentelemetry-util-http,0.67.0b1,2026-12-04,ok
+pypi,cfgv,3.5.0,2025-11-19,ok
+pypi,webencodings,0.6.1,2026-08-15,ok
+pypi,rapidfuzz,3.14.7,2026-12-01,ok
+pypi,sentry-sdk,3.1.0,2026-12-10,ok
+pypi,pypdfium2,5.15.2,2026-11-09,ok
+pypi,playwright,1.66.0,2026-12-10,ok
+pypi,deprecated,3.0.1,2026-10-30,ok
+pypi,grpcio-tools,1.86.1,2026-12-14,none (404)
+pypi,azure-identity,1.27.1,2026-12-01,ok
+pypi,ptyprocess,0.7.0,2020-12-28,ok
+pypi,gitpython,3.2.1,2026-10-14,ok
+pypi,toml,0.10.2,2020-11-01,ok
+pypi,reportlab,5.1.3,2026-12-01,ok
+pypi,docutils,0.23.1,2026-12-01,ok
+pypi,asn1crypto,1.5.1,2022-03-15,ok
+pypi,jsonpatch,1.49.0,2026-12-14,none (404)
+pypi,aiofiles,25.1.0,2025-10-09,ok
+pypi,backoff,2.2.1,2022-10-05,ok
+pypi,uritemplate,4.2.0,2025-06-02,ok
+pypi,msal-extensions,1.3.1,2025-03-14,ok
+pypi,beartype,0.23.1,2026-10-11,ok
+pypi,pexpect,4.9.0,2023-11-25,ok
+pypi,tornado,6.6.2,2026-12-02,ok
+pypi,opentelemetry-exporter-http-transport,0.67.0b1,2026-12-04,ok
+pypi,pytest-timeout,2.5.0,2026-08-16,ok
+pypi,executing,2.3.0,2026-10-10,ok
+pypi,smmap,6.0.0,2023-09-17,ok
+pypi,cyclopts,5.7.6,2026-12-13,none (404)
+pypi,gitdb,4.0.12,2025-01-02,ok
+pypi,structlog,26.1.0,2026-06-06,ok
+pypi,fastjsonschema,2.22.3,2026-11-01,ok
+pypi,pyzmq,27.3.0,2026-11-04,ok
+pypi,google-api-python-client,2.204.1,2026-12-10,ok
+pypi,tinycss2,1.5.1,2025-11-23,ok
+pypi,pathable,0.6.0,2026-05-19,ok
+pypi,jsonschema-path,0.5.0,2026-05-19,ok
+pypi,sqlparse,0.6.1,2026-11-01,ok
+pypi,gunicorn,27.0.1,2026-11-12,ok
+pypi,babel,2.19.0,2026-11-24,ok
+pypi,jsonref,1.1.0,2023-01-16,ok
+pypi,fastmcp,4.2.10,2026-12-15,none (404)
+pypi,httplib2,0.32.1,2026-10-28,ok
+pypi,markdown,3.11.4,2026-11-25,ok
+pypi,google-auth-httplib2,0.4.4,2026-10-01,ok
+pypi,opentelemetry-exporter-otlp-proto-grpc,1.46.1,2026-12-04,ok
+pypi,brotli,1.2.1,2026-10-22,ok
+pypi,rich-rst,2.2.0,2026-09-27,ok
+pypi,jedi,0.20.2,2026-12-08,ok
+pypi,grpc-google-iam-v1,0.14.6,2026-10-22,ok
+pypi,parso,0.8.8,2026-12-08,ok
+pypi,pyperclip,1.11.0,2025-09-26,ok
+pypi,litellm,1.115.0.dev2,2026-12-13,ok
+pypi,fastmcp-slim,4.2.10,2026-12-15,none (404)
+pypi,ipython,9.19.1,2026-11-23,ok
+pypi,asttokens,3.0.2,2026-07-12,ok
+pypi,google-auth-oauthlib,1.6.0,2026-12-15,none (404)
+pypi,xmltodict,1.1.1,2026-12-08,ok
+pypi,transformers,5.27.1,2026-12-11,ok
+pypi,pytest-json-ctrf,0.6.5,2026-11-10,ok
+pypi,uncalled-for,0.7.0,2026-12-13,none (404)
+pypi,duckdb,2.1.0.dev2611161157,2026-11-16,ok
+pypi,ast-serialize,0.13.1,2026-10-17,ok
+pypi,matplotlib-inline,0.2.2,2026-05-08,ok
+pypi,aioitertools,0.13.0,2025-11-06,ok
+pypi,caio,1.0.0,2026-12-14,none (404)
+pypi,python-pptx,1.0.2,2024-08-07,ok
+pypi,async-timeout,5.0.1,2024-11-06,ok
+pypi,pure-eval,0.2.4,2026-09-10,ok
+pypi,nbformat,5.11.1,2026-08-17,ok
+pypi,paramiko,5.1.0,2026-10-18,ok
+pypi,azure-storage-blob,12.31.1,2026-10-29,ok
+pypi,cachecontrol,0.15.0,2026-11-16,ok
+pypi,jupyter-core,5.9.1,2025-10-16,ok
+pypi,watchdog,7.1.1,2026-11-21,ok
+pypi,stack-data,0.6.3,2023-09-30,ok
+pypi,aiofile,3.14.0,2026-12-14,none (404)
+pypi,black,26.12.0,2026-12-06,ok
+pypi,openapi-pydantic,0.6.0,2026-10-02,ok
+pypi,snowflake-connector-python,5.4.0,2026-12-11,ok
+pypi,sqlglot,30.40.0,2026-12-10,ok
+pypi,python-json-logger,4.3.0.dev4,2026-11-26,ok
+pypi,pyproject-hooks,1.3.3,2026-09-16,ok
+pypi,jupyter-client,8.10.0,2026-08-28,ok
+pypi,build,1.6.1,2026-09-10,ok
+pypi,debugpy,1.8.22,2026-09-15,ok
+pypi,loguru,0.8.0,2026-11-11,ok
+pypi,types-pyyaml,6.0.12.20261215,2026-12-15,none (404)
+pypi,langsmith,0.17.0,2026-12-16,none (404)
+pypi,lark,1.3.1,2025-10-27,ok
+pypi,llama-parse,0.6.94,2026-02-13,ok
+pypi,uuid-utils,1.3.0,2026-11-27,ok
+pypi,typedload,2.41.0,2026-05-23,ok
+pypi,croniter,8.0.0,2026-12-15,none (404)
+pypi,slack-sdk,3.52.0,2026-12-16,none (404)
+pypi,opentelemetry-instrumentation-asgi,0.67.0b1,2026-12-04,ok
+pypi,xlrd,2.0.2,2025-06-14,ok
+pypi,fastuuid,0.14.0,2025-10-19,ok
+pypi,pyee,16.1.0,2026-11-14,ok
+pypi,setuptools-scm,10.3.4,2026-09-23,ok
+pypi,cython,3.3.2,2026-11-25,ok
+pypi,awswrangler,3.18.0,2026-10-27,ok
+pypi,pytest-mock,3.17.0,2026-10-17,ok
+pypi,aiosqlite,0.22.1,2025-12-23,ok
+pypi,marshmallow,4.4.0,2026-11-04,ok
+pypi,google-cloud-aiplatform,2.13.0,2026-12-15,none (404)
+pypi,isort,9.0.2,2026-09-28,ok
+pypi,opentelemetry-instrumentation-fastapi,0.67.0b1,2026-12-04,ok
+pypi,nest-asyncio,1.6.0,2024-01-21,ok
+pypi,argon2-cffi-bindings,26.2.0,2026-11-13,ok
+pypi,rfc3339-validator,0.1.4,2021-05-12,ok
+pypi,awscli,1.46.3,2026-11-05,ok
+pypi,tomli-w,1.2.0,2025-01-15,ok
+pypi,pycryptodome,4.8.0,2026-12-13,none (404)
+pypi,databricks-sdk,0.177.0,2026-12-16,none (404)
+pypi,lz4,4.4.5,2025-11-03,ok
+pypi,vcs-versioning,2.6.0,2026-10-06,ok
+pypi,argon2-cffi,25.1.0,2025-06-03,ok
+pypi,semver,3.2.2,2026-12-16,none (404)
+pypi,python-slugify,9.2.1,2026-12-07,ok
+pypi,multiprocess,0.70.19,2026-01-19,ok
+pypi,pdfminer.six,20260107.0.0,2026-01-07,ok
+pypi,pymysql,1.2.4,2026-11-09,ok
+pypi,text-unidecode,1.3.0,2019-08-30,ok
+pypi,opentelemetry-instrumentation-requests,0.67.0b1,2026-12-04,ok
+pypi,types-requests,2.33.0.20261030,2026-10-30,ok
+pypi,ipython-pygments-lexers,1.2.0,2026-12-03,ok
+pypi,graphql-core,3.3.2,2026-11-06,ok
+pypi,hypothesis,6.177.0,2026-12-16,none (404)
+pypi,pytokens,0.4.1,2026-01-30,ok
+pypi,polars,2.2.0,2026-11-24,ok
+pypi,kubernetes,37.0.3,2026-11-18,ok
+pypi,poetry-core,2.5.0,2026-09-19,ok
+pypi,mistune,3.4.0,2026-10-19,ok
+pypi,termcolor,3.4.0,2026-12-06,ok
+pypi,shapely,2.2.0,2026-10-07,ok
+pypi,bleach,6.4.0,2026-06-05,ok
+pypi,faker,40.69.0,2026-12-02,ok
+pypi,opencv-python-headless,5.1.0.95,2026-11-17,ok
+pypi,llvmlite,0.50.0,2026-09-29,ok
+pypi,numba,0.68.1,2026-10-27,ok
+pypi,mdit-py-plugins,0.8.0,2026-12-16,none (404)
+pypi,types-protobuf,7.35.1.20261215,2026-12-15,none (404)
+pypi,typeguard,4.7.0,2026-12-06,ok
+pypi,pymongo,4.20.3,2026-12-10,ok
+pypi,deprecation,2.1.0,2020-04-20,ok
+pypi,responses,0.26.3,2026-08-26,ok
+pypi,invoke,3.0.3,2026-04-07,ok
+pypi,polars-runtime-32,2.2.0,2026-11-24,ok
+pypi,typing-inspect,0.9.0,2023-05-24,ok
+pypi,opentelemetry-instrumentation-httpx,0.67.0b1,2026-12-04,ok
+pypi,toolz,1.2.0,2026-10-07,ok
+pypi,pdfplumber,0.11.11,2026-11-21,ok
+pypi,requests-file,3.0.1,2025-10-20,ok
+pypi,safetensors,0.8.0,2026-06-09,ok
+pypi,comm,0.2.3,2025-07-25,ok
+pypi,cbor2,6.3.0,2026-11-13,ok
+pypi,rich-toolkit,0.20.6,2026-10-08,ok
+pypi,wsproto,1.3.2,2025-11-20,ok
+pypi,pymupdf4llm,2.2.0,2026-11-25,ok
+pypi,ipykernel,7.4.0,2026-09-29,ok
+pypi,py-key-value-aio,0.5.0,2026-11-17,ok
+pypi,langchain-protocol,0.0.22,2026-11-19,ok
+pypi,ruamel.yaml.clib,0.2.15,2025-11-16,ok
+pypi,psycopg-pool,3.3.4,2026-12-08,ok
+pypi,pymupdf-layout,2.2.0,2026-11-25,ok
+pypi,mmh3,5.3.2,2026-12-03,ok
+pypi,linkify-it-py,2.2.1,2026-12-13,none (404)
+pypi,arrow,1.4.0,2025-10-18,ok
+pypi,markdownify,1.2.4,2026-11-18,ok
+pypi,mccabe,0.7.0,2022-01-24,ok
+pypi,jsonpath-ng,1.18.0,2026-12-14,none (404)
+pypi,nbclient,0.11.0,2026-06-05,ok
+pypi,antlr4-python3-runtime,4.13.2,2024-08-03,ok
+pypi,nbconvert,7.18.0,2026-12-10,ok
+pypi,durationpy,0.12.0,2026-11-24,ok
+pypi,argcomplete,3.9.1,2026-12-10,ok
+pypi,botocore-stubs,1.43.126,2026-11-06,ok
+pypi,scramp,1.5.0,2026-10-25,ok
+pypi,psycopg2,2.9.13,2026-09-09,ok
+pypi,jupyterlab-pygments,0.3.0,2023-11-23,ok
+pypi,pandocfilters,1.5.1,2024-01-18,ok
+pypi,bracex,3.3.0,2026-12-15,none (404)
+pypi,griffelib,2.4.1,2026-10-22,ok
+pypi,datasets,5.2.0,2026-11-09,ok
+pypi,types-s3transfer,0.19.3,2026-10-20,ok
+pypi,plotly,7.2.0,2026-11-24,ok
+pypi,py4j,0.10.9.9,2025-01-15,ok
+pypi,importlib-resources,7.1.0,2026-04-12,ok
+pypi,opentelemetry-exporter-otlp,1.46.1,2026-12-04,ok
+pypi,wcmatch,13.0.1,2026-12-15,none (404)
+pypi,backports.zstd,1.9.0,2026-12-13,none (404)
+pypi,langgraph,1.3.3,2026-12-12,ok
+pypi,requests-aws4auth,1.4.0,2026-10-09,ok
+pypi,pydantic-extra-types,2.11.2,2026-04-05,ok
+pypi,cssselect2,0.10.1,2026-08-31,ok
+pypi,redshift-connector,2.2.0,2026-10-08,ok
+pypi,smart-open,10.0.5,2026-12-16,none (404)
+pypi,av,19.1.0,2026-12-12,ok
+pypi,deepdiff,9.3.0,2026-12-11,ok
+pypi,langgraph-checkpoint,4.4.1,2026-12-16,none (404)
+pypi,click-plugins,1.1.1.2,2025-06-25,ok
+pypi,pyright,1.1.414,2026-09-10,ok
+pypi,ormsgpack,1.13.1,2026-11-08,ok
+pypi,langgraph-sdk,0.4.17,2026-12-12,ok
+pypi,langgraph-prebuilt,1.1.3,2026-11-19,ok
+pypi,textual,8.2.8,2026-06-30,ok
+pypi,kombu,5.7.0,2026-11-03,ok
+pypi,google-cloud-secret-manager,2.34.0,2026-12-07,ok
+pypi,pendulum,3.3.0,2026-10-12,ok
+pypi,boolean.py,5.0.0,2025-04-03,ok
+pypi,pycodestyle,2.15.0,2026-09-22,ok
+pypi,llama-cloud-services,0.6.94,2026-02-13,ok
+pypi,ty,1.4.0,2026-12-10,ok
+pypi,aiohttp-retry,2.9.1,2024-11-06,ok
+pypi,installer,1.1.0,2026-10-12,ok
+pypi,pg8000,1.31.8,2026-12-03,ok
+pypi,amqp,5.4.2,2026-11-02,ok
+pypi,moto,5.2.7,2026-12-07,ok
+pypi,license-expression,30.4.4,2025-07-22,ok
+pypi,billiard,4.3.2,2026-11-02,ok
+pypi,pycryptodomex,3.24.2,2026-11-05,ok
+pypi,vine,5.1.0,2023-11-05,ok
+pypi,celery,5.7.0,2026-11-05,ok
+pypi,msrest,0.7.1,2022-06-13,ok
+pypi,cyclonedx-python-lib,11.14.0,2026-11-30,ok
+pypi,absl-py,2.5.1,2026-10-09,ok
+pypi,packageurl-python,0.17.6,2025-11-24,ok
+pypi,torch,2.15.0,2026-10-28,ok
+pypi,humanize,4.17.0,2026-11-12,ok
+pypi,datadog,0.56.0,2026-11-04,ok
+pypi,click-didyoumean,0.3.1,2024-03-24,ok
+pypi,ijson,3.6.0,2026-10-12,ok
+pypi,dulwich,1.2.22,2026-11-25,ok
+pypi,py-serializable,2.2.0,2026-11-06,ok
+pypi,semantic-version,2.10.0,2022-05-26,ok
+pypi,flask-cors,6.0.5,2026-06-08,ok
+pypi,django,6.1.4,2026-12-02,ok
+pypi,boto3-stubs,1.45.1,2026-12-16,none (404)
+pypi,phonenumbers,9.0.45,2026-12-04,ok
+pypi,synchronicity,0.12.7,2026-10-26,ok
+pypi,pyflakes,4.1.0,2026-10-28,ok
+pypi,dataclasses-json,0.6.7,2024-06-09,ok
+pypi,prettytable,3.19.0,2026-11-17,ok
+pypi,imageio,2.38.2,2026-11-16,ok
+pypi,nest-asyncio2,1.7.4,2026-10-07,ok
+pypi,opentelemetry-instrumentation-threading,0.67.0b1,2026-12-04,ok
+pypi,simplejson,4.3.0,2026-11-10,ok
+pypi,filetype,1.2.0,2022-11-02,ok
+pypi,olefile,0.47.0,2023-12-01,ok
+pypi,zope.interface,8.7.0,2026-10-15,ok
+pypi,stripe,17.1.0,2026-11-19,ok
+pypi,click-repl,0.4.1,2026-10-05,ok
+pypi,fpdf2,2.9.0,2026-10-29,ok
+pypi,humanfriendly,10.1.0,2026-12-05,ok
+pypi,agent-client-protocol,1.1.0,2026-11-26,ok
+pypi,json-repair,0.64.10,2026-12-01,ok
+pypi,posthog,8.17.7,2026-12-16,none (404)
+pypi,nltk,3.10.4,2026-10-21,ok
+pypi,pkginfo,2.0.0,2026-10-28,ok
+pypi,tree-sitter,0.27.0,2026-11-23,ok
+pypi,temporalio,1.38.0,2026-12-09,ok
+pypi,types-toml,0.10.8.20260518,2026-05-18,ok
+pypi,google-cloud-resource-manager,1.19.0,2026-10-01,ok
+pypi,future,1.0.0,2024-02-21,ok
+pypi,colorlog,6.12.0,2026-07-23,ok
+pypi,webcolors,25.10.0,2025-10-31,ok
+pypi,json5,0.17.3,2026-10-09,ok
+pypi,dateparser,1.5.1,2026-11-17,ok
+pypi,flake8,7.5.0,2026-10-28,ok
+pypi,djangorestframework,3.18.3,2026-10-06,ok
+pypi,py,1.11.0,2021-11-04,ok
+pypi,pylint,4.2.0,2026-12-09,ok
+pypi,pickleshare,0.7.5,2018-09-25,ok
+pypi,whitenoise,6.12.0,2026-02-27,ok
+pypi,astroid,4.4.1,2026-12-02,ok
+pypi,lazy-object-proxy,1.13.1,2026-12-08,ok
+pypi,mock,5.2.0,2025-03-03,ok
+pypi,backcall,0.2.0,2020-06-09,ok
+pypi,dj-database-url,3.1.2,2026-02-19,ok
+pypi,entrypoints,0.4.2,2026-10-15,ok
+pypi,tensorflow,2.22.0,2026-11-30,ok
+pypi,pyrsistent,0.20.0,2023-10-25,ok
+pypi,nose,1.3.7,2015-06-02,ok
+pypi,appdirs,1.4.4,2020-05-11,ok
+pypi,sphinx,9.2.0,2026-10-21,ok
+pypi,opencv-python,5.1.0.95,2026-11-17,ok
+pypi,atomicwrites,1.4.1,2022-07-08,ok
+pypi,seaborn,0.13.2,2024-01-25,ok
+pypi,typed-ast,1.5.5,2023-07-04,ok
+pypi,h5py,3.16.0,2026-03-06,ok
+pypi,selenium,4.55.0,2026-12-10,ok
+pypi,notebook,7.7.0,2026-12-14,none (404)
+pypi,terminado,0.19.0,2026-12-09,ok
+pypi,jupyter,1.1.1,2024-08-30,ok
+pypi,torchvision,0.29.2,2026-10-28,ok
+pypi,ipywidgets,8.1.9,2026-08-18,ok
+pypi,sklearn,0.0.0.post12,2023-12-01,ok
+pypi,autopep8,2.3.2,2025-01-14,ok
+pypi,wsgiref,0.1.2,2006-06-12,ok
+pypi,django-cors-headers,4.9.0,2025-09-18,ok
+pypi,streamlit,1.68.0,2026-12-01,ok
+pypi,html5lib,1.1.0,2020-06-22,ok
+pypi,testpath,0.6.0,2022-02-23,ok
+pypi,boto,2.49.0,2018-07-11,ok
+pypi,widgetsnbextension,4.0.16,2026-08-18,ok
+pypi,tensorboard,2.22.0,2026-12-03,ok
+pypi,django-extensions,4.1.0,2025-04-11,ok
+pypi,bs4,0.0.2,2024-01-17,ok
+pypi,snowballstemmer,3.2.1,2026-12-02,ok
+pypi,argparse,1.4.0,2015-09-14,ok
+pypi,appnope,1.0.0,2026-08-20,ok
+pypi,django-filter,26.2.0,2026-10-03,ok
+pypi,tox,4.69.1,2026-12-15,none (404)
+pypi,pbr,7.1.3,2026-10-07,ok
+pypi,mysqlclient,2.3.2,2026-11-18,ok
+pypi,scikit-image,0.26.0,2025-12-20,ok
+pypi,qtconsole,5.7.2,2026-03-25,ok
+pypi,jupyter-console,6.6.3,2023-03-06,ok
+pypi,python3-openid,3.2.0,2020-06-29,ok
+pypi,django-crispy-forms,2.7.0,2026-07-29,ok
+pypi,gevent,26.9.0,2026-09-16,ok
+pypi,django-environ,0.14.0,2026-06-18,ok
+pypi,docopt,0.6.2,2014-06-16,ok
+pypi,alabaster,1.0.0,2024-07-26,ok
+pypi,django-allauth,65.23.1,2026-12-04,ok
+pypi,python-editor,1.0.4,2019-02-01,ok
+pypi,gast,0.7.0,2025-11-29,ok
+pypi,imagesize,2.0.1,2026-08-24,ok
+pypi,pycrypto,2.6.1,2014-06-20,ok
+pypi,twine,7.0.0,2026-07-27,ok
+pypi,django-debug-toolbar,9.0.0,2026-12-07,ok
+pypi,inflection,0.6.1,2026-12-05,ok
+pypi,sphinx-rtd-theme,3.1.0,2026-01-12,ok
+pypi,pywin32,312.0.0,,ok
+pypi,coreapi,2.3.3,2017-10-05,ok
+pypi,simplegeneric,0.8.1,2012-04-01,ok
+pypi,aniso8601,10.0.1,2025-04-18,ok
+pypi,astor,0.8.1,2019-12-10,ok
+pypi,pep8,1.7.1,2017-10-24,ok
+pypi,itypes,1.2.0,2020-04-19,ok
+pypi,coreschema,0.0.4,2017-02-08,ok
+pypi,django-heroku,0.3.1,2018-03-01,ok
+pypi,django-storages,1.14.6,2025-04-02,ok
+pypi,enum34,1.1.10,2020-03-10,ok
+pypi,python-decouple,3.8.0,2023-03-01,ok
+pypi,waitress,3.0.2,2024-11-16,ok
+pypi,keras,3.16.0,2026-12-03,ok
+pypi,jupyterlab,4.7.0,2026-12-14,none (404)
+pypi,google-pasta,0.2.0,2020-03-13,ok
+pypi,tensorflow-estimator,2.15.0,2023-11-07,ok
+pypi,statsmodels,0.15.0,2026-08-27,ok
+pypi,passlib,1.9.6,2026-12-03,ok
+pypi,sphinxcontrib-serializinghtml,2.0.0,2024-07-29,ok
+pypi,oauth2client,4.1.3,2018-09-07,ok
+pypi,sphinxcontrib-jsmath,2.0.0,2026-10-20,ok
+pypi,sphinxcontrib-htmlhelp,2.1.0,2024-07-29,ok
+pypi,sphinxcontrib-qthelp,2.0.0,2024-07-29,ok
+pypi,sphinxcontrib-devhelp,2.0.0,2024-07-29,ok
+pypi,sphinxcontrib-applehelp,2.0.0,2024-07-29,ok
+pypi,cssselect,1.6.0,2026-10-09,ok
+pypi,configparser,7.3.0,2026-10-22,ok
+pypi,django-bootstrap4,26.3.0,2026-10-11,ok
+pypi,opt-einsum,3.4.0,2024-09-26,ok
+pypi,pyserial,3.5.0,2020-11-23,ok
+pypi,drf-yasg,1.21.18,2026-10-09,ok
+pypi,ipdb,0.13.13,2023-03-09,ok
+pypi,stevedore,5.10.0,2026-11-12,ok
+pypi,pytest-django,4.14.0,2026-08-10,ok
+pypi,rfc3986,2.0.0,2022-01-10,ok
+pypi,wincertstore,0.2.1,2021-06-08,ok
+pypi,xlwt,1.3.0,2017-08-22,ok
+pypi,retrying,1.4.2,2025-08-03,ok
+pypi,flask-sqlalchemy,3.1.1,2023-09-11,ok
+pypi,ujson,6.1.0,2026-11-03,ok
+pypi,sentencepiece,0.2.3,2026-11-05,ok
+pypi,mkdocs,2.0.0.dev6,2026-09-15,ok
+pypi,patsy,1.0.3,2026-08-29,ok
+pypi,incremental,24.11.0,2025-11-28,ok
+pypi,ply,3.11.0,2018-02-15,ok
+pypi,tensorboard-plugin-wit,1.8.1,2022-01-05,ok
+pypi,contextlib2,21.6.0,2021-06-27,ok
+pypi,pydocstyle,6.3.0,2023-01-17,ok
+pypi,singledispatch,4.1.2,2025-05-14,ok
+pypi,constantly,23.10.4,2023-10-28,ok
+pypi,pygame,2.6.1,2024-09-29,ok
+pypi,hyperlink,21.0.0,2021-01-08,ok
+pypi,jdcal,1.4.1,2019-04-24,ok
+pypi,feedparser,6.0.14,2026-07-30,ok
+pypi,altair,6.4.0,2026-12-07,ok
+pypi,typing,3.10.0.0,2021-05-01,ok
+pypi,djangorestframework-simplejwt,5.5.1,2025-07-21,ok
+pypi,factory-boy,3.3.3,2025-02-03,ok
+pypi,pywinpty,3.1.2,2026-10-28,ok
+pypi,elasticsearch,9.6.2,2026-12-16,none (404)
+pypi,futures,3.4.0,2022-10-31,ok
+pypi,spacy,4.0.0.dev3,2024-04-22,ok
+pypi,python-telegram-bot,22.8.0,2026-06-12,ok
+pypi,pathlib2,2.3.7.post1,2022-02-10,ok
+pypi,astunparse,1.6.3,2019-12-22,ok
+pypi,service-identity,26.1.0,2026-05-30,ok
+pypi,ipaddress,1.0.23,2019-10-18,ok
+pypi,ecdsa,0.19.2,2026-03-26,ok
+pypi,coveralls,4.1.0,2026-02-28,ok
+pypi,commonmark,0.9.2,2026-05-28,ok
+pypi,dataclasses,0.8.0,2020-11-13,ok
+pypi,accelerate,1.16.0,2026-11-16,ok
+pypi,mysql-connector-python,26.10.0,2026-10-22,ok
+pypi,ansible,15.1.0,2026-12-01,ok
+pypi,discord.py,2.7.1,2026-03-03,ok
+pypi,pycurl,7.49.1,2026-12-11,ok
+pypi,tweepy,4.17.0,2026-07-02,ok
+pypi,jupyterlab-widgets,3.0.17,2026-08-18,ok
+pypi,graphviz,0.21.0,2025-06-15,ok
+pypi,einops,0.9.0.dev0,2026-07-05,ok
+pypi,send2trash,2.2.0,2026-11-12,ok
+pypi,bokeh,4.0.0.dev11,2026-12-01,ok
+pypi,validators,0.36.0,2026-10-11,ok
+pypi,bandit,1.9.4,2026-02-25,ok
+pypi,yapf,0.43.0,2024-11-14,ok
+pypi,numpydoc,1.11.0,2026-09-15,ok
+pypi,gensim,4.4.0,2025-10-18,ok
+pypi,dask,2026.11.0,2026-11-23,ok
+pypi,jupyterlab-server,2.29.0,2026-12-08,ok
+pypi,codecov,2.1.13,2023-04-17,ok
+pypi,dominate,3.1.0,2026-10-30,ok
+pypi,tensorboard-data-server,0.7.2,2023-10-23,ok
+pypi,gym,0.26.2,2022-10-04,ok
+pypi,virtualenv-clone,0.5.7,2021-09-07,ok
+pypi,numexpr,2.14.2,2026-07-18,ok
+pypi,mkdocs-material,9.8.2,2026-11-19,ok
+pypi,unicodecsv,0.14.1,2015-09-22,ok
+pypi,lockfile,0.12.2,2015-11-25,ok
+pypi,twilio,9.14.1,2026-12-15,none (404)
+pypi,geopy,2.5.0,2026-07-12,ok
+pypi,dj-static,0.0.6,2014-07-11,ok
+pypi,xgboost,3.4.1,2026-08-15,ok
+pypi,cached-property,2.0.1,2024-10-25,ok
+pypi,pyrogram,2.0.106,2023-04-30,ok
+pypi,backports.zoneinfo,0.2.1,2020-06-23,ok
+pypi,rope,1.16.0,2026-11-28,ok
+pypi,visitor,0.1.3,2016-05-18,ok
+pypi,gradio,7.0.0.dev0,2026-11-09,ok
+pypi,django-rest-auth,0.9.5,2019-04-01,ok
+pypi,django-appconf,1.2.0,2025-11-08,ok
+pypi,glob2,0.7.0,2019-06-10,ok
+pypi,tensorflow-gpu,2.12.0,2023-01-24,ok
+pypi,dash,4.5.2,2026-11-27,ok
+pypi,cytoolz,1.2.0,2026-10-08,ok
+pypi,torchaudio,2.11.1,2026-10-28,ok
+pypi,netaddr,1.3.0,2024-05-28,ok
+pypi,unittest2,1.1.0,2015-06-30,ok
+pypi,pydot,4.0.1,2025-06-17,ok
+pypi,astropy,8.0.3,2026-11-17,ok
+pypi,pyodbc,5.5.0,2026-11-08,ok
+pypi,tables,3.11.1,2026-03-01,ok
+pypi,funcsigs,1.0.2,2016-04-25,ok
+pypi,eventlet,0.41.4,2026-12-04,ok
+pypi,path.py,12.5.0,2020-07-27,ok
+pypi,python-memcached,1.62.0,2024-01-14,ok
+pypi,pathtools,0.1.2,2011-08-25,ok
+pypi,sphinxcontrib-websupport,2.0.0,2024-07-29,ok
+pypi,unidecode,1.4.0,2025-04-24,ok
+pypi,w3lib,2.6.0,2026-11-05,ok
+pypi,tgcrypto,1.2.5,2022-11-11,ok
+pypi,pep8-naming,0.15.1,2025-05-05,ok
+pypi,mkl-fft,2.4.0,2026-10-28,ok
+pypi,pyxdg,0.28.0,2022-06-05,ok
+pypi,bottle,0.13.5,2026-11-28,ok
+pypi,flake8-bugbear,26.12.14,2026-12-14,none (404)
+pypi,pywin32-ctypes,0.2.3,2024-08-14,ok
+pypi,wget,3.2.0,2015-10-22,ok
+pypi,recommonmark,0.7.1,2020-12-17,ok
+pypi,netifaces,0.11.0,2021-05-31,ok
+pypi,readme-renderer,46.0.0,2026-08-28,ok
+pypi,distribute,0.7.3,2013-07-05,ok
+pypi,asyncio,4.0.0,2025-08-05,ok
+pypi,pipenv,2026.14.1,2026-12-16,none (404)
+pypi,django-redis,7.0.0,2026-06-02,ok
+pypi,pydeck,0.9.4,2026-12-11,ok
+pypi,pytest-forked,1.7.5,2026-08-08,ok
+pypi,django-widget-tweaks,1.6.0,2026-11-22,ok
+pypi,yamllint,1.38.0,2026-01-13,ok
+pypi,python-magic,0.4.27,2022-06-07,ok
+pypi,social-auth-app-django,8.3.0,2026-12-10,ok
+pypi,flake8-docstrings,1.7.0,2023-01-25,ok
+pypi,flask-wtf,1.3.0,2026-04-23,ok
+pypi,tblib,3.2.2,2025-11-12,ok
+pypi,wandb,0.31.3,2026-12-03,ok
+pypi,jsonpickle,4.1.4,2026-10-15,ok
+pypi,promise,2.3.0,2019-12-18,ok
+pypi,motor,3.7.1,2025-05-14,ok
+pypi,pytorch-lightning,2.6.6,2026-09-10,ok
+pypi,mkl-service,2.9.0,2026-10-28,ok
+pypi,raven,6.10.0,2018-12-19,ok
+pypi,backports.functools-lru-cache,2.0.0,2023-12-13,ok
+pypi,django-model-utils,5.0.0,2024-09-04,ok
+cargo,hashbrown,0.17.2,2026-11-22,none (200)
+cargo,syn,3.0.10,2026-11-09,none (200)
+cargo,getrandom,0.4.4,2026-12-07,ok
+cargo,rand_core,0.10.1,2026-04-13,none (404)
+cargo,bitflags,2.13.2,2026-09-10,none (200)
+cargo,rand,0.10.5,2026-12-09,none (200)
+cargo,base64,0.23.1,2026-08-04,none (200)
+cargo,libc,0.2.191,2026-10-16,ok
+cargo,quote,1.0.47,2026-07-19,none (200)
+cargo,proc-macro2,1.0.107,2026-07-19,ok
+cargo,windows-sys,0.101.0,2026-11-30,ok
+cargo,thiserror-impl,2.0.21,2026-09-23,ok
+cargo,thiserror,2.0.21,2026-09-23,none (200)
+cargo,indexmap,2.15.0,2026-12-12,none (200)
+cargo,itertools,0.16.0,2026-12-13,none (404)
+cargo,cfg-if,1.0.5,2026-09-16,ok
+cargo,memchr,2.8.4,2026-12-06,ok
+cargo,unicode-ident,1.0.27,2026-10-12,ok
+cargo,serde,1.0.230,2026-12-08,none (200)
+cargo,regex-syntax,0.8.12,2026-11-18,ok
+cargo,rand_chacha,0.10.0,2026-02-02,none (200)
+cargo,itoa,1.0.19,2026-11-09,ok
+cargo,serde_derive,1.0.230,2026-12-08,none (200)
+cargo,serde_json,1.0.157,2026-12-07,none (200)
+cargo,heck,0.5.0,2024-03-12,ok
+cargo,autocfg,1.5.2,2026-12-14,none (404)
+cargo,once_cell,1.21.4,2026-03-12,none (200)
+cargo,log,0.4.35,2026-10-30,none (200)
+cargo,cc,1.14.0,2026-12-11,ok
+cargo,regex-automata,0.4.19,2026-11-18,none (200)
+cargo,socket2,0.6.7,2026-12-11,ok
+cargo,smallvec,1.16.6,2026-11-18,ok
+cargo,digest,0.11.3,2026-05-03,none (200)
+cargo,rustix,1.1.6,2026-10-27,ok
+cargo,block-buffer,0.12.2,2026-12-07,ok
+cargo,regex,1.13.2,2026-11-18,none (200)
+cargo,aho-corasick,1.1.5,2026-08-03,ok
+cargo,cpufeatures,0.3.2,2026-12-09,ok
+cargo,linux-raw-sys,0.12.1,2025-12-23,ok
+cargo,ryu,1.0.23,2026-02-08,ok
+cargo,clap,4.6.10,2026-11-24,none (200)
+cargo,parking_lot_core,0.10.0,2026-10-21,none (200)
+cargo,bytes,1.12.2,2026-11-17,ok
+cargo,sha2,0.11.3,2026-11-30,ok
+cargo,mio,1.2.6,2026-12-11,ok
+cargo,http,1.6.0,2026-12-01,ok
+cargo,parking_lot,0.13.0,2026-10-21,none (200)
+cargo,pin-project-lite,0.2.19,2026-12-02,ok
+cargo,windows_x86_64_msvc,0.53.1,2025-10-06,ok
+cargo,strsim,0.11.1,2024-04-02,ok
+cargo,num-traits,0.2.19,2024-05-03,ok
+cargo,either,1.19.0,2026-10-06,ok
+cargo,crypto-common,0.2.2,2026-05-19,none (200)
+cargo,windows_x86_64_gnu,0.53.1,2025-10-06,ok
+cargo,winnow,1.0.5,2026-11-05,none (200)
+cargo,windows-targets,0.53.5,2025-10-06,ok
+cargo,windows_aarch64_msvc,0.53.1,2025-10-06,ok
+cargo,windows_i686_msvc,0.53.1,2025-10-06,ok
+cargo,tokio,1.54.2,2026-12-11,ok
+cargo,windows_i686_gnu,0.53.1,2025-10-06,ok
+cargo,semver,1.0.28,2026-04-04,none (200)
+cargo,lock_api,0.5.0,2026-10-21,none (200)
+cargo,anyhow,1.0.105,2026-11-23,none (200)
+cargo,version_check,0.9.5,2024-07-25,ok
+cargo,windows_x86_64_gnullvm,0.53.1,2025-10-06,ok
+cargo,futures-core,0.3.34,2026-08-11,ok
+cargo,lazy_static,1.5.1,2026-10-01,ok
+cargo,zerocopy,0.8.66,2026-11-25,ok
+cargo,windows_aarch64_gnullvm,0.53.1,2025-10-06,ok
+cargo,futures-util,0.3.34,2026-08-11,ok
+cargo,futures-task,0.3.34,2026-08-11,ok
+cargo,slab,0.4.12,2026-01-31,ok
+cargo,idna,1.1.0,2025-08-21,ok
+cargo,toml,0.9.8,2025-10-09,none (200)
+cargo,fastrand,2.5.0,2026-07-19,none (200)
+cargo,shlex,2.0.1,2026-05-17,ok
+cargo,scopeguard,1.2.0,2023-07-17,ok
+cargo,typenum,1.20.1,2026-05-29,ok
+cargo,rustls,0.23.49,2026-12-11,none (200)
+cargo,hyper,1.13.1,2026-12-07,ok
+cargo,miniz_oxide,0.9.1,2026-03-13,ok
+cargo,percent-encoding,2.3.2,2025-08-21,ok
+cargo,crossbeam-utils,0.8.23,2026-09-05,ok
+cargo,generic-array,1.4.5,2026-08-13,none (200)
+cargo,equivalent,1.0.3,2026-10-13,ok
+cargo,futures-sink,0.3.34,2026-08-11,ok
+cargo,futures-channel,0.3.34,2026-08-11,ok
+cargo,http-body,1.1.0,2026-07-13,ok
+cargo,url,2.5.9,2026-11-20,ok
+cargo,time,0.3.55,2026-08-01,none (200)
+cargo,ppv-lite86,0.2.21,2025-03-09,ok
+cargo,tracing-core,0.1.37,2026-12-11,ok
+cargo,tracing,0.1.45,2026-12-14,none (404)
+cargo,clap_lex,1.1.2,2026-11-16,ok
+cargo,rustc-hash,2.1.5,2026-12-15,none (404)
+cargo,toml_datetime,0.7.3,2025-10-09,none (200)
+cargo,futures-io,0.3.34,2026-08-11,ok
+cargo,toml_edit,0.23.9,2025-12-06,none (200)
+cargo,errno,0.3.15,2026-11-12,ok
+cargo,form_urlencoded,1.2.3,2026-11-20,ok
+cargo,rustls-webpki,0.103.17,2026-11-12,none (200)
+cargo,tempfile,3.27.0,2026-03-11,ok
+cargo,uuid,1.29.3,2026-11-17,none (200)
+cargo,untrusted,0.9.0,2021-07-13,ok
+cargo,tokio-macros,2.7.2,2026-07-29,ok
+cargo,nix,0.32.0,2026-11-14,ok
+cargo,rustversion,1.0.23,2026-07-07,ok
+cargo,chrono,0.4.46,2026-12-10,none (200)
+cargo,futures-macro,0.3.34,2026-08-11,ok
+cargo,unicode-width,0.2.3,2026-10-28,ok
+cargo,tokio-util,0.7.20,2026-10-09,ok
+cargo,h2,0.4.21,2026-11-24,none (200)
+cargo,pkg-config,0.3.34,2026-08-14,ok
+cargo,fnv,1.0.7,2020-05-14,ok
+cargo,byteorder,1.5.1,2026-12-01,ok
+cargo,serde_core,1.0.230,2026-12-08,none (200)
+cargo,synstructure,0.14.0,2026-07-30,none (200)
+cargo,tokio-rustls,0.26.6,2026-09-28,none (200)
+cargo,webpki-roots,1.0.12,2026-11-10,none (200)
+cargo,clap_builder,4.6.10,2026-11-24,ok
+cargo,darling_core,0.24.1,2026-08-20,ok
+cargo,darling,0.24.1,2026-08-20,ok
+cargo,darling_macro,0.24.1,2026-08-20,ok
+cargo,futures,0.3.34,2026-08-11,ok
+cargo,reqwest,0.13.5,2026-09-08,none (200)
+cargo,tracing-attributes,0.1.32,2026-12-11,none (200)
+cargo,anstyle,1.0.15,2026-12-02,ok
+cargo,rustc_version,0.4.1,2024-08-28,ok
+cargo,clap_derive,4.6.9,2026-11-20,ok
+cargo,ring,0.17.14,2025-03-11,ok
+cargo,tinyvec,1.13.3,2026-09-13,none (200)
+cargo,signal-hook-registry,1.4.9,2026-12-05,ok
+cargo,futures-executor,0.3.34,2026-08-11,ok
+cargo,httparse,1.10.1,2025-03-03,ok
+cargo,zeroize,1.9.2,2026-11-17,ok
+cargo,nom,8.0.0,2025-01-26,ok
+cargo,foldhash,0.2.0,2025-08-23,ok
+cargo,ahash,0.8.17,2026-12-10,none (200)
+cargo,subtle,2.6.1,2024-06-24,ok
+cargo,crc32fast,1.5.6,2026-11-24,ok
+cargo,wasi,0.7.0,2019-08-29,ok
+cargo,stable_deref_trait,1.2.1,2025-10-09,ok
+cargo,flate2,1.1.11,2026-11-06,ok
+cargo,tower,0.5.3,2026-01-12,ok
+cargo,time-macros,0.2.32,2026-07-20,ok
+cargo,num-integer,0.1.47,2026-08-12,ok
+cargo,redox_syscall,0.10.0,2026-11-21,ok
+cargo,thread_local,1.1.10,2026-07-10,ok
+cargo,anstream,1.0.1,2026-12-02,none (200)
+cargo,anstyle-parse,1.0.1,2026-12-02,none (200)
+cargo,winapi,0.3.9,2020-06-26,ok
+cargo,winapi-i686-pc-windows-gnu,0.4.0,2018-01-18,ok
+cargo,winapi-x86_64-pc-windows-gnu,0.4.0,2018-01-18,ok
+cargo,hermit-abi,0.5.3,2026-08-31,ok
+cargo,unicode-xid,0.2.6,2024-09-19,ok
+cargo,num_cpus,1.17.0,2025-05-30,ok
+cargo,winapi-util,0.1.11,2025-09-07,ok
+cargo,atty,0.2.14,2020-01-05,ok
+cargo,wasm-bindgen,0.2.130,2026-10-30,ok
+cargo,bumpalo,3.20.4,2026-11-13,ok
+cargo,wasm-bindgen-shared,0.2.130,2026-10-30,ok
+cargo,wasm-bindgen-macro,0.2.130,2026-10-30,ok
+cargo,wasm-bindgen-backend,0.2.104,2025-09-24,ok
+cargo,wasm-bindgen-macro-support,0.2.130,2026-10-30,ok
+cargo,js-sys,0.3.107,2026-10-30,ok
+cargo,unicode-normalization,0.1.26,2026-10-16,ok
+cargo,unicode-bidi,0.3.18,2024-12-16,ok
+cargo,pin-utils,0.1.1,2026-10-01,ok
+cargo,web-sys,0.3.107,2026-10-30,ok
+cargo,rand_hc,0.5.1,2026-06-15,ok
+cargo,instant,0.1.13,2024-05-17,ok
+cargo,termcolor,1.4.1,2024-01-10,ok
+cargo,matches,0.1.10,2023-01-21,ok
+cargo,core-foundation-sys,0.8.7,2024-08-11,ok
+cargo,memoffset,0.9.1,2024-03-26,ok
+cargo,textwrap,0.16.4,2026-09-13,none (200)
+cargo,remove_dir_all,1.0.0,2024-11-22,none (200)
+cargo,tinyvec_macros,0.1.1,2023-02-02,ok
+cargo,core-foundation,0.10.1,2025-05-26,ok
+cargo,unicode-segmentation,1.14.0,2026-12-08,ok
+cargo,ansi_term,0.12.1,2019-09-02,ok
+cargo,mime,0.3.18,2026-11-05,ok
+cargo,wasm-bindgen-futures,0.4.80,2026-10-30,ok
+cargo,walkdir,3.1.1,2026-12-12,none (200)
+cargo,adler,1.0.2,2021-02-26,ok
+cargo,proc-macro-error,1.0.4,2020-07-31,ok
+cargo,same-file,1.0.6,2020-01-11,ok
+cargo,crossbeam-channel,0.5.17,2026-09-05,ok
+cargo,foreign-types,0.5.0,2019-10-13,ok
+cargo,vcpkg,0.2.15,2021-06-19,ok
+cargo,foreign-types-shared,0.3.1,2022-03-21,ok
+cargo,arrayvec,0.7.9,2026-11-28,ok
+cargo,proc-macro-error-attr,1.0.4,2020-07-31,ok
+maven,junit:junit,4.13.2,2021-02-13,ok
+maven,org.springframework.boot:spring-boot-starter-test,4.2.0,2026-11-20,none (404)
+maven,org.springframework.boot:spring-boot-starter-web,4.2.0,2026-11-19,none (404)
+maven,mysql:mysql-connector-java,8.0.33,2023-03-07,ok
+maven,org.projectlombok:lombok,1.18.48,2026-09-01,ok
+maven,org.springframework.boot:spring-boot-starter-data-jpa,4.2.0,2026-11-20,none (404)
+maven,org.slf4j:slf4j-api,2.1.0-alpha1,2024-01-02,ok
+maven,com.google.code.gson:gson,2.15.0,2026-10-24,ok
+maven,org.jetbrains.kotlin:kotlin-stdlib-jdk7,2.5.0,2026-12-03,none (404)
+maven,com.h2database:h2,2.5.252,2026-09-26,ok
+maven,org.springframework.boot:spring-boot-devtools,4.2.0,2026-11-19,none (404)
+maven,commons-io:commons-io,2.22.0,2026-04-19,ok
+maven,com.fasterxml.jackson.core:jackson-databind,2.23.1,2026-12-13,none (404)
+maven,log4j:log4j,1.2.17,2012-05-26,ok
+maven,org.apache.commons:commons-lang3,3.22.0,2026-11-08,none (404)
+maven,org.springframework:spring-webmvc,7.1.0,2026-11-19,none (404)
+maven,org.springframework:spring-context,7.1.0,2026-11-19,none (404)
+maven,com.google.guava:guava,33.8.0-jre,2026-11-02,ok
+maven,org.springframework.boot:spring-boot-starter-security,4.2.0,2026-11-20,none (404)
+maven,javax.servlet:javax.servlet-api,4.0.1,2018-04-20,ok
+maven,org.springframework.boot:spring-boot-starter-thymeleaf,4.2.0,2026-11-20,none (404)
+maven,org.slf4j:slf4j-log4j12,2.1.0-alpha1,2024-01-02,ok
+maven,org.postgresql:postgresql,42.7.15,2026-11-23,none (404)
+maven,org.springframework.boot:spring-boot-starter-actuator,4.2.0,2026-11-19,none (404)
+maven,org.springframework:spring-core,7.1.0,2026-11-19,none (404)
+maven,org.springframework:spring-test,7.1.0,2026-11-20,none (404)
+maven,javax.servlet:jstl,1.2,2011-06-23,ok
+maven,org.springframework:spring-web,7.1.0,2026-11-19,none (404)
+maven,javax.servlet:servlet-api,3.0-alpha-1,2008-04-17,ok
+maven,org.hibernate:hibernate-core,8.0.0.Beta1,2026-06-16,ok
+maven,org.mockito:mockito-core,5.25.0,2026-11-28,none (404)
+maven,ch.qos.logback:logback-classic,1.6.8,2026-11-19,none (404)
+maven,org.apache.httpcomponents:httpclient,4.5.14,2022-11-30,ok
+maven,org.springframework:spring-jdbc,7.1.0,2026-11-20,none (404)
+maven,org.junit.jupiter:junit-jupiter-engine,6.2.0-M1,2026-11-16,none (404)
+maven,org.springframework.boot:spring-boot-starter,4.2.0,2026-11-20,none (404)
+maven,org.junit.jupiter:junit-jupiter-api,6.2.0-M1,2026-11-16,none (404)
+maven,commons-codec:commons-codec,1.23.0,2026-10-04,ok
+maven,com.alibaba:fastjson,2.0.66,2026-10-18,ok
+maven,com.fasterxml.jackson.core:jackson-core,2.23.1,2026-12-13,none (404)
+maven,org.testng:testng,7.12.0,2026-01-22,ok
+maven,org.springframework.security:spring-security-test,7.2.0,2026-11-20,none (404)
+maven,io.springfox:springfox-swagger2,3.0.0,2020-07-14,ok
+maven,com.squareup.retrofit2:retrofit,3.0.0,2025-05-15,ok
+maven,org.springframework:spring-orm,7.1.0,2026-11-20,none (404)
+maven,commons-fileupload:commons-fileupload,1.6.0,2025-06-05,ok
+maven,org.springframework.boot:spring-boot-starter-validation,4.2.0,2026-11-20,none (404)
+maven,commons-lang:commons-lang,2.6,2011-01-16,ok
+maven,org.springframework:spring-tx,7.1.0,2026-11-20,none (404)
+maven,io.springfox:springfox-swagger-ui,3.0.0,2020-07-14,ok
+maven,org.seleniumhq.selenium:selenium-java,4.55.0,2026-12-11,none (404)
+maven,org.slf4j:jcl-over-slf4j,2.1.0-alpha1,2024-01-02,ok
+maven,com.squareup.retrofit2:converter-gson,3.0.0,2025-05-15,ok
+maven,org.springframework:spring-context-support,7.1.0,2026-11-20,none (404)
+maven,org.hibernate:hibernate-entitymanager,6.0.0.Alpha7,2021-03-18,ok
+maven,org.springframework:spring-beans,7.1.0,2026-11-19,none (404)
+maven,org.hibernate:hibernate-validator,9.0.0.Beta3,2024-09-04,ok
+maven,com.fasterxml.jackson.core:jackson-annotations,3.0-rc5,2025-05-22,ok
+maven,joda-time:joda-time,2.15.2,2026-12-13,none (404)
+maven,org.mybatis:mybatis,3.6.0,2026-10-23,ok
+maven,commons-logging:commons-logging,1.4.0,2026-06-11,ok
+maven,org.json:json,20261213,2026-12-13,none (404)
+maven,org.mockito:mockito-all,2.0.2-beta,2015-01-02,ok
+maven,org.apache.logging.log4j:log4j-core,3.0.0-beta3,2024-11-09,ok
+maven,javax.servlet.jsp:jsp-api,2.2.1-b03,2011-01-10,ok
+maven,org.mybatis.spring.boot:mybatis-spring-boot-starter,4.1.0,2026-07-16,ok
+maven,org.springframework:spring-aop,7.1.0,2026-11-20,none (404)
+maven,org.assertj:assertj-core,4.0.0-M1,2025-03-09,ok
+maven,org.jetbrains.kotlin:kotlin-stdlib,2.5.0,2026-12-02,none (404)
+maven,org.springframework.boot:spring-boot-configuration-processor,4.2.0,2026-11-20,none (404)
+maven,com.squareup.okhttp3:okhttp,5.5.1,2026-10-22,ok
+maven,org.springframework.boot:spring-boot-starter-jdbc,4.2.0,2026-11-20,none (404)
+maven,org.aspectj:aspectjweaver,1.9.27,2026-11-04,ok
+maven,org.slf4j:slf4j-simple,2.1.0-alpha1,2024-01-02,ok
+maven,org.apache.poi:poi,6.0.1,2026-12-10,none (404)
+maven,org.apache.poi:poi-ooxml,6.0.1,2026-12-10,none (404)
+maven,javax.validation:validation-api,2.0.1.Final,2017-12-19,ok
+maven,org.mybatis:mybatis-spring,4.1.0,2026-06-27,ok
+maven,io.jsonwebtoken:jjwt,0.13.0,2025-08-20,ok
+maven,org.aspectj:aspectjrt,1.9.27,2026-11-04,ok
+maven,org.codehaus.jackson:jackson-mapper-asl,1.9.13,2013-07-15,ok
+maven,javax.inject:javax.inject,1,2009-10-13,ok
+maven,commons-dbcp:commons-dbcp,1.4,2010-02-07,ok
+maven,org.springframework.boot:spring-boot-starter-tomcat,4.2.0,2026-11-20,none (404)
+maven,org.junit.jupiter:junit-jupiter,6.2.0-M1,2026-11-16,none (404)
+maven,org.springframework.security:spring-security-config,7.2.0,2026-11-19,none (404)
+maven,org.jsoup:jsoup,1.24.1,2026-11-03,ok
+maven,org.springframework.security:spring-security-web,7.2.0,2026-11-19,none (404)
+maven,javax.xml.bind:jaxb-api,2.4.0-b180830.0359,2018-08-30,ok
+maven,commons-collections:commons-collections,20040616,2005-10-15,ok
+maven,org.springframework.boot:spring-boot-starter-aop,4.0.0-M2,2025-08-21,ok
+maven,com.alibaba:druid,1.2.28,2026-03-10,ok
+maven,org.apache.logging.log4j:log4j-api,3.0.0-beta2,2024-02-17,ok
+maven,jstl:jstl,1.2,2006-07-21,ok
+maven,redis.clients:jedis,8.1.0,2026-11-26,none (404)
+maven,com.mysql:mysql-connector-j,26.10.0,2026-10-20,ok
+maven,org.springframework.boot:spring-boot-starter-mail,4.2.0,2026-11-19,none (404)
+maven,org.springframework.cloud:spring-cloud-dependencies,2026.0.0,2026-11-20,none (404)
+maven,com.jakewharton:butterknife,10.2.3,2020-08-12,ok
+maven,org.springframework.boot:spring-boot-starter-data-redis,4.2.0,2026-11-20,none (404)
+maven,commons-beanutils:commons-beanutils,1.11.0,2025-05-25,ok
+maven,javax.mail:mail,1.5.0-b01,2013-03-05,ok
+maven,org.hamcrest:hamcrest-all,1.3,2012-07-09,ok
+maven,com.googlecode.json-simple:json-simple,1.1.1,2012-03-21,ok
+maven,org.jetbrains.kotlin:kotlin-stdlib-jdk8,2.5.0,2026-12-03,none (404)
+maven,org.springframework.boot:spring-boot-starter-data-rest,4.2.0,2026-11-20,none (404)
+maven,org.springframework.security:spring-security-core,7.2.0,2026-11-19,none (404)
+maven,ch.qos.logback:logback-core,1.6.8,2026-11-19,none (404)
+maven,org.apache.httpcomponents:httpcore,4.4.16,2022-11-26,ok
+maven,org.springframework.boot:spring-boot-starter-data-mongodb,4.2.0,2026-11-20,none (404)
+maven,org.scala-lang:scala-library,3.10.2-RC3,2026-12-15,none (404)
+maven,com.fasterxml.jackson.datatype:jackson-datatype-jsr310,2.23.1,2026-12-13,none (404)
+maven,org.springframework:spring-aspects,7.1.0,2026-11-20,none (404)
+maven,org.hamcrest:hamcrest-library,3.0,2024-08-01,ok
+maven,com.github.bumptech.glide:glide,5.0.10,2026-11-16,none (404)
+maven,org.springframework.data:spring-data-jpa,4.2.0,2026-11-19,none (404)
+maven,org.jetbrains.kotlinx:kotlinx-coroutines-android,1.11.0,2026-05-07,ok
+maven,cglib:cglib,3.3.0,2019-08-12,ok
+maven,org.jetbrains.kotlinx:kotlinx-coroutines-core,1.11.0,2026-05-07,ok
+maven,org.apache.tomcat.embed:tomcat-embed-jasper,11.0.30,2026-12-03,none (404)
+maven,org.webjars:bootstrap,5.3.8,2025-08-27,ok
+maven,org.hamcrest:hamcrest-core,3.0,2024-08-01,ok
+maven,commons-cli:commons-cli,1.11.0,2025-11-08,ok
+maven,org.freemarker:freemarker,2.3.35,2026-08-23,ok
+maven,io.rest-assured:rest-assured,7.0.0,2026-11-27,none (404)
+maven,com.google.protobuf:protobuf-java,5.38.0-RC1,2026-12-09,none (404)
+maven,com.jayway.jsonpath:json-path,3.0.0,2026-02-22,ok
+maven,com.google.code.findbugs:jsr305,3.0.2,2017-03-31,ok
+maven,org.springframework.boot:spring-boot-starter-webflux,4.2.0,2026-11-19,none (404)
+maven,com.google.android:android,4.1.1.4,2012-08-24,ok
+maven,com.zaxxer:HikariCP,7.1.0,2026-06-14,ok
+maven,org.codehaus.groovy:groovy-all,3.0.25,2025-05-27,ok
+maven,org.springframework.boot:spring-boot-starter-cache,4.2.0,2026-11-20,none (404)
+maven,taglibs:standard,1.1.2,2005-11-22,ok
+maven,org.codehaus.jackson:jackson-core-asl,1.9.13,2013-07-15,ok
+maven,commons-httpclient:commons-httpclient,20020423,2005-10-15,ok
+maven,org.eclipse.jetty:jetty-server,12.1.16,2026-12-04,none (404)
+maven,org.apache.zookeeper:zookeeper,3.10.0,2026-11-25,none (404)
+maven,io.netty:netty-all,5.0.0.Alpha2,2015-03-03,ok
+maven,javax:javaee-api,8.0.1,2019-11-07,ok
+maven,org.springframework.cloud:spring-cloud-starter-netflix-eureka-client,5.1.0,2026-11-20,none (404)
+maven,org.webjars:jquery,4.1.0,2026-11-18,none (404)
+maven,org.hibernate.validator:hibernate-validator,9.2.0.Final,2026-11-20,none (404)
+maven,org.springframework:spring-expression,7.1.0,2026-11-19,none (404)
+maven,org.springframework.boot:spring-boot-dependencies,4.2.0,2026-11-20,none (404)
+maven,org.javassist:javassist,3.33.0-GA,2026-08-23,ok
+maven,javax:javaee-web-api,8.0.1,2019-04-08,ok
+maven,org.springframework.security:spring-security-taglibs,7.2.0,2026-11-20,none (404)
+maven,org.jetbrains.kotlin:kotlin-reflect,2.5.0,2026-12-03,none (404)

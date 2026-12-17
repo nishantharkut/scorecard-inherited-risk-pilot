@@ -1,0 +1,17 @@
+package                              root  deps  scored noRes noRepo   <5 slash name  adv
+com.google.guava_guava-33.2.1-jre     8.8     6       5     0      1    1     0    0    0
+django-5.0.7                          6.8     2       2     0      0    1     0    0    0
+eslint-9.8.0                          6.6    88      79     9      0   67     0    1    0
+express-4.21.2                        8.9    71      58    13      0   24     1    2    3
+flask-3.0.3                           7.1     6       5     1      0    0     0    0    0
+github.com_spf13_cobra-v1.8.1         5.4     4       3     0      1    2     0    0    0
+jupyterlab-4.2.4                        7    79      69     7      3   20     1    0    0
+org.apache.commons_commons-lang3-3.14.0    -     1       0     0      1    0     0    0    0
+requests-2.32.3                       7.7     4       4     0      0    0     1    0    0
+serde_json-1.0.120                    6.5    40      37     3      0   17     0    2    0
+webpack-5.93.0                        6.9    83      76     7      0   55     0    7    0
+
+dependencies: 384, with a Scorecard score: 338, no result: 40, no GitHub repo linked: 6
+scored below 5: 187 of 338 (55%)
+results that looked missing but were not: 15 of 55 (27.3%)
+  recovered with a trailing slash: 3, recovered with the exact GitHub name: 12

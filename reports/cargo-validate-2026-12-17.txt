@@ -1,0 +1,3 @@
+150 resolved Cargo roots sampled (seed 2027), cargo resolved 150, 0 failed.
+Identical package and version sets: 64 of 150. Identical package names: 68 of 150.
+Packages only in cargo: median 0, maximum 174. Packages only in deps.dev: median 1, maximum 130.

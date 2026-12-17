@@ -1,0 +1,91 @@
+webpack@5.93.0: 84 nodes in the resolved tree
+  1/84 webpack@5.93.0 scored 6.9
+  2/84 @types/eslint-scope@3.7.7 scored_via_canonical_name 6.6
+  3/84 @types/estree@1.0.11 scored_via_canonical_name 6.6
+  4/84 @webassemblyjs/ast@1.14.1 scored 1.7
+  5/84 @webassemblyjs/wasm-edit@1.14.1 scored 1.7
+  6/84 @webassemblyjs/wasm-parser@1.14.1 scored 1.7
+  7/84 acorn@8.19.2 scored 4.8
+  8/84 acorn-import-attributes@1.9.5 no_result 
+  9/84 browserslist@4.29.6 scored 6.8
+  10/84 chrome-trace-event@1.0.4 scored 2.2
+  11/84 enhanced-resolve@5.27.2 scored 5.5
+  12/84 es-module-lexer@1.7.0 scored 4.8
+  13/84 eslint-scope@5.1.1 scored 4.9
+  14/84 events@3.3.0 scored_via_canonical_name 3.5
+  15/84 glob-to-regexp@0.4.1 scored 2.1
+  16/84 graceful-fs@4.2.12 scored 4
+  17/84 json-parse-even-better-errors@2.3.1 scored 5.5
+  18/84 loader-runner@4.3.2 scored 4.1
+  19/84 mime-types@2.1.35 scored 6.9
+  20/84 neo-async@2.6.2 scored 2.4
+  21/84 schema-utils@3.3.0 scored 5.7
+  22/84 tapable@2.3.6 scored 5.9
+  23/84 terser-webpack-plugin@5.6.1 no_result 
+  24/84 watchpack@2.6.4 scored 6.2
+  25/84 webpack-sources@3.8.0 scored 6.1
+  26/84 @types/eslint@9.6.1 scored_via_canonical_name 6.6
+  27/84 @webassemblyjs/helper-numbers@1.13.2 scored 1.7
+  28/84 @webassemblyjs/helper-wasm-bytecode@1.13.2 scored 1.7
+  29/84 @webassemblyjs/helper-buffer@1.14.1 scored 1.7
+  30/84 @webassemblyjs/helper-wasm-section@1.14.1 scored 1.7
+  31/84 @webassemblyjs/wasm-gen@1.14.1 scored 1.7
+  32/84 @webassemblyjs/wasm-opt@1.14.1 scored 1.7
+  33/84 @webassemblyjs/wast-printer@1.14.1 scored 1.7
+  34/84 @webassemblyjs/helper-api-error@1.13.2 scored 1.7
+  35/84 @webassemblyjs/ieee754@1.13.2 scored 1.7
+  36/84 @webassemblyjs/leb128@1.13.2 scored 1.7
+  37/84 @webassemblyjs/utf8@1.13.2 scored 1.7
+  38/84 baseline-browser-mapping@2.11.44 no_result 
+  39/84 caniuse-lite@1.0.30001833 scored 4.5
+  40/84 electron-to-chromium@1.5.506 scored 4.5
+  41/84 node-releases@2.0.69 scored 4
+  42/84 update-browserslist-db@1.4.0 scored 5.6
+  43/84 esrecurse@4.3.0 scored 2.4
+  44/84 estraverse@4.3.0 scored 2.8
+  45/84 mime-db@1.52.0 scored 6.6
+  46/84 @types/json-schema@7.0.15 scored_via_canonical_name 6.6
+  47/84 ajv@6.15.0 scored 4.8
+  48/84 ajv-keywords@3.5.2 scored 3.2
+  49/84 @jridgewell/trace-mapping@0.3.31 no_result 
+  50/84 jest-worker@27.5.1 scored 6.3
+  51/84 schema-utils@4.8.7 scored 5.7
+  52/84 terser@5.51.4 scored 5.4
+  53/84 @webassemblyjs/floating-point-hex-parser@1.13.2 scored 1.7
+  54/84 @xtuc/long@4.2.2 scored_via_canonical_name 4
+  55/84 @xtuc/ieee754@1.2.0 scored 2.4
+  56/84 escalade@3.2.0 scored 2.9
+  57/84 picocolors@1.1.1 scored 3.2
+  58/84 estraverse@5.3.0 scored 2.8
+  59/84 fast-deep-equal@3.1.3 scored 2.3
+  60/84 fast-json-stable-stringify@2.1.0 scored 2.2
+  61/84 json-schema-traverse@0.4.1 scored 3
+  62/84 uri-js@4.4.1 scored 2.4
+  63/84 @jridgewell/resolve-uri@3.1.3 scored 2.8
+  64/84 @jridgewell/sourcemap-codec@1.6.0 no_result 
+  65/84 @types/node@26.6.12 scored_via_canonical_name 6.6
+  66/84 merge-stream@2.0.0 scored 2.5
+  67/84 supports-color@8.1.1 scored 3.7
+  68/84 ajv@8.20.0 scored 4.8
+  69/84 ajv-formats@3.0.1 scored 3.5
+  70/84 ajv-keywords@5.1.0 scored 3.2
+  71/84 @jridgewell/source-map@0.3.11 no_result 
+  72/84 commander@2.20.3 scored 7.8
+  73/84 source-map-support@0.5.21 scored 2.3
+  74/84 punycode@2.3.1 scored 3.2
+  75/84 undici-types@8.9.0 scored 7.4
+  76/84 has-flag@4.0.0 scored 3.5
+  77/84 fast-uri@3.1.9 scored 8.1
+  78/84 json-schema-traverse@1.0.0 scored 3
+  79/84 require-from-string@2.0.2 scored 2.3
+  80/84 ajv@8.20.0 scored 4.8
+  81/84 @jridgewell/gen-mapping@0.3.13 no_result 
+  82/84 buffer-from@1.1.2 scored 4.8
+  83/84 source-map@0.6.1 scored 4.9
+  84/84 json-schema-traverse@1.0.0 scored 3
+
+wrote /tmp/claude-1000/s/795086349076/scratchpad/v2/webpack-5.93.0.csv
+package itself: score=6.9 status=scored osv_advisories=3
+all dependencies: 83 | scored 76 (trailing slash 0, exact GitHub name 7) | no_result 7 | no_repo 0 | error 0 | score<5 55 | with OSV advisories 0
+direct: 24 | scored 22 (trailing slash 0, exact GitHub name 3) | no_result 2 | no_repo 0 | error 0 | score<5 12 | with OSV advisories 0
+indirect: 59 | scored 54 (trailing slash 0, exact GitHub name 4) | no_result 5 | no_repo 0 | error 0 | score<5 43 | with OSV advisories 0

@@ -1,6 +1,0 @@
-package,version,relation,repo,scorecard_status,score,osv_advisories
-requests,2.32.3,SELF,github.com/psf/requests,scored,7.7,4
-certifi,2026.11.20,DIRECT,github.com/certifi/python-certifi,scored_via_slash,6.7,0
-charset-normalizer,3.5.3,DIRECT,github.com/jawah/charset_normalizer,scored,9,0
-idna,3.22.0,DIRECT,github.com/kjd/idna,scored,8.7,0
-urllib3,2.8.0,DIRECT,github.com/urllib3/urllib3,scored,8.7,0

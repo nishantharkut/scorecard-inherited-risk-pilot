@@ -1,3 +1,0 @@
-package,version,relation,repo,scorecard_status,score,osv_advisories
-org.apache.commons:commons-lang3,3.14.0,SELF,,no_repo,,1
-org.apache.commons:commons-text,1.11.0,DIRECT,,no_repo,,0

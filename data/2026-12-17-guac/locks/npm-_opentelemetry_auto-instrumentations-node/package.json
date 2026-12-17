@@ -1,0 +1,1 @@
+{"name": "bear-root", "version": "0.0.0", "private": true, "dependencies": {"@opentelemetry/auto-instrumentations-node": "0.84.1"}}

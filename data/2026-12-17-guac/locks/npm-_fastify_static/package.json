@@ -1,0 +1,1 @@
+{"name": "bear-root", "version": "0.0.0", "private": true, "dependencies": {"@fastify/static": "11.0.0"}}

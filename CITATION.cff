@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: If you use this dataset or code, please cite it as below.
+title: Scorecard inherited risk pilot
+type: software
+authors:
+  - family-names: Harkut
+    given-names: Nishant
+date-released: 2026-12-17
+version: 0.1.0
+license: MIT
+repository-code: https://github.com/nishantharkut/scorecard-inherited-risk-pilot
+abstract: >-
+  A pilot for the OpenSSF BEAR mentorship measuring how many dependency repositories
+  of well scored packages score low on OpenSSF Scorecard, from 18,233 dependency
+  trees of the top npm, PyPI and Cargo packages.
+keywords:
+  - OpenSSF Scorecard
+  - software supply chain
+  - SBOM
+  - dependencies

@@ -1,0 +1,7 @@
+cargo: 193 packages, 107 in both top-150 lists
+maven: 149 packages, 0 in both top-150 lists
+go: 142 packages, 0 in both top-150 lists
+trees: 365 resolved, 119 failed
+1439 distinct package versions, 1189 with a GitHub repo
+595 distinct repositories looked up
+done

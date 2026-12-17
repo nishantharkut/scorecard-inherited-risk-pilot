@@ -1,0 +1,210 @@
+{
+ "files": {
+  "sample.csv": {
+   "columns": [
+    {
+     "name": "ecosystem",
+     "type": "string",
+     "empty_allowed": false,
+     "description": "Package registry: npm, pypi, cargo, maven or go.",
+     "allowed": [
+      "npm",
+      "pypi",
+      "cargo",
+      "maven",
+      "go"
+     ]
+    },
+    {
+     "name": "name",
+     "type": "string",
+     "empty_allowed": false,
+     "description": "Package name as the registry spells it."
+    },
+    {
+     "name": "version",
+     "type": "string",
+     "empty_allowed": false,
+     "description": "Version selected at sampling (sample.csv) or resolved for the node (nodes.csv)."
+    },
+    {
+     "name": "rank_downloads",
+     "type": "integer",
+     "empty_allowed": true,
+     "description": "One-based download rank from ecosyste.ms, empty when absent from that list."
+    },
+    {
+     "name": "rank_dependents",
+     "type": "integer",
+     "empty_allowed": true,
+     "description": "One-based dependent-repository rank from ecosyste.ms, empty when absent from that list."
+    }
+   ],
+   "key": [
+    "ecosystem",
+    "name"
+   ]
+  },
+  "failed_trees.csv": {
+   "columns": [
+    {
+     "name": "ecosystem",
+     "type": "string",
+     "empty_allowed": false,
+     "description": "Package registry: npm, pypi, cargo, maven or go.",
+     "allowed": [
+      "npm",
+      "pypi",
+      "cargo",
+      "maven",
+      "go"
+     ]
+    },
+    {
+     "name": "name",
+     "type": "string",
+     "empty_allowed": false,
+     "description": "Package name as the registry spells it."
+    },
+    {
+     "name": "version",
+     "type": "string",
+     "empty_allowed": false,
+     "description": "Version selected at sampling (sample.csv) or resolved for the node (nodes.csv)."
+    },
+    {
+     "name": "rank_downloads",
+     "type": "integer",
+     "empty_allowed": true,
+     "description": "One-based download rank from ecosyste.ms, empty when absent from that list."
+    },
+    {
+     "name": "rank_dependents",
+     "type": "integer",
+     "empty_allowed": true,
+     "description": "One-based dependent-repository rank from ecosyste.ms, empty when absent from that list."
+    }
+   ],
+   "key": [
+    "ecosystem",
+    "name"
+   ]
+  },
+  "nodes.csv": {
+   "columns": [
+    {
+     "name": "root",
+     "type": "string",
+     "empty_allowed": false,
+     "description": "Sampled package whose dependency tree contains the node."
+    },
+    {
+     "name": "ecosystem",
+     "type": "string",
+     "empty_allowed": false,
+     "description": "Package registry: npm, pypi, cargo, maven or go.",
+     "allowed": [
+      "npm",
+      "pypi",
+      "cargo",
+      "maven",
+      "go"
+     ]
+    },
+    {
+     "name": "relation",
+     "type": "string",
+     "empty_allowed": false,
+     "description": "SELF for the root, DIRECT or INDIRECT for a dependency.",
+     "allowed": [
+      "SELF",
+      "DIRECT",
+      "INDIRECT"
+     ]
+    },
+    {
+     "name": "name",
+     "type": "string",
+     "empty_allowed": false,
+     "description": "Package name as the registry spells it."
+    },
+    {
+     "name": "version",
+     "type": "string",
+     "empty_allowed": false,
+     "description": "Version selected at sampling (sample.csv) or resolved for the node (nodes.csv)."
+    },
+    {
+     "name": "repo",
+     "type": "string",
+     "empty_allowed": true,
+     "description": "GitHub repository (github.com/owner/repo) linked by deps.dev, empty when there is none."
+    },
+    {
+     "name": "osv_advisories",
+     "type": "integer",
+     "empty_allowed": true,
+     "description": "Number of OSV advisories for the exact version, empty when the lookup failed."
+    }
+   ],
+   "key": [
+    "root",
+    "ecosystem",
+    "relation",
+    "name",
+    "version"
+   ]
+  },
+  "repos.csv": {
+   "columns": [
+    {
+     "name": "repo",
+     "type": "string",
+     "empty_allowed": false,
+     "description": "GitHub repository (github.com/owner/repo) linked by deps.dev, empty when there is none."
+    },
+    {
+     "name": "status",
+     "type": "string",
+     "empty_allowed": false,
+     "description": "Scorecard lookup outcome, see allowed values.",
+     "allowed": [
+      "scored",
+      "scored_via_slash",
+      "scored_via_canonical_name",
+      "no_result",
+      "no_repo",
+      "error"
+     ]
+    },
+    {
+     "name": "score",
+     "type": "number",
+     "empty_allowed": true,
+     "description": "Aggregate Scorecard score from 0 to 10, empty when unavailable."
+    },
+    {
+     "name": "scorecard_date",
+     "type": "string",
+     "empty_allowed": true,
+     "description": "Scan date or timestamp reported by the API, empty when unavailable."
+    },
+    {
+     "name": "scorecard_version",
+     "type": "string",
+     "empty_allowed": true,
+     "description": "Scorecard version that produced the result."
+    },
+    {
+     "name": "checks_json",
+     "type": "dict[str, int]",
+     "empty_allowed": false,
+     "description": "JSON object of check name to check score (-1 means the check did not apply)."
+    }
+   ],
+   "key": [
+    "repo"
+   ]
+  }
+ }
+}

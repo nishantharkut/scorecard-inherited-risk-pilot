@@ -1,0 +1,57 @@
+{
+ "_source": "Numbers from the first analysis of data/2026-12-14-cargo-maven-go, before any refactor. Group names use the current labels.",
+ "sampling": {
+  "cargo": {"downloads only": {"trees": 20, "median": 3, "at_most_5": 13}, "dependents only": {"trees": 29, "median": 2, "at_most_5": 17}, "both": {"trees": 46, "median": 3.5, "at_most_5": 24}},
+  "maven": {"dependents only": {"trees": 58, "median": 1, "at_most_5": 43}},
+  "go": {"dependents only": {"trees": 93, "median": 1, "at_most_5": 79}}
+ },
+ "common_gaps": {
+  "CII-Best-Practices": {"cargo": [227, 227], "maven": [96, 102], "go": [191, 193]},
+  "Branch-Protection": {"cargo": [145, 154], "maven": [46, 52], "go": [108, 131]},
+  "SAST": {"cargo": [215, 226], "maven": [72, 101], "go": [160, 183]},
+  "Signed-Releases": {"cargo": [1, 1], "maven": [11, 16], "go": [15, 18]},
+  "Fuzzing": {"cargo": [188, 227], "maven": [67, 102], "go": [147, 193]},
+  "Pinned-Dependencies": {"cargo": [160, 191], "maven": [35, 79], "go": [87, 134]},
+  "Security-Policy": {"cargo": [174, 227], "maven": [40, 102], "go": [132, 193]},
+  "Token-Permissions": {"cargo": [133, 191], "maven": [43, 78], "go": [80, 129]},
+  "Maintained": {"cargo": [140, 227], "maven": [32, 102], "go": [129, 193]},
+  "Code-Review": {"cargo": [142, 227], "maven": [68, 97], "go": [85, 193]},
+  "CI-Tests": {"cargo": [0, 2], "maven": [3, 10], "go": [2, 13]},
+  "Dependency-Update-Tool": {"cargo": [2, 3], "maven": [0, 11], "go": [2, 15]},
+  "Vulnerabilities": {"cargo": [0, 3], "maven": [1, 11], "go": [3, 16]},
+  "License": {"cargo": [9, 227], "maven": [4, 102], "go": [0, 193]},
+  "Binary-Artifacts": {"cargo": [2, 227], "maven": [7, 101], "go": [0, 193]},
+  "Dangerous-Workflow": {"cargo": [1, 191], "maven": [0, 78], "go": [1, 129]},
+  "Contributors": {"cargo": [0, 2], "maven": [0, 10], "go": [0, 13]},
+  "Packaging": {"cargo": [0, 16], "maven": [0, 26], "go": [0, 10]}
+ },
+ "hidden_risk": {
+  "1": {"cargo/root score 7 or more": [5, 4, 2], "cargo/root score below 7": [66, 57, 28], "maven/root score 7 or more": [8, 4, 1], "maven/root score below 7": [15, 10, 4], "go/root score 7 or more": [13, 10, 5], "go/root score below 7": [34, 26, 23]},
+  "10": {"cargo/root score 7 or more": [3, 3, 1], "cargo/root score below 7": [35, 35, 14], "maven/root score 7 or more": [1, 1, 0], "maven/root score below 7": [2, 2, 0], "go/root score 7 or more": [6, 6, 1], "go/root score below 7": [3, 3, 2]}
+ },
+ "shared": {"top": [[49, 4.3, "github.com/dtolnay/quote"], [38, 3.9, "github.com/rust-lang/cfg-if"], [26, 4.7, "github.com/dtolnay/ryu"], [25, 4.0, "github.com/burntsushi/winapi-util"], [24, 3.3, "github.com/cuviper/autocfg"], [20, 3.8, "github.com/rust-num/num-traits"], [18, 4.0, "github.com/dtolnay/rustversion"], [18, 3.1, "github.com/burntsushi/same-file"], [17, 2.5, "github.com/retep998/winapi-rs"], [17, 3.0, "github.com/japaric/cast.rs"]], "distinct": 257, "links": 798, "top10_links": 252, "two_or_more_roots": 101},
+ "advisories": {
+  "dependency repository below 5.0": [330, 20],
+  "dependency repository 5.0 or more": [506, 71]
+ },
+ "advisory_roots": {
+  "cargo/root score 7 or more": [3, 1],
+  "cargo/root score below 7": [38, 30],
+  "maven/root score 7 or more": [2, 1],
+  "maven/root score below 7": [6, 3],
+  "go/root score 7 or more": [7, 7],
+  "go/root score below 7": [3, 3]
+ },
+ "relations": {
+  "cargo/DIRECT": [127, 71],
+  "cargo/INDIRECT": [161, 107],
+  "maven/DIRECT": [54, 19],
+  "maven/INDIRECT": [59, 22],
+  "go/DIRECT": [100, 57],
+  "go/INDIRECT": [88, 44]
+ },
+ "comparability": {"scored": 522, "check_sets": 34, "with_core_checks": 517, "spearman": 0.87, "below_low_on_one_score": 68},
+ "scan_age": {"versions": 9, "oldest": "2022-08-15", "before_cutoff": 10, "scored": 522},
+ "missing_data": {"statuses": {"no_result": 71, "scored": 458, "scored_via_canonical_name": 62, "no_repo": 2, "scored_via_slash": 2}, "unlinked": 310, "dependencies": 3558},
+ "no_score_versions": 324
+}

@@ -1,0 +1,2 @@
+trees: 4222 resolved, 2586 failed (collected 2026-12-17 01:33-01:43 IST, top 5,000 by downloads and by dependents)
+cargo lock fallback 2026-12-17: 2554 of 2586 failed trees resolved with cargo cargo 1.93.1 (083ac5135 2025-12-15) (built from a source tarball), 32 still failed, 11 repository lookups failed

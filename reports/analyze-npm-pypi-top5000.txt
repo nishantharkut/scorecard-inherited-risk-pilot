@@ -1,0 +1,217 @@
+READING THIS REPORT
+  A root is the repository behind a sampled package. Packages in one repository count as one root.
+  A dependency repository is the repository behind a direct or indirect dependency of a root.
+  Low means a Scorecard score below 5.0. Roots are grouped by the score of their own repository: "root score 7 or more" and "root score below 7".
+
+SAMPLING: resolved trees among the top 100 in each available ranking (downloads and dependent repositories)
+  npm: 167 resolved trees (downloads only 81, dependents only 81, both 5)
+    downloads only: median 0 dependencies per tree, 77 of 81 trees have 5 or fewer
+    dependents only: median 1 dependencies per tree, 60 of 81 trees have 5 or fewer
+    both: median 0 dependencies per tree, 3 of 5 trees have 5 or fewer
+  pypi: 142 resolved trees (downloads only 50, dependents only 59, both 33)
+    downloads only: median 0.0 dependencies per tree, 45 of 50 trees have 5 or fewer
+    dependents only: median 0 dependencies per tree, 49 of 59 trees have 5 or fewer
+    both: median 0 dependencies per tree, 33 of 33 trees have 5 or fewer
+
+MISSING DATA: Scorecard lookup outcomes for the distinct repositories
+  scored: 7842
+  scored after retrying with a trailing slash: 298
+  scored after retrying with the exact GitHub name: 1042
+  no Scorecard result: 2455
+  repository not found on GitHub: 76
+  tree entries with no GitHub repo: 4300 of 155753
+
+COMMON GAPS BY CHECK: scored repositories below 5 on each check
+  Each cell shows low / applicable (percent). A check score of -1 means not applicable and is left out.
+  CII-Best-Practices      npm 4701/4719 (100%)   pypi 4413/4469 ( 99%)
+  Fuzzing                 npm 4635/4703 ( 99%)   pypi 4200/4466 ( 94%)
+  Branch-Protection       npm 3576/3729 ( 96%)   pypi 2771/3106 ( 89%)
+  SAST                    npm 4148/4533 ( 92%)   pypi 3769/4303 ( 88%)
+  Signed-Releases         npm 168/179 ( 94%)   pypi 591/752 ( 79%)
+  Pinned-Dependencies     npm 2284/2896 ( 79%)   pypi 2810/3465 ( 81%)
+  Code-Review             npm 4030/4699 ( 86%)   pypi 3153/4444 ( 71%)
+  Token-Permissions       npm 2302/2875 ( 80%)   pypi 2541/3367 ( 75%)
+  Maintained              npm 3884/4719 ( 82%)   pypi 2804/4469 ( 63%)
+  Security-Policy         npm 3041/4719 ( 64%)   pypi 3445/4469 ( 77%)
+  Dependency-Update-Tool  npm  78/195 ( 40%)   pypi  35/151 ( 23%)
+  Vulnerabilities         npm  40/222 ( 18%)   pypi  39/169 ( 23%)
+  CI-Tests                npm  22/ 83 ( 27%)   pypi   6/101 (  6%)
+  License                 npm 273/4719 (  6%)   pypi 138/4469 (  3%)
+  Contributors            npm   1/ 88 (  1%)   pypi   6/106 (  6%)
+  Dangerous-Workflow      npm  22/2875 (  1%)   pypi  44/3368 (  1%)
+  Binary-Artifacts        npm  20/4719 (  0%)   pypi  38/4469 (  1%)
+  Packaging               npm   0/268 (  0%)   pypi   0/1227 (  0%)
+  Webhooks                npm n/a   pypi n/a
+
+LOW DEPENDENCIES BY ROOT SCORE: dependency repositories below 5.0, grouped by the score of the root's own repository
+  Each root is one repository. Only roots with a Scorecard score are counted.
+  roots with 1 or more scored dependency repositories:
+    npm root score 7 or more: 92 roots. 71 have at least one low dependency repository, 55 have half or more of their dependency repositories low
+    npm root score below 7: 2014 roots. 1850 have at least one low dependency repository, 1728 have half or more of their dependency repositories low
+    pypi root score 7 or more: 175 roots. 108 have at least one low dependency repository, 8 have half or more of their dependency repositories low
+    pypi root score below 7: 2272 roots. 1426 have at least one low dependency repository, 327 have half or more of their dependency repositories low
+  roots with 10 or more scored dependency repositories:
+    npm root score 7 or more: 47 roots. 47 have at least one low dependency repository, 37 have half or more of their dependency repositories low
+    npm root score below 7: 690 roots. 690 have at least one low dependency repository, 650 have half or more of their dependency repositories low
+    pypi root score 7 or more: 76 roots. 68 have at least one low dependency repository, 0 have half or more of their dependency repositories low
+    pypi root score below 7: 648 roots. 604 have at least one low dependency repository, 22 have half or more of their dependency repositories low
+
+INHERITED RISK BY DOWNLOAD AND DEPENDENT-REPOSITORY RANKING: counts as above for roots with 10 or more scored dependency repositories
+  Each top list is counted separately. A root can appear in both lists.
+  downloads list, npm root score 7 or more: 40 roots. 40 have at least one low dependency repository, 30 have half or more of their dependency repositories low
+  downloads list, npm root score below 7: 291 roots. 291 have at least one low dependency repository, 261 have half or more of their dependency repositories low
+  downloads list, pypi root score 7 or more: 53 roots. 48 have at least one low dependency repository, 0 have half or more of their dependency repositories low
+  downloads list, pypi root score below 7: 313 roots. 292 have at least one low dependency repository, 11 have half or more of their dependency repositories low
+  dependents list, npm root score 7 or more: 32 roots. 32 have at least one low dependency repository, 23 have half or more of their dependency repositories low
+  dependents list, npm root score below 7: 610 roots. 610 have at least one low dependency repository, 578 have half or more of their dependency repositories low
+  dependents list, pypi root score 7 or more: 62 roots. 56 have at least one low dependency repository, 0 have half or more of their dependency repositories low
+  dependents list, pypi root score below 7: 520 roots. 489 have at least one low dependency repository, 21 have half or more of their dependency repositories low
+
+MEDIAN SHARE OF LOW DEPENDENCY REPOSITORIES PER ROOT: for each root, the share of its scored dependency repositories below 5, then the median over roots
+  Intervals are a bootstrap 95% interval for the median share and a Wilson 95% interval for roots with a low dependency repository.
+  Both assume independent roots. Roots can share dependencies, so read them as rough.
+  roots with 5 or more scored dependency repositories:
+    all roots, npm root score 7 or more: 65 roots, median share 64% (interval 57-68%), 64 roots have a low dependency repository (98%, interval 92-100%)
+    all roots, npm root score below 7: 1030 roots, median share 83% (interval 82-84%), 1026 roots have a low dependency repository (100%, interval 99-100%)
+    all roots, pypi root score 7 or more: 118 roots, median share 17% (interval 13-18%), 94 roots have a low dependency repository (80%, interval 72-86%)
+    all roots, pypi root score below 7: 1364 roots, median share 15% (interval 14-17%), 983 roots have a low dependency repository (72%, interval 70-74%)
+    downloads list, npm root score 7 or more: 54 roots, median share 62% (interval 52-68%), 53 roots have a low dependency repository (98%, interval 90-100%)
+    downloads list, npm root score below 7: 479 roots, median share 85% (interval 83-87%), 476 roots have a low dependency repository (99%, interval 98-100%)
+    downloads list, pypi root score 7 or more: 83 roots, median share 17% (interval 14-18%), 66 roots have a low dependency repository (80%, interval 70-87%)
+    downloads list, pypi root score below 7: 588 roots, median share 17% (interval 17-19%), 471 roots have a low dependency repository (80%, interval 77-83%)
+    dependents list, npm root score 7 or more: 44 roots, median share 63% (interval 54-67%), 43 roots have a low dependency repository (98%, interval 88-100%)
+    dependents list, npm root score below 7: 912 roots, median share 83% (interval 82-84%), 908 roots have a low dependency repository (100%, interval 99-100%)
+    dependents list, pypi root score 7 or more: 97 roots, median share 16% (interval 12-20%), 76 roots have a low dependency repository (78%, interval 69-85%)
+    dependents list, pypi root score below 7: 1132 roots, median share 15% (interval 14-17%), 797 roots have a low dependency repository (70%, interval 68-73%)
+  roots with 10 or more scored dependency repositories:
+    all roots, npm root score 7 or more: 47 roots, median share 65% (interval 60-70%), 47 roots have a low dependency repository (100%, interval 92-100%)
+    all roots, npm root score below 7: 690 roots, median share 83% (interval 82-84%), 690 roots have a low dependency repository (100%, interval 99-100%)
+    all roots, pypi root score 7 or more: 76 roots, median share 17% (interval 14-21%), 68 roots have a low dependency repository (89%, interval 81-95%)
+    all roots, pypi root score below 7: 648 roots, median share 20% (interval 19-22%), 604 roots have a low dependency repository (93%, interval 91-95%)
+    downloads list, npm root score 7 or more: 40 roots, median share 64% (interval 56-69%), 40 roots have a low dependency repository (100%, interval 91-100%)
+    downloads list, npm root score below 7: 291 roots, median share 85% (interval 81-88%), 291 roots have a low dependency repository (100%, interval 99-100%)
+    downloads list, pypi root score 7 or more: 53 roots, median share 17% (interval 14-20%), 48 roots have a low dependency repository (91%, interval 80-96%)
+    downloads list, pypi root score below 7: 313 roots, median share 19% (interval 18-20%), 292 roots have a low dependency repository (93%, interval 90-96%)
+    dependents list, npm root score 7 or more: 32 roots, median share 64% (interval 57-70%), 32 roots have a low dependency repository (100%, interval 89-100%)
+    dependents list, npm root score below 7: 610 roots, median share 83% (interval 82-85%), 610 roots have a low dependency repository (100%, interval 99-100%)
+    dependents list, pypi root score 7 or more: 62 roots, median share 17% (interval 14-22%), 56 roots have a low dependency repository (90%, interval 80-95%)
+    dependents list, pypi root score below 7: 520 roots, median share 22% (interval 20-23%), 489 roots have a low dependency repository (94%, interval 92-96%)
+
+SENSITIVITY: median share of low dependency repositories per root, for roots with root score 7 or more and 10 or more scored dependency repositories
+  The cutoff for low changes. Dependency repositories without a score are excluded, assumed at or above the cutoff, or assumed below it. n is the number of roots.
+  below 4, unscored excluded:                     npm 51% (n=47)   pypi 7% (n=76)
+  below 4, unscored assumed at or above cutoff:   npm 44% (n=47)   pypi 6% (n=76)
+  below 4, unscored assumed below cutoff:         npm 57% (n=47)   pypi 16% (n=76)
+  below 5, unscored excluded:                     npm 65% (n=47)   pypi 17% (n=76)
+  below 5, unscored assumed at or above cutoff:   npm 57% (n=47)   pypi 16% (n=76)
+  below 5, unscored assumed below cutoff:         npm 70% (n=47)   pypi 26% (n=76)
+  below 6, unscored excluded:                     npm 86% (n=47)   pypi 35% (n=76)
+  below 6, unscored assumed at or above cutoff:   npm 72% (n=47)   pypi 33% (n=76)
+  below 6, unscored assumed below cutoff:         npm 87% (n=47)   pypi 42% (n=76)
+
+SHARED REPOSITORIES REMOVED: median share of low dependency repositories for roots with root score 7 or more, before and after leaving the 10 most shared low repositories out of every root's dependencies. Roots share dependencies, so the bootstrap intervals above are rough. This shows how much of the result a few hubs carry.
+  npm: 47 roots, median 65% before, 45 roots, median 64% after
+    removed: github.com/raynos/function-bind, github.com/inspect-js/hasown, github.com/isaacs/inherits, github.com/feross/safe-buffer, github.com/ljharb/gopd, github.com/inspect-js/has-symbols, github.com/ljharb/get-intrinsic, github.com/timothygu/generator-function, github.com/debug-js/debug, github.com/tootallnate/util-deprecate
+  pypi: 76 roots, median 17% before, 73 roots, median 13% after
+    removed: github.com/benjaminp/six, github.com/python-hyper/h11, github.com/django/asgiref, github.com/pypa/setuptools, github.com/executablebooks/mdurl, github.com/encode/httpcore, github.com/python-jsonschema/jsonschema-specifications, github.com/grahamdumpleton/wrapt, github.com/cloudpipe/cloudpickle, github.com/mrabarnett/mrab-regex
+
+OTHER CHOICES: median share of low dependency repositories (below 5.0) per root, for each cutoff of the root's own score and each minimum number of scored dependency repositories. Unscored repositories are excluded. n is the number of roots.
+  npm, own score 6 or more: min 5: 63% (n=138)   min 10: 64% (n=93)   min 20: 68% (n=47)
+  npm, own score 7 or more: min 5: 64% (n=65)   min 10: 65% (n=47)   min 20: 67% (n=29)
+  npm, own score 8 or more: min 5: 55% (n=10)   min 10: 55% (n=8)   min 20: 61% (n=5)
+  pypi, own score 6 or more: min 5: 17% (n=242)   min 10: 18% (n=149)   min 20: 21% (n=64)
+  pypi, own score 7 or more: min 5: 17% (n=118)   min 10: 17% (n=76)   min 20: 24% (n=30)
+  pypi, own score 8 or more: min 5: 14% (n=30)   min 10: 14% (n=21)   min 20: 21% (n=6)
+
+MOST SHARED LOW DEPENDENCY REPOSITORIES: low repositories that appear under the most distinct root repositories (a package with no linked repository is not counted)
+  4128 distinct low repositories, 43848 links between a root and a low repository
+  most shared first (roots, score, repository):
+  353 roots  3.7  github.com/benjaminp/six
+  320 roots  4.5  github.com/raynos/function-bind
+  313 roots  3.8  github.com/inspect-js/hasown
+  304 roots  3.6  github.com/isaacs/inherits
+  283 roots  4.4  github.com/python-hyper/h11
+  257 roots  2.5  github.com/feross/safe-buffer
+  249 roots  3.8  github.com/ljharb/gopd
+  238 roots  3.8  github.com/inspect-js/has-symbols
+  234 roots  3.8  github.com/ljharb/get-intrinsic
+  234 roots  3.1  github.com/timothygu/generator-function
+  the 10 most shared account for 2785 of 43848 links
+  repositories under 2 or more roots: 2635 of 4128
+
+CHECKS SCORING 0 IN THE 10 MOST SHARED LOW REPOSITORIES
+  353 roots  3.7  github.com/benjaminp/six  zero-score checks: Branch-Protection, CII-Best-Practices, Maintained, Pinned-Dependencies, SAST, Security-Policy, Token-Permissions
+  320 roots  4.5  github.com/raynos/function-bind  zero-score checks: Branch-Protection, CII-Best-Practices, Fuzzing, Maintained, Pinned-Dependencies, SAST
+  313 roots  3.8  github.com/inspect-js/hasown  zero-score checks: Branch-Protection, CII-Best-Practices, Code-Review, Fuzzing, Pinned-Dependencies, SAST, Token-Permissions
+  304 roots  3.6  github.com/isaacs/inherits  zero-score checks: Branch-Protection, CII-Best-Practices, Fuzzing, Maintained, Pinned-Dependencies, SAST, Token-Permissions
+  283 roots  4.4  github.com/python-hyper/h11  zero-score checks: CII-Best-Practices, Maintained, Pinned-Dependencies, SAST, Security-Policy, Token-Permissions
+  257 roots  2.5  github.com/feross/safe-buffer  zero-score checks: CII-Best-Practices, Fuzzing, Maintained, SAST, Security-Policy
+  249 roots  3.8  github.com/ljharb/gopd  zero-score checks: CII-Best-Practices, Code-Review, Fuzzing, Maintained, Pinned-Dependencies, SAST, Token-Permissions
+  238 roots  3.8  github.com/inspect-js/has-symbols  zero-score checks: CII-Best-Practices, Code-Review, Fuzzing, Maintained, Pinned-Dependencies, SAST, Token-Permissions
+  234 roots  3.8  github.com/ljharb/get-intrinsic  zero-score checks: CII-Best-Practices, Code-Review, Fuzzing, Maintained, Pinned-Dependencies, SAST, Token-Permissions
+  234 roots  3.1  github.com/timothygu/generator-function  zero-score checks: Branch-Protection, CII-Best-Practices, Code-Review, Fuzzing, Pinned-Dependencies, SAST, Security-Policy, Token-Permissions
+  Maintained check score 5 or more: 0 of 10 repositories
+  number of repositories scoring 0 on each check, out of these 10: CII-Best-Practices 10, SAST 10, Pinned-Dependencies 9, Maintained 8, Token-Permissions 8, Fuzzing 8, Branch-Protection 5, Code-Review 5, Security-Policy 4
+
+OSV ADVISORIES: advisories on the exact dependency package versions, not whether the code is reachable
+  dependency repository below 5.0: 6913 package versions, 136 with at least one advisory
+  dependency repository 5.0 or more: 4572 package versions, 236 with at least one advisory
+  no repository or no score: 3045 package versions, 33 with at least one advisory
+  roots with OSV results for 10 or more distinct dependency versions:
+    npm root score 7 or more: 53 roots, 9 with an advisory on at least one dependency version (17%, interval 9-29%)
+    npm root score below 7: 777 roots, 243 with an advisory on at least one dependency version (31%, interval 28-35%)
+    pypi root score 7 or more: 85 roots, 13 with an advisory on at least one dependency version (15%, interval 9-24%)
+    pypi root score below 7: 766 roots, 65 with an advisory on at least one dependency version (8%, interval 7-11%)
+
+ADVISORIES AND REPOSITORY SCORE: share of dependency package versions with an OSV advisory, by whether their repository scores below 5.0, with the odds ratio (low against 5.0 or more) and a 95% interval from resampling whole repositories. Not adjusted for package age or popularity.
+  npm: 117 of 5613 (2.1%) below 5.0, 155 of 3106 (5.0%) at 5.0 or more, odds ratio 0.41 [0.25 to 0.68]
+  pypi: 19 of 1300 (1.5%) below 5.0, 81 of 1466 (5.5%) at 5.0 or more, odds ratio 0.25 [0.11 to 0.50]
+
+DIRECT AND INDIRECT DEPENDENCIES: distinct dependency repositories below 5.0, the root's own repository left out
+  npm direct dependency repositories: 2958 scored, 2426 below 5.0 (82%)
+  npm indirect dependency repositories: 2941 scored, 2462 below 5.0 (84%)
+  pypi direct dependency repositories: 1676 scored, 1025 below 5.0 (61%)
+  pypi indirect dependency repositories: 1003 scored, 509 below 5.0 (51%)
+
+DEPTH: for scored roots with 5 or more low dependency repositories, the share of them reached only through indirect dependencies (median over roots)
+  npm: 955 roots, median 80%
+  pypi: 286 roots, median 80%
+
+OWN SCORE AND DEPENDENCIES: roots with 10 or more scored dependency repositories, Spearman correlation of the root's own score with its share of dependency repositories below 5.0, and the median share for each band of own score
+  npm: 737 roots, Spearman -0.26
+    1 to 2: 81% (20), 2 to 3: 84% (178), 3 to 4: 88% (248), 4 to 5: 85% (117), 5 to 6: 72% (81), 6 to 7: 62% (46), 7 to 8: 68% (39), 8 to 9: 55% (8)
+  pypi: 724 roots, Spearman -0.14
+    1 to 2: 18% (16), 2 to 3: 21% (87), 3 to 4: 25% (162), 4 to 5: 21% (182), 5 to 6: 18% (128), 6 to 7: 18% (73), 7 to 8: 18% (55), 8 to 9: 17% (19), 9 to 10: 5% (2)
+
+ONE-CHECK SCORE SIMULATION: weak dependency repositories (below 5.0) whose published aggregate would reach 5.0 if one check that ran scored 10, with every other check and the set of checks unchanged. This is score arithmetic, not a measured fix: a 10 can take several changes and one change can move several checks.
+  npm: 3089 weak repositories, aggregate reproduced from the checks for 3089, 637 reach 5.0 with one check (617 using the unrounded aggregate)
+    Branch-Protection did not run (-1 or absent) for 490 of them, so its row covers only repositories where it ran
+    Code-Review               526 of  3076 where it ran below 10 (17% of reproduced)
+    Token-Permissions         469 of  1574 where it ran below 10 (15% of reproduced)
+    Maintained                449 of  2942 where it ran below 10 (15% of reproduced)
+    Branch-Protection         341 of  2599 where it ran below 10 (11% of reproduced)
+    Fuzzing                   336 of  3078 where it ran below 10 (11% of reproduced)
+    SAST                      301 of  3046 where it ran below 10 (10% of reproduced)
+    Pinned-Dependencies       207 of  1599 where it ran below 10 (7% of reproduced)
+    Security-Policy           150 of  2446 where it ran below 10 (5% of reproduced)
+  pypi: 1106 weak repositories, aggregate reproduced from the checks for 1106, 417 reach 5.0 with one check (405 using the unrounded aggregate)
+    Branch-Protection did not run (-1 or absent) for 302 of them, so its row covers only repositories where it ran
+    Token-Permissions         325 of   788 where it ran below 10 (29% of reproduced)
+    Code-Review               277 of  1081 where it ran below 10 (25% of reproduced)
+    Fuzzing                   243 of  1057 where it ran below 10 (22% of reproduced)
+    SAST                      243 of  1079 where it ran below 10 (22% of reproduced)
+    Branch-Protection         238 of   804 where it ran below 10 (22% of reproduced)
+    Pinned-Dependencies       234 of   867 where it ran below 10 (21% of reproduced)
+    Maintained                203 of   906 where it ran below 10 (18% of reproduced)
+    Security-Policy           193 of   988 where it ran below 10 (17% of reproduced)
+
+SCORE COMPARABILITY: Scorecard aggregate scores rest on different sets of checks
+  9182 scored repositories, 77 different sets of scored checks
+  three-check score = mean of Maintained, Code-Review, Security-Policy, for the 9137 repositories that have all three
+  Spearman correlation between the aggregate score and the three-check score: 0.84
+  943 of 9137 repositories change their below-5.0 classification when the aggregate score is replaced by the three-check score (10%)
+
+SCAN AGE AND VERSION
+  Scorecard versions: 19  oldest scan: 2022-08-15
+  scans before 2026-06-14 (the same cutoff for every snapshot): 217 of 9182
+  scans with no date: 0 of 9182

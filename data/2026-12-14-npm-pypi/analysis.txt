@@ -1,0 +1,84 @@
+SAMPLING: the top 100 by downloads and the top 100 by dependent repositories, same registry
+  npm: 191 resolved trees: {'downloads only': 91, 'both': 8, 'dependents only': 92}
+    downloads only: median 0 dependencies, 86 of 91 have 5 or fewer
+    dependents only: median 1.0 dependencies, 67 of 92 have 5 or fewer
+    both: median 1.0 dependencies, 6 of 8 have 5 or fewer
+  pypi: 159 resolved trees: {'both': 39, 'downloads only': 59, 'dependents only': 61}
+    downloads only: median 1 dependencies, 52 of 59 have 5 or fewer
+    dependents only: median 0 dependencies, 51 of 61 have 5 or fewer
+    both: median 0 dependencies, 38 of 39 have 5 or fewer
+
+MISSING DATA: statuses of the distinct repositories
+  {'scored': 1210, 'scored_via_canonical_name': 111, 'no_result': 246, 'scored_via_slash': 16, 'no_repo': 6}
+  tree entries with no GitHub repo: 208 of 8474
+
+Q1 COMMON GAPS: share of scored repositories below 5 on each check (-1 means not applicable and is left out)
+  CII-Best-Practices      npm 762/766 ( 99%)   pypi 546/571 ( 96%)
+  Branch-Protection       npm 555/582 ( 95%)   pypi 318/366 ( 87%)
+  Fuzzing                 npm 749/765 ( 98%)   pypi 404/571 ( 71%)
+  SAST                    npm 639/731 ( 87%)   pypi 438/555 ( 79%)
+  Pinned-Dependencies     npm 458/575 ( 80%)   pypi 388/525 ( 74%)
+  Signed-Releases         npm  11/ 13 ( 85%)   pypi 111/152 ( 73%)
+  Code-Review             npm 643/766 ( 84%)   pypi 310/569 ( 54%)
+  Token-Permissions       npm 431/575 ( 75%)   pypi 333/514 ( 65%)
+  Maintained              npm 598/766 ( 78%)   pypi 212/571 ( 37%)
+  Security-Policy         npm 339/766 ( 44%)   pypi 295/571 ( 52%)
+  CI-Tests                npm  12/ 34 ( 35%)   pypi   2/ 27 (  7%)
+  Vulnerabilities         npm   9/ 53 ( 17%)   pypi   7/ 34 ( 21%)
+  Dependency-Update-Tool  npm  11/ 52 ( 21%)   pypi   4/ 33 ( 12%)
+  License                 npm  20/766 (  3%)   pypi  15/571 (  3%)
+  Contributors            npm   0/ 34 (  0%)   pypi   1/ 29 (  3%)
+  Dangerous-Workflow      npm   1/575 (  0%)   pypi   5/515 (  1%)
+  Binary-Artifacts        npm   1/766 (  0%)   pypi   6/571 (  1%)
+  Packaging               npm   0/ 71 (  0%)   pypi   0/228 (  0%)
+  Webhooks                npm   0/  0 (  0%)   pypi   0/  0 (  0%)
+
+Q2 HIDDEN RISK: one root per repository, split at 7.0, dependency repositories below 5.0, leaving out the root's own repository
+  roots with at least 1 scored dependency:
+    npm well scored: 18 roots. 14 have at least one low dependency, 10 have half or more low
+    npm not well scored: 228 roots. 200 have at least one low dependency, 187 have half or more low
+    pypi well scored: 62 roots. 27 have at least one low dependency, 4 have half or more low
+    pypi not well scored: 184 roots. 104 have at least one low dependency, 26 have half or more low
+  roots with at least 10 scored dependencies:
+    npm well scored: 9 roots. 9 have at least one low dependency, 5 have half or more low
+    npm not well scored: 43 roots. 43 have at least one low dependency, 37 have half or more low
+    pypi well scored: 15 roots. 13 have at least one low dependency, 0 have half or more low
+    pypi not well scored: 37 roots. 36 have at least one low dependency, 1 have half or more low
+
+Q3 SHARED WEAK POINTS: low scoring repositories that appear under the most roots
+  588 distinct low repositories, 2583 root-to-low-repository links
+   53 roots  3.2  github.com/lydell/js-tokens
+   48 roots  3.2  github.com/alexeyraspopov/picocolors
+   47 roots  2.8  github.com/jridgewell/resolve-uri
+   47 roots  2.1  github.com/mathiasbynens/jsesc
+   38 roots  2.8  github.com/debug-js/debug
+   36 roots  4.5  github.com/raynos/function-bind
+   35 roots  4.4  github.com/python-hyper/h11
+   32 roots  3.8  github.com/inspect-js/hasown
+   30 roots  3.8  github.com/ljharb/gopd
+   28 roots  2.9  github.com/lukeed/escalade
+  the 10 most shared account for 394 of 2583 links
+  repositories under 2 or more roots: 394 of 588
+
+OSV: advisories on the exact dependency versions (not whether the code is reachable)
+  dependency repository below 5.0: 741 package versions, 4 with at least one advisory
+  dependency repository 5.0 or more: 714 package versions, 8 with at least one advisory
+  no repository or no score: 411 package versions
+  npm well scored, roots with at least 10 dependency versions: 9. 0 have at least one dependency version with an advisory
+  npm not well scored, roots with at least 10 dependency versions: 59. 7 have at least one dependency version with an advisory
+  pypi well scored, roots with at least 10 dependency versions: 17. 0 have at least one dependency version with an advisory
+  pypi not well scored, roots with at least 10 dependency versions: 40. 1 have at least one dependency version with an advisory
+
+DIRECT AND TRANSITIVE: distinct dependency repositories below 5.0, root's own repository left out
+  npm direct: 451 scored, 334 below 5.0 (74%)
+  npm indirect: 444 scored, 344 below 5.0 (77%)
+  pypi direct: 299 scored, 118 below 5.0 (39%)
+  pypi indirect: 206 scored, 84 below 5.0 (41%)
+
+SCORE COMPARABILITY: aggregate scores rest on different sets of checks
+  1337 scored repositories, 40 different sets of scored checks
+  fixed score = mean of Maintained, Code-Review, Security-Policy for the 1335 repositories that have all three
+  Spearman with the aggregate 0.86. 182 of 1335 are on the other side of 5.0 (14%)
+
+SCAN AGE AND VERSION
+  versions: 11  oldest scan: 2022-08-15  scans older than 6 months: 27 of 1337

@@ -1,0 +1,8 @@
+package,version,relation,repo,scorecard_status,score,scorecard_date,scorecard_version,osv_advisories
+flask,3.0.3,SELF,github.com/pallets/flask,scored,7.1,2026-11-30,v5.7.0,2
+blinker,1.9.0,DIRECT,github.com/pallets-eco/blinker,no_result,,,,0
+click,8.5.1,DIRECT,github.com/pallets/click,scored,7.3,2026-11-30,v5.7.0,0
+itsdangerous,2.2.0,DIRECT,github.com/pallets/itsdangerous,scored,5.4,2026-11-30,v5.7.0,0
+jinja2,3.1.6,DIRECT,github.com/pallets/jinja,scored,5.9,2026-11-30,v5.7.0,0
+markupsafe,3.0.4,INDIRECT,github.com/pallets/markupsafe,scored,7.3,2026-11-30,v5.7.0,0
+werkzeug,3.1.9,DIRECT,github.com/pallets/werkzeug,scored,6,2026-11-30,v5.7.0,0

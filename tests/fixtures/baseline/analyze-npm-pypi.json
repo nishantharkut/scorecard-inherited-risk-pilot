@@ -1,0 +1,53 @@
+{
+ "_source": "Numbers from the first analysis of data/2026-12-14-npm-pypi, before any refactor. Group names use the current labels.",
+ "sampling": {
+  "npm": {"downloads only": {"trees": 91, "median": 0, "at_most_5": 86}, "dependents only": {"trees": 92, "median": 1, "at_most_5": 67}, "both": {"trees": 8, "median": 1, "at_most_5": 6}},
+  "pypi": {"downloads only": {"trees": 59, "median": 1, "at_most_5": 52}, "dependents only": {"trees": 61, "median": 0, "at_most_5": 51}, "both": {"trees": 39, "median": 0, "at_most_5": 38}}
+ },
+ "common_gaps": {
+  "CII-Best-Practices": {"npm": [762, 766], "pypi": [546, 571]},
+  "Branch-Protection": {"npm": [555, 582], "pypi": [318, 366]},
+  "Fuzzing": {"npm": [749, 765], "pypi": [404, 571]},
+  "SAST": {"npm": [639, 731], "pypi": [438, 555]},
+  "Pinned-Dependencies": {"npm": [458, 575], "pypi": [388, 525]},
+  "Signed-Releases": {"npm": [11, 13], "pypi": [111, 152]},
+  "Code-Review": {"npm": [643, 766], "pypi": [310, 569]},
+  "Token-Permissions": {"npm": [431, 575], "pypi": [333, 514]},
+  "Maintained": {"npm": [598, 766], "pypi": [212, 571]},
+  "Security-Policy": {"npm": [339, 766], "pypi": [295, 571]},
+  "CI-Tests": {"npm": [12, 34], "pypi": [2, 27]},
+  "Vulnerabilities": {"npm": [9, 53], "pypi": [7, 34]},
+  "Dependency-Update-Tool": {"npm": [11, 52], "pypi": [4, 33]},
+  "License": {"npm": [20, 766], "pypi": [15, 571]},
+  "Contributors": {"npm": [0, 34], "pypi": [1, 29]},
+  "Dangerous-Workflow": {"npm": [1, 575], "pypi": [5, 515]},
+  "Binary-Artifacts": {"npm": [1, 766], "pypi": [6, 571]},
+  "Packaging": {"npm": [0, 71], "pypi": [0, 228]},
+  "Webhooks": {"npm": [0, 0], "pypi": [0, 0]}
+ },
+ "hidden_risk": {
+  "1": {"npm/root score 7 or more": [18, 14, 9], "npm/root score below 7": [228, 200, 187], "pypi/root score 7 or more": [62, 29, 4], "pypi/root score below 7": [184, 104, 26]},
+  "10": {"npm/root score 7 or more": [9, 9, 5], "npm/root score below 7": [43, 43, 37], "pypi/root score 7 or more": [15, 14, 0], "pypi/root score below 7": [37, 36, 1]}
+ },
+ "shared": {"top": [[36, 4.5, "github.com/raynos/function-bind"], [32, 3.8, "github.com/inspect-js/hasown"], [30, 3.8, "github.com/ljharb/gopd"], [30, 4.4, "github.com/python-hyper/h11"], [27, 3.8, "github.com/ljharb/has-symbols"], [25, 3.8, "github.com/ljharb/get-intrinsic"], [25, 3.1, "github.com/timothygu/generator-function"], [23, 3.7, "github.com/benjaminp/six"], [22, 2.8, "github.com/debug-js/debug"], [20, 4.4, "github.com/django/asgiref"]], "distinct": 588, "links": 1995, "top10_links": 270, "two_or_more_roots": 374},
+ "advisories": {
+  "dependency repository below 5.0": [731, 4],
+  "dependency repository 5.0 or more": [499, 8]
+ },
+ "advisory_roots": {
+  "npm/root score 7 or more": [9, 1],
+  "npm/root score below 7": [59, 7],
+  "pypi/root score 7 or more": [17, 0],
+  "pypi/root score below 7": [40, 1]
+ },
+ "relations": {
+  "npm/DIRECT": [451, 334],
+  "npm/INDIRECT": [444, 344],
+  "pypi/DIRECT": [299, 118],
+  "pypi/INDIRECT": [206, 84]
+ },
+ "comparability": {"scored": 1337, "check_sets": 40, "with_core_checks": 1335, "spearman": 0.86, "below_low_on_one_score": 182},
+ "scan_age": {"versions": 11, "oldest": "2022-08-15", "before_cutoff": 27, "scored": 1337},
+ "missing_data": {"statuses": {"scored": 1210, "scored_via_canonical_name": 111, "no_result": 246, "scored_via_slash": 16, "no_repo": 6}, "unlinked": 208, "dependencies": 8474},
+ "no_score_versions": 356
+}

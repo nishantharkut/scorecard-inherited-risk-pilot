@@ -1,0 +1,1 @@
+{"name": "bear-root", "version": "0.0.0", "private": true, "dependencies": {"@puppeteer/browsers": "3.3.2"}}
